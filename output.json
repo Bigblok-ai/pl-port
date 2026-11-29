@@ -11,13 +11,13 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-3377c87fb3",
+          "id": "pl-bbc23a22e7",
           "name": "Arsenal vs Man City | 23:30 29/11",
           "type": "single",
           "display": "thumbnail-only",
@@ -32,39 +32,22 @@
           ],
           "sources": [
             {
-              "id": "src-3377c87fb3",
+              "id": "src-bbc23a22e7",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-3377c87fb3",
+                  "id": "ct-bbc23a22e7",
                   "name": "Arsenal vs Man City",
                   "streams": [
                     {
-                      "id": "st-3377c87fb3",
+                      "id": "st-bbc23a22e7",
                       "name": "PL",
                       "stream_links": [
-                        {
-                          "id": "lnk-6100e5c38a",
-                          "name": "LÝ LA LÀNG ( Đầu cầu Arsenal)",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/75635d72439b4d56b46adafe572dde2a/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
                         {
                           "id": "lnk-41de12f8db",
                           "name": "LÝ LONG ( Đầu cầu MC )",
                           "type": "hls",
-                          "default": false,
+                          "default": true,
                           "url": "https://pull.digitalcdn.net/live/7f2b933b8f1148a7b1527e9524cbffe3/index.m3u8",
                           "request_headers": [
                             {
@@ -100,79 +83,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvdo5pmd7_a5a2943c_20261130.png?v=a5a2943c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-f95b09510a",
-          "name": "Hoffenheim vs Augsburg | 23:30 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f95b09510a",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-f95b09510a",
-                  "name": "Hoffenheim vs Augsburg",
-                  "streams": [
-                    {
-                      "id": "st-f95b09510a",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a16ab7fdbb",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/bb67e0dc436f4df6aa55ee6a3767aeee/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Hoffenheim",
-            "team_b": "Augsburg",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh3wyq1zp/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzvnr510/image/small",
-            "time": "23:30:00",
-            "date": "29/11",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6nkgemoj_0e8eea57_20261130.png?v=0e8eea57",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/e339d211e5cb4c09a62d07fb7dba9530_a5a2943c_20261130.png?v=a5a2943c",
             "width": 1600,
             "height": 1200
           }
