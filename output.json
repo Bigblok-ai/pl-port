@@ -1112,6 +1112,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-be440a4143",
+          "name": "Croatia U17 vs Uruguay U17 | 19:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-be440a4143",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-be440a4143",
+                  "name": "Croatia U17 vs Uruguay U17",
+                  "streams": [
+                    {
+                      "id": "st-be440a4143",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a331b35626",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/59ce596912e54c1aafa75e70deac2e7b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Croatia U17",
+            "team_b": "Uruguay U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/2y8m4zh3jo9ql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh46o0m0ve/image/small",
+            "time": "19:30:00",
+            "date": "30/11",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxok20m2w_b1c72a78_20261129.png?v=b1c72a78",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-60488d2619",
+          "name": "Italy U17 vs Tajikistan U17 | 19:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-60488d2619",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-60488d2619",
+                  "name": "Italy U17 vs Tajikistan U17",
+                  "streams": [
+                    {
+                      "id": "st-60488d2619",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-330e308689",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/86c2a516c2df4911bbfe24fe75edab3b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Italy U17",
+            "team_b": "Tajikistan U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l5ergphonwjr8k0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhknlqwzv/image/small",
+            "time": "19:30:00",
+            "date": "30/11",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh94l57qwz_dcbf5022_20261129.png?v=dcbf5022",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
