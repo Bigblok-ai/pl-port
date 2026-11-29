@@ -951,6 +951,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-5cc3133de9",
+          "name": "Cagliari vs Milan | 02:45 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5cc3133de9",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5cc3133de9",
+                  "name": "Cagliari vs Milan",
+                  "streams": [
+                    {
+                      "id": "st-5cc3133de9",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8d74f04f46",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/83d6d93eb1134dafa7ddef1eb39e06a8/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Cagliari",
+            "team_b": "Milan",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kn54qllh6xwqvy9/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/yl5ergph63er8k0/image/small",
+            "time": "02:45:00",
+            "date": "01/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh9p67wm7v_e0071c72_20261130.png?v=e0071c72",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
