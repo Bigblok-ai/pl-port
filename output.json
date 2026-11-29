@@ -1189,83 +1189,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-adb59ea626",
-          "name": "Ninh Bình vs Thanh Hóa | 16:30 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-adb59ea626",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-adb59ea626",
-                  "name": "Ninh Bình vs Thanh Hóa",
-                  "streams": [
-                    {
-                      "id": "st-adb59ea626",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-620597c48d",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/0f0dbd5603c64653aebb3a9c85d0c1bb/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nam Đại hội TDTT",
-            "team_a": "Ninh Bình",
-            "team_b": "Thanh Hóa",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/cc/Logo_t%E1%BB%89nh_Ninh_B%C3%ACnh.svg/250px-Logo_t%E1%BB%89nh_Ninh_B%C3%ACnh.svg.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/6c/Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg/250px-Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg.png",
-            "time": "16:30:00",
-            "date": "29/11",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/b22217c34f7a4b1da0e32aaee1cef2ec_f3be1f83_20261129.png?v=f3be1f83",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-30564046a9",
           "name": "Fenerbahce Women vs Ilbank Women | 17:00 29/11",
