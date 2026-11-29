@@ -1409,6 +1409,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-1ab570026e",
+          "name": "Tây Ninh vs Quân Đội | 14:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1ab570026e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1ab570026e",
+                  "name": "Tây Ninh vs Quân Đội",
+                  "streams": [
+                    {
+                      "id": "st-1ab570026e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a594c3d25d",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/eaad7c0109bf45cf87fe4a8e6a3c3be0/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nữ Đại hội TDTT",
+            "team_a": "Tây Ninh",
+            "team_b": "Quân Đội",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/3/36/Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png/250px-Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Logo_Q%C4%90NDVN.png/250px-Logo_Q%C4%90NDVN.png",
+            "time": "14:30:00",
+            "date": "30/11",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/9c1ea57c97ed42b0829264a8653d8a6e_f846a320_20261129.png?v=f846a320",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
