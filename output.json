@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-bbc23a22e7",
-          "name": "Arsenal vs Man City | 23:30 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bbc23a22e7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-bbc23a22e7",
-                  "name": "Arsenal vs Man City",
-                  "streams": [
-                    {
-                      "id": "st-bbc23a22e7",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-41de12f8db",
-                          "name": "LÝ LONG ( Đầu cầu MC )",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7f2b933b8f1148a7b1527e9524cbffe3/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Arsenal",
-            "team_b": "Man City",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
-            "time": "23:30:00",
-            "date": "29/11",
-            "blv": "LÝ LA LÀNG ( Đầu cầu Arsenal), LÝ LONG ( Đầu cầu MC )",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/e339d211e5cb4c09a62d07fb7dba9530_a5a2943c_20261130.png?v=a5a2943c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-6773dad786",
           "name": "AS Roma vs Monza | 00:00 30/11",
