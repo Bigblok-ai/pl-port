@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -24,10 +24,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -76,7 +76,7 @@
             "time": "15:30:00",
             "date": "29/11",
             "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1196,7 +1196,7 @@
         },
         {
           "id": "pl-adb59ea626",
-          "name": "Đà Nẵng vs TP Hồ Chí Minh | 16:30 29/11",
+          "name": "Ninh Bình vs Thanh Hóa | 16:30 29/11",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1215,7 +1215,7 @@
               "contents": [
                 {
                   "id": "ct-adb59ea626",
-                  "name": "Đà Nẵng vs TP Hồ Chí Minh",
+                  "name": "Ninh Bình vs Thanh Hóa",
                   "streams": [
                     {
                       "id": "st-adb59ea626",
@@ -1247,10 +1247,10 @@
           ],
           "org_metadata": {
             "league": "Nam Đại hội TDTT",
-            "team_a": "Đà Nẵng",
-            "team_b": "TP Hồ Chí Minh",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
+            "team_a": "Ninh Bình",
+            "team_b": "Thanh Hóa",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/cc/Logo_t%E1%BB%89nh_Ninh_B%C3%ACnh.svg/250px-Logo_t%E1%BB%89nh_Ninh_B%C3%ACnh.svg.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/6c/Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg/250px-Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg.png",
             "time": "16:30:00",
             "date": "29/11",
             "blv": "LÃM LÀNG",
@@ -1261,7 +1261,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/b22217c34f7a4b1da0e32aaee1cef2ec_fe43401e_20261129.png?v=fe43401e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/b22217c34f7a4b1da0e32aaee1cef2ec_f3be1f83_20261129.png?v=f3be1f83",
             "width": 1600,
             "height": 1200
           }
