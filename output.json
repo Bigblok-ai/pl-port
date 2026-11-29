@@ -970,78 +970,6 @@
           }
         },
         {
-          "id": "pl-baf0e85aa9",
-          "name": "Thitsar Arman FC vs Yadanarbon | 16:00 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-baf0e85aa9",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-baf0e85aa9",
-                  "name": "Thitsar Arman FC vs Yadanarbon",
-                  "streams": [
-                    {
-                      "id": "st-baf0e85aa9",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7ad02e077e",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/fcd89a66629248c39af4b00ed78705db/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Myanmar Professional League",
-            "team_a": "Thitsar Arman FC",
-            "team_b": "Yadanarbon",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4hvlv9q86p/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4203m0ve/image/small",
-            "time": "16:00:00",
-            "date": "30/11",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6g19yq86_6a1e6f2a_20261129.png?v=6a1e6f2a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-91c796645b",
           "name": "Sreenidi Deccan vs Gokulam Kerala FC | 17:30 30/11",
           "type": "single",
@@ -1069,8 +997,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-e4df8e363c",
-                          "name": "LÝ LẦY LỘI",
+                          "id": "lnk-6859935239",
+                          "name": "LÝ LẠNH LÙNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/285101bc5c744c3ebca1b62c5f5aa813/index.m3u8",
@@ -1100,7 +1028,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/n54qllhx8wdqvy9/image/small",
             "time": "17:30:00",
             "date": "30/11",
-            "blv": "LÝ LẦY LỘI",
+            "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
           },
