@@ -1340,7 +1340,7 @@
         },
         {
           "id": "pl-7168c156c7",
-          "name": "Hà Nội vs Quảng Ninh | 19:00 29/11",
+          "name": "Hà Nội vs Khánh Hòa | 19:00 29/11",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1359,7 +1359,7 @@
               "contents": [
                 {
                   "id": "ct-7168c156c7",
-                  "name": "Hà Nội vs Quảng Ninh",
+                  "name": "Hà Nội vs Khánh Hòa",
                   "streams": [
                     {
                       "id": "st-7168c156c7",
@@ -1392,9 +1392,9 @@
           "org_metadata": {
             "league": "Nữ Đại hội TDTT",
             "team_a": "Hà Nội",
-            "team_b": "Quảng Ninh",
+            "team_b": "Khánh Hòa",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Logo_Hanoi.png/250px-Logo_Hanoi.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c2/Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png/250px-Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Emblem_of_Khanhhoa_Province.svg/250px-Emblem_of_Khanhhoa_Province.svg.png",
             "time": "19:00:00",
             "date": "29/11",
             "blv": "LÃM LÀNG",
@@ -1405,7 +1405,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/07d8b254597e424ba8e41df078cd4172_5a94853b_20261129.png?v=5a94853b",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/07d8b254597e424ba8e41df078cd4172_897c66fe_20261129.png?v=897c66fe",
             "width": 1600,
             "height": 1200
           }
