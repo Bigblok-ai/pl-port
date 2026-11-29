@@ -1117,83 +1117,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-97924300e7",
-          "name": "Okayama Seagulls Women vs Hisamitsu Springs Women | 10:05 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-97924300e7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-97924300e7",
-                  "name": "Okayama Seagulls Women vs Hisamitsu Springs Women",
-                  "streams": [
-                    {
-                      "id": "st-97924300e7",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-31d552c236",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/ef079d3a8c444788bdae43173893bb12/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "SV.League Women",
-            "team_a": "Okayama Seagulls Women",
-            "team_b": "Hisamitsu Springs Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/djDTeKyB-v3YmnHll.png",
-            "time": "10:05:00",
-            "date": "29/11",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8f48885622514c70a60cee74a4b9f36e_1248f536_20261129.png?v=1248f536",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-8df34e5477",
           "name": "Ageo Women vs Gunma Greenwings Women | 11:05 29/11",
