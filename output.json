@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-5fcc77fce1",
-          "name": "Udinese vs Fiorentina | 18:30 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5fcc77fce1",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-5fcc77fce1",
-                  "name": "Udinese vs Fiorentina",
-                  "streams": [
-                    {
-                      "id": "st-5fcc77fce1",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2bc4f0cfc7",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/92274188270444bd8caadde04566bfd9/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italian Serie A",
-            "team_a": "Udinese",
-            "team_b": "Fiorentina",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkgryk0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small",
-            "time": "18:30:00",
-            "date": "29/11",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h618kvq86_75b325e3_20261129.png?v=75b325e3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-d2fc142c4a",
           "name": "Everton vs Liverpool | 19:00 29/11",
@@ -1181,6 +1109,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9wh59kp0ryo_a183150b_20261129.png?v=a183150b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-78a9c876dd",
+          "name": "Bỉ U17 vs Ả Rập Xê Út U17 | 20:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-78a9c876dd",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-78a9c876dd",
+                  "name": "Bỉ U17 vs Ả Rập Xê Út U17",
+                  "streams": [
+                    {
+                      "id": "st-78a9c876dd",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-46c637f330",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/171f4ca253434a5aa169ccb2a10f26dd/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Bỉ U17",
+            "team_b": "Ả Rập Xê Út U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwy4kqdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8vy5q86p/image/small",
+            "time": "20:30:00",
+            "date": "30/11",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghgk45pm0v_1b0f24a2_20261129.png?v=1b0f24a2",
             "width": 1600,
             "height": 1200
           }
