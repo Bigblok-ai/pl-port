@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-23debe76c3",
-          "name": "XM Hải Phòng FC vs Thể Công Viettel | 18:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-23debe76c3",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-23debe76c3",
-                  "name": "XM Hải Phòng FC vs Thể Công Viettel",
-                  "streams": [
-                    {
-                      "id": "st-23debe76c3",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2d85fa0584",
-                          "name": "LÝ LÀNG LÁ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/f48dbb43f9b64976a8bb1ab66d1498a4/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "XM Hải Phòng FC",
-            "team_b": "Thể Công Viettel",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4n15moep/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryohy553q1zp/image/small",
-            "time": "18:00:00",
-            "date": "29/11",
-            "blv": "LÝ LÀNG LÁ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgl6jwrep_4894dd13_20261129.png?v=4894dd13",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-5fcc77fce1",
           "name": "Udinese vs Fiorentina | 18:30 29/11",
@@ -1181,6 +1109,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh94l57qwz_dcbf5022_20261129.png?v=dcbf5022",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-f74d690bd2",
+          "name": "Brazil U17 vs Mozambique U17 | 20:00 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f74d690bd2",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-f74d690bd2",
+                  "name": "Brazil U17 vs Mozambique U17",
+                  "streams": [
+                    {
+                      "id": "st-f74d690bd2",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7a0f4f5d4a",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/481c202737744336b30950a044c580d0/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Brazil U17",
+            "team_b": "Mozambique U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkg8om2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/d23xmvkh1jyqg8n/image/small",
+            "time": "20:00:00",
+            "date": "30/11",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9wh59kp0ryo_a183150b_20261129.png?v=a183150b",
             "width": 1600,
             "height": 1200
           }
