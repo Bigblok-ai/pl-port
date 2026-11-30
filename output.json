@@ -1536,6 +1536,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-666e65d0c8",
+          "name": "Quảng Ninh vs Tây Ninh | 14:00 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-666e65d0c8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-666e65d0c8",
+                  "name": "Quảng Ninh vs Tây Ninh",
+                  "streams": [
+                    {
+                      "id": "st-666e65d0c8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c30c564564",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2a1e97d61fc84ab39511f642da1bcadb/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nữ Đại hội TDTT",
+            "team_a": "Quảng Ninh",
+            "team_b": "Tây Ninh",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c2/Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png/250px-Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/3/36/Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png/250px-Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png",
+            "time": "14:00:00",
+            "date": "02/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4cf6ce074f084eca88e73f4009694620_98c9e8ba_20261130.png?v=98c9e8ba",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-2de5837bfc",
+          "name": "Ninh Bình vs Vĩnh Long | 16:30 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2de5837bfc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-2de5837bfc",
+                  "name": "Ninh Bình vs Vĩnh Long",
+                  "streams": [
+                    {
+                      "id": "st-2de5837bfc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2a4e7db7be",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/521a9dd0d0cb492798e8cd3d3fc5df92/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nam Đại hội TDTT",
+            "team_a": "Ninh Bình",
+            "team_b": "Vĩnh Long",
+            "logo_a": "Nam Đại hội TDTT",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png ",
+            "time": "16:30:00",
+            "date": "02/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4133e539ebb14326838698b312c52e4f_6c720e78_20261130.png?v=6c720e78",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
