@@ -963,7 +963,7 @@
         },
         {
           "id": "pl-5add30af94",
-          "name": "Tp Hồ Chí Minh vs Thanh Hóa | 19:30 30/11",
+          "name": "Tp Hồ Chí Minh vs Thanh Hóa | 19:00 30/11",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1018,7 +1018,7 @@
             "team_b": "Thanh Hóa",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png ",
             "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/6c/Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg/250px-Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg.png",
-            "time": "19:30:00",
+            "time": "19:00:00",
             "date": "30/11",
             "blv": "LÝ LIỀU LĨNH",
             "is_live": false,
