@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -161,6 +161,78 @@
           }
         },
         {
+          "id": "pl-7460275724",
+          "name": "Tây Ban Nha U17 vs Uzbekistan U17 | 22:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7460275724",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7460275724",
+                  "name": "Tây Ban Nha U17 vs Uzbekistan U17",
+                  "streams": [
+                    {
+                      "id": "st-7460275724",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ba51c0892a",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/dc77535f3f5b4483b033de523bf993d3/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Tây Ban Nha U17",
+            "team_b": "Uzbekistan U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kn54qllh0k8qvy9/image/small",
+            "time": "22:30:00",
+            "date": "30/11",
+            "blv": "LÝ LONG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhl1g0pryk_3fa51bf4_20261130.png?v=3fa51bf4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-e785706e5e",
           "name": "Fakel vs Spartak Moscow | 23:30 30/11",
           "type": "single",
@@ -228,78 +300,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhg4ovyrep_b8f7ee12_20261130.png?v=b8f7ee12",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-7460275724",
-          "name": "Tây Ban Nha U17 vs Uzbekistan U17 | 22:30 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7460275724",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-7460275724",
-                  "name": "Tây Ban Nha U17 vs Uzbekistan U17",
-                  "streams": [
-                    {
-                      "id": "st-7460275724",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ba51c0892a",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/dc77535f3f5b4483b033de523bf993d3/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Tây Ban Nha U17",
-            "team_b": "Uzbekistan U17",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kn54qllh0k8qvy9/image/small",
-            "time": "22:30:00",
-            "date": "30/11",
-            "blv": "LÝ LONG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhl1g0pryk_3fa51bf4_20261130.png?v=3fa51bf4",
             "width": 1600,
             "height": 1200
           }
@@ -1664,8 +1664,8 @@
             "league": "Nam Đại hội TDTT",
             "team_a": "Ninh Bình",
             "team_b": "Vĩnh Long",
-            "logo_a": "Nam Đại hội TDTT",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png ",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/cc/Logo_t%E1%BB%89nh_Ninh_B%C3%ACnh.svg/250px-Logo_t%E1%BB%89nh_Ninh_B%C3%ACnh.svg.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png",
             "time": "16:30:00",
             "date": "02/12",
             "blv": "LÝ LIỀU LĨNH",
@@ -1676,7 +1676,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4133e539ebb14326838698b312c52e4f_6c720e78_20261130.png?v=6c720e78",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4133e539ebb14326838698b312c52e4f_177af20f_20261130.png?v=177af20f",
             "width": 1600,
             "height": 1200
           }
