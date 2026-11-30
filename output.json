@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -233,6 +233,78 @@
           }
         },
         {
+          "id": "pl-94d56aff4a",
+          "name": "Goztepe vs Trabzonspor | 23:00 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-94d56aff4a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-94d56aff4a",
+                  "name": "Goztepe vs Trabzonspor",
+                  "streams": [
+                    {
+                      "id": "st-94d56aff4a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-39ffc84748",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/3a2ec54dbe184957b05e827bca988396/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkish Super League",
+            "team_a": "Goztepe",
+            "team_b": "Trabzonspor",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkw15m2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kn54qllhy0dqvy9/image/small",
+            "time": "23:00:00",
+            "date": "30/11",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvyeoxmd7_07dbc743_20261130.png?v=07dbc743",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-e785706e5e",
           "name": "Fakel vs Spartak Moscow | 23:30 30/11",
           "type": "single",
@@ -300,78 +372,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhg4ovyrep_b8f7ee12_20261130.png?v=b8f7ee12",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-94d56aff4a",
-          "name": "Goztepe vs Trabzonspor | 23:00 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-94d56aff4a",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-94d56aff4a",
-                  "name": "Goztepe vs Trabzonspor",
-                  "streams": [
-                    {
-                      "id": "st-94d56aff4a",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-39ffc84748",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/3a2ec54dbe184957b05e827bca988396/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkish Super League",
-            "team_a": "Goztepe",
-            "team_b": "Trabzonspor",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkw15m2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kn54qllhy0dqvy9/image/small",
-            "time": "23:00:00",
-            "date": "30/11",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvyeoxmd7_07dbc743_20261130.png?v=07dbc743",
             "width": 1600,
             "height": 1200
           }
