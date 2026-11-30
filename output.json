@@ -1167,6 +1167,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-0cb03fd579",
+          "name": "Albacete vs Las Palmas | 02:00 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0cb03fd579",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0cb03fd579",
+                  "name": "Albacete vs Las Palmas",
+                  "streams": [
+                    {
+                      "id": "st-0cb03fd579",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d6e2415ad1",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/04f4c2e9b7b2461890d2df9f855f982a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Copa del Rey",
+            "team_a": "Albacete",
+            "team_b": "Las Palmas",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhp5vm7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7h2nyqdyj/image/small",
+            "time": "02:00:00",
+            "date": "02/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllh4e2zgqvy_b813b8ee_20261201.png?v=b813b8ee",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
