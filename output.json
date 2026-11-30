@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-91c796645b",
-          "name": "Sreenidi Deccan vs Gokulam Kerala FC | 17:30 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-91c796645b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-91c796645b",
-                  "name": "Sreenidi Deccan vs Gokulam Kerala FC",
-                  "streams": [
-                    {
-                      "id": "st-91c796645b",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6859935239",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/285101bc5c744c3ebca1b62c5f5aa813/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indian League Division 1",
-            "team_a": "Sreenidi Deccan",
-            "team_b": "Gokulam Kerala FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7hydx0qdyj/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/n54qllhx8wdqvy9/image/small",
-            "time": "17:30:00",
-            "date": "30/11",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekh2v9xkrep_dc777db6_20261130.png?v=dc777db6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-be440a4143",
           "name": "Croatia U17 vs Uruguay U17 | 19:30 30/11",
@@ -1164,6 +1092,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4z588r8k_53f2ab97_20261130.png?v=53f2ab97",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-faca9ee0bf",
+          "name": "Australia U17 vs Senegal U17 | 19:30 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-faca9ee0bf",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-faca9ee0bf",
+                  "name": "Australia U17 vs Senegal U17",
+                  "streams": [
+                    {
+                      "id": "st-faca9ee0bf",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-044b4c72a4",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/bc41778c88814783bc90b8bbd979daca/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Australia U17",
+            "team_b": "Senegal U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7hw0jyqdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhj416ql07/image/small",
+            "time": "19:30:00",
+            "date": "01/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergphk3odwr8k_368adca5_20261130.png?v=368adca5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-968a013432",
+          "name": "Mali U17 vs Dominican U17 | 19:30 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-968a013432",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-968a013432",
+                  "name": "Mali U17 vs Dominican U17",
+                  "streams": [
+                    {
+                      "id": "st-968a013432",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b6486b7b17",
+                          "name": "LÝ LÀNG LÁ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f0d1cecdbb53458780853b16d624402a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Mali U17",
+            "team_b": "Dominican U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohkw4oq1zp/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkddzm2wd/image/small",
+            "time": "19:30:00",
+            "date": "01/12",
+            "blv": "LÝ LÀNG LÁ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllh4e2wjqvy_c1796248_20261130.png?v=c1796248",
             "width": 1600,
             "height": 1200
           }
