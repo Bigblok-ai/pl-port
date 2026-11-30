@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-4693249160",
-          "name": "Mexico U17 vs Argentina U17 | 22:00 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4693249160",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-4693249160",
-                  "name": "Mexico U17 vs Argentina U17",
-                  "streams": [
-                    {
-                      "id": "st-4693249160",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7b30982642",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d335dd8ef17e4a11bf2f9f3b8fed5220/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Mexico U17",
-            "team_b": "Argentina U17",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkkxjm2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h7jp3q0j6/image/small",
-            "time": "22:00:00",
-            "date": "30/11",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh94lw3qwz_bd1f8011_20261130.png?v=bd1f8011",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-7460275724",
           "name": "Tây Ban Nha U17 vs Uzbekistan U17 | 22:30 30/11",
           "type": "single",
@@ -155,7 +83,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhl1g0pryk_3fa51bf4_20261130.png?v=3fa51bf4",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhl1g0pryk_3fa51bf4_20261201.png?v=3fa51bf4",
             "width": 1600,
             "height": 1200
           }
@@ -227,7 +155,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvyeoxmd7_07dbc743_20261130.png?v=07dbc743",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvyeoxmd7_07dbc743_20261201.png?v=07dbc743",
             "width": 1600,
             "height": 1200
           }
@@ -240,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,14 +220,14 @@
             "time": "00:30:00",
             "date": "01/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghld463moe_51f2db07_20261130.png?v=51f2db07",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghld463moe_51f2db07_20261201.png?v=51f2db07",
             "width": 1600,
             "height": 1200
           }
@@ -371,7 +299,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hky9vvrz8_a5d7615e_20261130.png?v=a5d7615e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hky9vvrz8_a5d7615e_20261201.png?v=a5d7615e",
             "width": 1600,
             "height": 1200
           }
@@ -443,7 +371,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh9p67wm7v_e0071c72_20261130.png?v=e0071c72",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh9p67wm7v_e0071c72_20261201.png?v=e0071c72",
             "width": 1600,
             "height": 1200
           }
@@ -515,7 +443,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkpw54r1g_dc3a0928_20261130.png?v=dc3a0928",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkpw54r1g_dc3a0928_20261201.png?v=dc3a0928",
             "width": 1600,
             "height": 1200
           }
@@ -587,7 +515,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohlwdelq1z_a1fdb85b_20261130.png?v=a1fdb85b",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohlwdelq1z_a1fdb85b_20261201.png?v=a1fdb85b",
             "width": 1600,
             "height": 1200
           }
@@ -659,7 +587,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghl5o2kmoe_6032b09c_20261130.png?v=6032b09c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghl5o2kmoe_6032b09c_20261201.png?v=6032b09c",
             "width": 1600,
             "height": 1200
           }
@@ -731,7 +659,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgle6orep_d21c3fea_20261130.png?v=d21c3fea",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgle6orep_d21c3fea_20261201.png?v=d21c3fea",
             "width": 1600,
             "height": 1200
           }
@@ -803,7 +731,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4z588r8k_53f2ab97_20261130.png?v=53f2ab97",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4z588r8k_53f2ab97_20261201.png?v=53f2ab97",
             "width": 1600,
             "height": 1200
           }
@@ -875,7 +803,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergphk3odwr8k_368adca5_20261130.png?v=368adca5",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergphk3odwr8k_368adca5_20261201.png?v=368adca5",
             "width": 1600,
             "height": 1200
           }
@@ -947,7 +875,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllh4e2wjqvy_c1796248_20261130.png?v=c1796248",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllh4e2wjqvy_c1796248_20261201.png?v=c1796248",
             "width": 1600,
             "height": 1200
           }
@@ -1019,7 +947,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxokvlm2w_af661a66_20261130.png?v=af661a66",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxokvlm2w_af661a66_20261201.png?v=af661a66",
             "width": 1600,
             "height": 1200
           }
@@ -1091,7 +1019,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzgh37jd2q82_7bb13be7_20261130.png?v=7bb13be7",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzgh37jd2q82_7bb13be7_20261201.png?v=7bb13be7",
             "width": 1600,
             "height": 1200
           }
@@ -1163,7 +1091,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzgh37yjxq82_f4dca705_20261130.png?v=f4dca705",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzgh37yjxq82_f4dca705_20261201.png?v=f4dca705",
             "width": 1600,
             "height": 1200
           }
@@ -1235,7 +1163,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zhvj37eql0_dde934ce_20261130.png?v=dde934ce",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zhvj37eql0_dde934ce_20261201.png?v=dde934ce",
             "width": 1600,
             "height": 1200
           }
@@ -1307,7 +1235,79 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhk0kk8md7_1a67c307_20261130.png?v=1a67c307",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhk0kk8md7_1a67c307_20261201.png?v=1a67c307",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-d4f4f7af5d",
+          "name": "Nữ Ukraine vs Nữ Anh | 00:00 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d4f4f7af5d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-d4f4f7af5d",
+                  "name": "Nữ Ukraine vs Nữ Anh",
+                  "streams": [
+                    {
+                      "id": "st-d4f4f7af5d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2a5766f2ff",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4311c6ae526440fb81fb377c4efbb842/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA Women's World Cup qualification(UEFA)",
+            "team_a": "Nữ Ukraine",
+            "team_b": "Nữ Anh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/318q66hoxl8qo9j/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4ollm0ve/image/small",
+            "time": "00:00:00",
+            "date": "02/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4hy712wq0j_fe71f76c_20261201.png?v=fe71f76c",
             "width": 1600,
             "height": 1200
           }
@@ -1388,7 +1388,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/13216425426543a5878ac499e13a3c17_80c07229_20261130.png?v=80c07229",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/13216425426543a5878ac499e13a3c17_80c07229_20261201.png?v=80c07229",
             "width": 1600,
             "height": 1200
           }
@@ -1460,7 +1460,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/905fab139e334100bdc4b40a24ab7053_bdb3232f_20261130.png?v=bdb3232f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/905fab139e334100bdc4b40a24ab7053_bdb3232f_20261201.png?v=bdb3232f",
             "width": 1600,
             "height": 1200
           }
@@ -1532,7 +1532,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/39b4ff9b9ce743f884228ca4839f266b_d1b92479_20261130.png?v=d1b92479",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/39b4ff9b9ce743f884228ca4839f266b_d1b92479_20261201.png?v=d1b92479",
             "width": 1600,
             "height": 1200
           }
@@ -1604,7 +1604,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4cf6ce074f084eca88e73f4009694620_98c9e8ba_20261130.png?v=98c9e8ba",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4cf6ce074f084eca88e73f4009694620_98c9e8ba_20261201.png?v=98c9e8ba",
             "width": 1600,
             "height": 1200
           }
@@ -1676,7 +1676,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4133e539ebb14326838698b312c52e4f_177af20f_20261130.png?v=177af20f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4133e539ebb14326838698b312c52e4f_177af20f_20261201.png?v=177af20f",
             "width": 1600,
             "height": 1200
           }
@@ -1748,7 +1748,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a79766b427e64d7492c62a42089ea9cb_34018d42_20261130.png?v=34018d42",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a79766b427e64d7492c62a42089ea9cb_34018d42_20261201.png?v=34018d42",
             "width": 1600,
             "height": 1200
           }
