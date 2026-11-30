@@ -1095,6 +1095,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-e49ab1f90a",
+          "name": "Buriram United vs Kyoto Sanga | 19:15 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e49ab1f90a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-e49ab1f90a",
+                  "name": "Buriram United vs Kyoto Sanga",
+                  "streams": [
+                    {
+                      "id": "st-e49ab1f90a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5ed955c08f",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/e48503e5bf4d41738f534ce4d9147ffd/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Champions League Elite",
+            "team_a": "Buriram United",
+            "team_b": "Kyoto Sanga",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwjvyqdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7hw3yeqdyj/image/small",
+            "time": "19:15:00",
+            "date": "01/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4z588r8k_53f2ab97_20261130.png?v=53f2ab97",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
