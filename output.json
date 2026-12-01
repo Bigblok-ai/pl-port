@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-855758815b",
-          "name": "Bayern Munich vs Hertha Berlin | 02:45 02/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-855758815b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-855758815b",
-                  "name": "Bayern Munich vs Hertha Berlin",
-                  "streams": [
-                    {
-                      "id": "st-855758815b",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e5f626441f",
-                          "name": "LÝ LÀNG LÁ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/2eec2ed90cf744729c52a1e896fcca5a/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "DFB Pokal",
-            "team_a": "Bayern Munich",
-            "team_b": "Hertha Berlin",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw3nryk0/image/small",
-            "time": "02:45:00",
-            "date": "02/12",
-            "blv": "LÝ LÀNG LÁ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekh2vxyzrep_0985644e_20261202.png?v=0985644e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-1312170ea5",
           "name": "Coventry City vs Ipswich | 03:00 02/12",
