@@ -1455,6 +1455,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-091632980d",
+          "name": "Bình Định vs Becamex Hồ Chí Minh | 18:00 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-091632980d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-091632980d",
+                  "name": "Bình Định vs Becamex Hồ Chí Minh",
+                  "streams": [
+                    {
+                      "id": "st-091632980d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-82c5681584",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/727c8809a686410f93de4388e0eae7f5/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National First Class League",
+            "team_a": "Bình Định",
+            "team_b": "Becamex Hồ Chí Minh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1hxjnmojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8d9gq86p/image/small",
+            "time": "18:00:00",
+            "date": "02/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6gw27q86_15b9414f_20261201.png?v=15b9414f",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
