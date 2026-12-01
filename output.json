@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -312,10 +312,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -364,7 +364,7 @@
             "time": "21:30:00",
             "date": "01/12",
             "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1308,6 +1308,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwjd2zryo_c6e8ae0b_20261201.png?v=c6e8ae0b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-43b5ac3f37",
+          "name": "Uniao Leiria U23 vs Felgueiras U23 | 21:00 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-43b5ac3f37",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-43b5ac3f37",
+                  "name": "Uniao Leiria U23 vs Felgueiras U23",
+                  "streams": [
+                    {
+                      "id": "st-43b5ac3f37",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a9327ea8ab",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d81153219d674426994b51c4b0f16a61/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Portuguese U23 League",
+            "team_a": "Uniao Leiria U23",
+            "team_b": "Felgueiras U23",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/965mkyhz257r1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/965mkyhzvjgr1ge/image/small",
+            "time": "21:00:00",
+            "date": "02/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hx5gl9qo9_73059577_20261201.png?v=73059577",
             "width": 1600,
             "height": 1200
           }
