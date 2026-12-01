@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-53145b159b",
-          "name": "Huda Huế vs PVF-CAND FC | 15:30 01/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-53145b159b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-53145b159b",
-                  "name": "Huda Huế vs PVF-CAND FC",
-                  "streams": [
-                    {
-                      "id": "st-53145b159b",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0ed73c49a1",
-                          "name": "LÝ LÀNG LÁ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/cb05b9fb34824fe395436d539d46dd24/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National First Class League",
-            "team_a": "Huda Huế",
-            "team_b": "PVF-CAND FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/k82rekh96p9repz/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nhz48vmd7o/image/small",
-            "time": "15:30:00",
-            "date": "01/12",
-            "blv": "LÝ LÀNG LÁ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkpw54r1g_dc3a0928_20261201.png?v=dc3a0928",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-00d8e745bb",
           "name": "Vissel Kobe vs Newcastle Jets | 17:00 01/12",
           "type": "single",
@@ -240,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,7 +220,7 @@
             "time": "18:00:00",
             "date": "01/12",
             "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
