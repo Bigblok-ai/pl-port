@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-8d73476329",
-          "name": "Venezuela U17 vs Algeria U17 | 22:30 01/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8d73476329",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-8d73476329",
-                  "name": "Venezuela U17 vs Algeria U17",
-                  "streams": [
-                    {
-                      "id": "st-8d73476329",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8b1fa03d0",
-                          "name": "LÝ LÀNG LÁ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7d491981cffb4feaa500f8124123df6e/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Venezuela U17",
-            "team_b": "Algeria U17",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8yomo4h717dq0j6/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhj484ql07/image/small",
-            "time": "22:30:00",
-            "date": "01/12",
-            "blv": "LÝ LÀNG LÁ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkhyo3lxqg8_79f1a45a_20261202.png?v=79f1a45a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-d5977f61f2",
           "name": "Stuttgart vs Dynamo Dresden | 00:00 02/12",
