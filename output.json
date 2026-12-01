@@ -233,8 +233,8 @@
           }
         },
         {
-          "id": "pl-d4f4f7af5d",
-          "name": "Nữ Ukraine vs Nữ Anh | 00:00 02/12",
+          "id": "pl-d5977f61f2",
+          "name": "Stuttgart vs Dynamo Dresden | 00:00 02/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -248,23 +248,23 @@
           ],
           "sources": [
             {
-              "id": "src-d4f4f7af5d",
+              "id": "src-d5977f61f2",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-d4f4f7af5d",
-                  "name": "Nữ Ukraine vs Nữ Anh",
+                  "id": "ct-d5977f61f2",
+                  "name": "Stuttgart vs Dynamo Dresden",
                   "streams": [
                     {
-                      "id": "st-d4f4f7af5d",
+                      "id": "st-d5977f61f2",
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-2a5766f2ff",
+                          "id": "lnk-a190a50b61",
                           "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4311c6ae526440fb81fb377c4efbb842/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/561f38990b044830a6fca312bd1ddd08/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -284,11 +284,11 @@
             }
           ],
           "org_metadata": {
-            "league": "FIFA Women's World Cup qualification(UEFA)",
-            "team_a": "Nữ Ukraine",
-            "team_b": "Nữ Anh",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/318q66hoxl8qo9j/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4ollm0ve/image/small",
+            "league": "DFB Pokal",
+            "team_a": "Stuttgart",
+            "team_b": "Dynamo Dresden",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phd7em2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zh9w9ql07/image/small",
             "time": "00:00:00",
             "date": "02/12",
             "blv": "LÃM LÀNG",
@@ -299,7 +299,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4hy712wq0j_fe71f76c_20261201.png?v=fe71f76c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1hd3457moj_617c98cf_20261201.png?v=617c98cf",
             "width": 1600,
             "height": 1200
           }
