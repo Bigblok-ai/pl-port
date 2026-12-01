@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -84,6 +84,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1hd3457moj_617c98cf_20261202.png?v=617c98cf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-72bbab9dcc",
+          "name": "SD Huesca vs Girona | 01:30 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-72bbab9dcc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-72bbab9dcc",
+                  "name": "SD Huesca vs Girona",
+                  "streams": [
+                    {
+                      "id": "st-72bbab9dcc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-95df0d8522",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/06295222edd845558e4b9818ca807414/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Copa del Rey",
+            "team_a": "SD Huesca",
+            "team_b": "Girona",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh6z3gm7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7h550qdyj/image/small",
+            "time": "01:30:00",
+            "date": "02/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxok7dm2w_e3123934_20261202.png?v=e3123934",
             "width": 1600,
             "height": 1200
           }
