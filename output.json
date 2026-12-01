@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-10096a0776",
-          "name": "Hàn Quốc U17 vs Nhật Bản U17 | 20:00 01/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-10096a0776",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-10096a0776",
-                  "name": "Hàn Quốc U17 vs Nhật Bản U17",
-                  "streams": [
-                    {
-                      "id": "st-10096a0776",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b3a18307c9",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/8e2f4aa2d08a4c0baf803fe4ad45f524/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Hàn Quốc U17",
-            "team_b": "Nhật Bản U17",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlx6eqwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phezgm2wd/image/small",
-            "time": "20:00:00",
-            "date": "01/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxokvlm2w_af661a66_20261201.png?v=af661a66",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-8e14176d2f",
           "name": "Hy Lạp U17 vs Ecuador U17 | 21:30 01/12",
@@ -161,8 +89,8 @@
           }
         },
         {
-          "id": "pl-aebf95fd74",
-          "name": "Nữ Hàn Quốc vs Nữ Bỉ | 22:00 01/12",
+          "id": "pl-8d73476329",
+          "name": "Venezuela U17 vs Algeria U17 | 22:30 01/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -176,23 +104,23 @@
           ],
           "sources": [
             {
-              "id": "src-aebf95fd74",
+              "id": "src-8d73476329",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-aebf95fd74",
-                  "name": "Nữ Hàn Quốc vs Nữ Bỉ",
+                  "id": "ct-8d73476329",
+                  "name": "Venezuela U17 vs Algeria U17",
                   "streams": [
                     {
-                      "id": "st-aebf95fd74",
+                      "id": "st-8d73476329",
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-24591e8e19",
+                          "id": "lnk-c8b1fa03d0",
                           "name": "LÝ LÀNG LÁ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/a1143c9e72c640f8904485bd5cc830cc/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/7d491981cffb4feaa500f8124123df6e/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -212,12 +140,12 @@
             }
           ],
           "org_metadata": {
-            "league": "International Friendly",
-            "team_a": "Nữ Hàn Quốc",
-            "team_b": "Nữ Bỉ",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhg5pwryk0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7hw034qdyj/image/small",
-            "time": "22:00:00",
+            "league": "FIFA U17 World Cup",
+            "team_a": "Venezuela U17",
+            "team_b": "Algeria U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8yomo4h717dq0j6/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhj484ql07/image/small",
+            "time": "22:30:00",
             "date": "01/12",
             "blv": "LÝ LÀNG LÁ",
             "is_live": true,
@@ -227,7 +155,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzgh37yjxq82_f4dca705_20261201.png?v=f4dca705",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkhyo3lxqg8_79f1a45a_20261201.png?v=79f1a45a",
             "width": 1600,
             "height": 1200
           }
