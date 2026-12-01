@@ -1316,83 +1316,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-0e2549a019",
-          "name": "Công An Nhân Dân vs Quân Đội | 19:00 01/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0e2549a019",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-0e2549a019",
-                  "name": "Công An Nhân Dân vs Quân Đội",
-                  "streams": [
-                    {
-                      "id": "st-0e2549a019",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-04a2b9e325",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d30d9500142240938717cb83b82b5eb0/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nam Đại hội TDTT",
-            "team_a": "Công An Nhân Dân",
-            "team_b": "Quân Đội",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png/330px-B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Logo_Q%C4%90NDVN.png/250px-Logo_Q%C4%90NDVN.png",
-            "time": "19:00:00",
-            "date": "01/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/39b4ff9b9ce743f884228ca4839f266b_d1b92479_20261201.png?v=d1b92479",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-666e65d0c8",
           "name": "Quảng Ninh vs Tây Ninh | 14:00 02/12",
