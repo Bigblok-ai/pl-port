@@ -44,8 +44,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-fb62fe4ab9",
-                          "name": "LÝ LA LÀNG",
+                          "id": "lnk-3d43f8050c",
+                          "name": "LÝ LA LÀNG ( có Neymar nha anh em )",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/b921540d58c84b26b5683cfe23b1105c/index.m3u8",
@@ -75,7 +75,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhdkymd7o/image/small",
             "time": "07:30:00",
             "date": "03/12",
-            "blv": "LÝ LA LÀNG",
+            "blv": "LÝ LA LÀNG ( có Neymar nha anh em )",
             "is_live": false,
             "cate_type": "football"
           },
