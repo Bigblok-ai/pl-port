@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-295af235cc",
-          "name": "Barcelona vs Atl. Madrid | 03:30 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-295af235cc",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-295af235cc",
-                  "name": "Barcelona vs Atl. Madrid",
-                  "streams": [
-                    {
-                      "id": "st-295af235cc",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-38d2a38c96",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/46b1e8f1a6a0425fbed9a87af818ca4b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Spanish La Liga",
-            "team_a": "Barcelona",
-            "team_b": "Atl. Madrid",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghodjr6od/image/small",
-            "time": "03:30:00",
-            "date": "03/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyove2ryk_b6948406_20261203.png?v=b6948406",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-4dd0029035",
           "name": "Santos vs Botafogo | 07:30 03/12",
