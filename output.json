@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-ef659d0060",
-          "name": "Jeonbuk Hyundai vs Gamba Osaka | 17:00 02/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ef659d0060",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ef659d0060",
-                  "name": "Jeonbuk Hyundai vs Gamba Osaka",
-                  "streams": [
-                    {
-                      "id": "st-ef659d0060",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b443351238",
-                          "name": "LÝ LÀNG LÁ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6da50e52e2454230be86b832f4645c28/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Champions League Elite",
-            "team_a": "Jeonbuk Hyundai",
-            "team_b": "Gamba Osaka",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9k82rekhd42repz/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwxnryk0/image/small",
-            "time": "17:00:00",
-            "date": "02/12",
-            "blv": "LÝ LÀNG LÁ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhv24npmd7_68d34b41_20261202.png?v=68d34b41",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-091632980d",
           "name": "Bình Định vs Becamex Hồ Chí Minh | 18:00 02/12",
