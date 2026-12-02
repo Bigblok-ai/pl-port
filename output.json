@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-1bd98379f2",
-          "name": "Thể Công Viettel vs Persib Bandung | 17:00 02/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1bd98379f2",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-1bd98379f2",
-                  "name": "Thể Công Viettel vs Persib Bandung",
-                  "streams": [
-                    {
-                      "id": "st-1bd98379f2",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c0a0d58eee",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1c933361299747d68430dd0de59926fe/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Champions League Two",
-            "team_a": "Thể Công Viettel",
-            "team_b": "Persib Bandung",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohy553q1zp/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4z7xr6od/image/small",
-            "time": "17:00:00",
-            "date": "02/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hnxlynqdy_b84850da_20261202.png?v=b84850da",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-ef659d0060",
           "name": "Jeonbuk Hyundai vs Gamba Osaka | 17:00 02/12",
@@ -156,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhv24npmd7_68d34b41_20261202.png?v=68d34b41",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-e6fe48b45f",
-          "name": "Khánh Hòa vs Bà Rịa Vũng Tàu | 17:00 02/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e6fe48b45f",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-e6fe48b45f",
-                  "name": "Khánh Hòa vs Bà Rịa Vũng Tàu",
-                  "streams": [
-                    {
-                      "id": "st-e6fe48b45f",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ff5f3a4399",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6637f40157644e5dbf9d565a29918c01/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National First Class League",
-            "team_a": "Khánh Hòa",
-            "team_b": "Bà Rịa Vũng Tàu",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l5ergpho9d9r8k0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y39mp1hjk42mojx/image/small",
-            "time": "17:00:00",
-            "date": "02/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghl6x71moe_b3dc1ef9_20261202.png?v=b3dc1ef9",
             "width": 1600,
             "height": 1200
           }
