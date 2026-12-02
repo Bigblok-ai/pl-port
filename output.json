@@ -161,150 +161,6 @@
           }
         },
         {
-          "id": "pl-af33c7d045",
-          "name": "Fiorentina vs Napoli | 00:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-af33c7d045",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-af33c7d045",
-                  "name": "Fiorentina vs Napoli",
-                  "streams": [
-                    {
-                      "id": "st-af33c7d045",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-19972a3959",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/a978d87f80c74c81bfbc1e97ea9e8872/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Coppa Italia",
-            "team_a": "Fiorentina",
-            "team_b": "Napoli",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small",
-            "time": "00:00:00",
-            "date": "03/12",
-            "blv": "LÝ LONG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyh8l347r1g_c3bd3fb1_20261202.png?v=c3bd3fb1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-d40f69da59",
-          "name": "AS Roma vs Verona | 00:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d40f69da59",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-d40f69da59",
-                  "name": "AS Roma vs Verona",
-                  "streams": [
-                    {
-                      "id": "st-d40f69da59",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c4e6dbd158",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/b0a5b1deaad9471a851c711c2e33be9c/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Coppa Italia",
-            "team_a": "AS Roma",
-            "team_b": "Verona",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghkgdq82w/image/small",
-            "time": "00:00:00",
-            "date": "03/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkpw8gr1g_3ab7bfc9_20261202.png?v=3ab7bfc9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-7f3575cbae",
           "name": "Bayer Leverkusen vs RB Leipzig | 00:00 03/12",
           "type": "single",
@@ -876,6 +732,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyove2ryk_b6948406_20261202.png?v=b6948406",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-4dd0029035",
+          "name": "Santos vs Botafogo | 07:30 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4dd0029035",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4dd0029035",
+                  "name": "Santos vs Botafogo",
+                  "streams": [
+                    {
+                      "id": "st-4dd0029035",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fb62fe4ab9",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/b921540d58c84b26b5683cfe23b1105c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Brazilian Serie A",
+            "team_a": "Santos",
+            "team_b": "Botafogo",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyhvd7r1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhdkymd7o/image/small",
+            "time": "07:30:00",
+            "date": "03/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zh5w3n9ql0_03128ac8_20261202.png?v=03128ac8",
             "width": 1600,
             "height": 1200
           }
