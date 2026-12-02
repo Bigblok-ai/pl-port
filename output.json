@@ -1239,6 +1239,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-ca9cf3671a",
+          "name": "Real Avila CF vs Getafe | 01:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ca9cf3671a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ca9cf3671a",
+                  "name": "Real Avila CF vs Getafe",
+                  "streams": [
+                    {
+                      "id": "st-ca9cf3671a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5a0950b6a7",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d6b9db43ce6a44a98affc9e50941873f/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Copa del Rey",
+            "team_a": "Real Avila CF",
+            "team_b": "Getafe",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/n54qllh2n94qvy9/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz33r510/image/small",
+            "time": "01:00:00",
+            "date": "04/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhl1gxlryk_b27b0ab1_20261203.png?v=b27b0ab1",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
