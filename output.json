@@ -1239,6 +1239,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-ba18902262",
+          "name": "Croatia U17 vs Argentina U17 | 21:00 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ba18902262",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ba18902262",
+                  "name": "Croatia U17 vs Argentina U17",
+                  "streams": [
+                    {
+                      "id": "st-ba18902262",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-465a88e8c7",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/b974e5ccb103434fb7a55ec6838b30aa/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Croatia U17",
+            "team_b": "Argentina U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/2y8m4zh3jo9ql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h7jp3q0j6/image/small",
+            "time": "21:00:00",
+            "date": "03/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghkgj3yr6o_85264ea7_20261202.png?v=85264ea7",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
