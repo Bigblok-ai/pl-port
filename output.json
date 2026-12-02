@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-43b5ac3f37",
-          "name": "Uniao Leiria U23 vs Felgueiras U23 | 21:00 02/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-43b5ac3f37",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-43b5ac3f37",
-                  "name": "Uniao Leiria U23 vs Felgueiras U23",
-                  "streams": [
-                    {
-                      "id": "st-43b5ac3f37",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a9327ea8ab",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d81153219d674426994b51c4b0f16a61/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Portuguese U23 League",
-            "team_a": "Uniao Leiria U23",
-            "team_b": "Felgueiras U23",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/965mkyhz257r1ge/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/965mkyhzvjgr1ge/image/small",
-            "time": "21:00:00",
-            "date": "02/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hx5gl9qo9_73059577_20261202.png?v=73059577",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-485e71cef6",
           "name": "Sumgayit FK vs Qarabag | 22:00 02/12",
           "type": "single",
@@ -168,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +148,7 @@
             "time": "00:00:00",
             "date": "03/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1236,6 +1164,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxo07gm2w_e9e347d0_20261202.png?v=e9e347d0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-3a92fcd49e",
+          "name": "Tây Ban Nha U17 vs Ireland U17 | 23:00 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3a92fcd49e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3a92fcd49e",
+                  "name": "Tây Ban Nha U17 vs Ireland U17",
+                  "streams": [
+                    {
+                      "id": "st-3a92fcd49e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-60e7e97a72",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f8347a30518e4a6f87928c3c297fac26/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Tây Ban Nha U17",
+            "team_b": "Ireland U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/n54qllh2908qvy9/image/small",
+            "time": "23:00:00",
+            "date": "03/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh94eolqwz_d99508f1_20261202.png?v=d99508f1",
             "width": 1600,
             "height": 1200
           }
