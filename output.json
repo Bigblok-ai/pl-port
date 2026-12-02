@@ -450,7 +450,7 @@
         },
         {
           "id": "pl-4dd0029035",
-          "name": "Santos vs Botafogo | 07:30 03/12",
+          "name": "Santos ( có Neymar ) vs Botafogo | 07:30 03/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -469,7 +469,7 @@
               "contents": [
                 {
                   "id": "ct-4dd0029035",
-                  "name": "Santos vs Botafogo",
+                  "name": "Santos ( có Neymar ) vs Botafogo",
                   "streams": [
                     {
                       "id": "st-4dd0029035",
@@ -501,7 +501,7 @@
           ],
           "org_metadata": {
             "league": "Brazilian Serie A",
-            "team_a": "Santos",
+            "team_a": "Santos ( có Neymar )",
             "team_b": "Botafogo",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyhvd7r1ge/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhdkymd7o/image/small",
