@@ -1680,6 +1680,294 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-b768e047da",
+          "name": "Gunma Greenwings Women vs Hisamitsu Springs Women | 11:05 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b768e047da",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b768e047da",
+                  "name": "Gunma Greenwings Women vs Hisamitsu Springs Women",
+                  "streams": [
+                    {
+                      "id": "st-b768e047da",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4ad468ce1a",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/9ea8ab3ab36845a5afe023ca214dc79e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Gunma Greenwings Women",
+            "team_b": "Hisamitsu Springs Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/djDTeKyB-v3YmnHll.png",
+            "time": "11:05:00",
+            "date": "05/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/098d7b33d801436ab3b3d79dde2680a9_5f19e0f1_20261202.png?v=5f19e0f1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-64022b0f62",
+          "name": "Okayama Seagulls Women vs Himeji Victorina Women | 12:05 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-64022b0f62",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-64022b0f62",
+                  "name": "Okayama Seagulls Women vs Himeji Victorina Women",
+                  "streams": [
+                    {
+                      "id": "st-64022b0f62",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-802848859b",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/dd6ff62f649a45cbb54e29590633c7ba/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Okayama Seagulls Women",
+            "team_b": "Himeji Victorina Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
+            "time": "12:05:00",
+            "date": "05/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/306343306f144ee08a053eaf3b453a2e_d1b7d7f5_20261202.png?v=d1b7d7f5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-254595c7c0",
+          "name": "Khánh Hòa vs TP.HCM | 14:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-254595c7c0",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-254595c7c0",
+                  "name": "Khánh Hòa vs TP.HCM",
+                  "streams": [
+                    {
+                      "id": "st-254595c7c0",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-999d30ea3c",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/18ba6db3f93544a8aafb50786b26dab4/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nam Đại hội TDTT",
+            "team_a": "Khánh Hòa",
+            "team_b": "TP.HCM",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Emblem_of_Khanhhoa_Province.svg/250px-Emblem_of_Khanhhoa_Province.svg.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
+            "time": "14:00:00",
+            "date": "05/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/d9d7aebc375d42d9b8f790329aa25c27_fb10f3c9_20261202.png?v=fb10f3c9",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-5a57d46545",
+          "name": "Quân Đội vs Quảng Ninh | 16:30 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5a57d46545",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5a57d46545",
+                  "name": "Quân Đội vs Quảng Ninh",
+                  "streams": [
+                    {
+                      "id": "st-5a57d46545",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-98a3e1f824",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/650ddbc2fe344347acf3756ae5af5cd8/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nữ Đại hội TDTT",
+            "team_a": "Quân Đội",
+            "team_b": "Quảng Ninh",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Logo_Q%C4%90NDVN.png/250px-Logo_Q%C4%90NDVN.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c2/Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png/250px-Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png",
+            "time": "16:30:00",
+            "date": "05/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/e0521b7f9225444a9c816d21748d2f36_9df7fe2e_20261202.png?v=9df7fe2e",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
