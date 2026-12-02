@@ -18,7 +18,7 @@
       "channels": [
         {
           "id": "pl-bd299b3b0b",
-          "name": "Nữ Australia vs Nữ Colombia | 15:35 02/12",
+          "name": "Nữ Australia vs Nữ Colombia",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -73,8 +73,8 @@
             "team_b": "Nữ Colombia",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkweom2wd/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/n54qllh2ee2qvy9/image/small",
-            "time": "15:35:00",
-            "date": "02/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
@@ -90,7 +90,7 @@
         },
         {
           "id": "pl-1bd98379f2",
-          "name": "Thể Công Viettel vs Persib Bandung | 17:00 02/12",
+          "name": "Thể Công Viettel vs Persib Bandung",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -145,8 +145,8 @@
             "team_b": "Persib Bandung",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohy553q1zp/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4z7xr6od/image/small",
-            "time": "17:00:00",
-            "date": "02/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LA LÀNG",
             "is_live": false,
             "cate_type": "football"
@@ -162,7 +162,7 @@
         },
         {
           "id": "pl-ef659d0060",
-          "name": "Jeonbuk Hyundai vs Gamba Osaka | 17:00 02/12",
+          "name": "Jeonbuk Hyundai vs Gamba Osaka",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -217,8 +217,8 @@
             "team_b": "Gamba Osaka",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/9k82rekhd42repz/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwxnryk0/image/small",
-            "time": "17:00:00",
-            "date": "02/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LÀNG LÁ",
             "is_live": false,
             "cate_type": "football"
@@ -234,7 +234,7 @@
         },
         {
           "id": "pl-e6fe48b45f",
-          "name": "Khánh Hòa vs Bà Rịa Vũng Tàu | 17:00 02/12",
+          "name": "Khánh Hòa vs Bà Rịa Vũng Tàu",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -289,8 +289,8 @@
             "team_b": "Bà Rịa Vũng Tàu",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/l5ergpho9d9r8k0/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/y39mp1hjk42mojx/image/small",
-            "time": "17:00:00",
-            "date": "02/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LẦY LỘI",
             "is_live": false,
             "cate_type": "football"
@@ -306,7 +306,7 @@
         },
         {
           "id": "pl-091632980d",
-          "name": "Bình Định vs Becamex Hồ Chí Minh | 18:00 02/12",
+          "name": "Bình Định vs Becamex Hồ Chí Minh",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -361,8 +361,8 @@
             "team_b": "Becamex Hồ Chí Minh",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1hxjnmojx/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8d9gq86p/image/small",
-            "time": "18:00:00",
-            "date": "02/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LONG",
             "is_live": false,
             "cate_type": "football"
@@ -378,7 +378,7 @@
         },
         {
           "id": "pl-4fd6d93fb9",
-          "name": "Port FC vs Kashima Antlers | 19:15 02/12",
+          "name": "Port FC vs Kashima Antlers",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -433,8 +433,8 @@
             "team_b": "Kashima Antlers",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/965mkyh7ykdr1ge/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhp8nm7vx/image/small",
-            "time": "19:15:00",
-            "date": "02/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LIỀU LĨNH",
             "is_live": false,
             "cate_type": "football"
@@ -450,7 +450,7 @@
         },
         {
           "id": "pl-43b5ac3f37",
-          "name": "Uniao Leiria U23 vs Felgueiras U23 | 21:00 02/12",
+          "name": "Uniao Leiria U23 vs Felgueiras U23",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -505,8 +505,8 @@
             "team_b": "Felgueiras U23",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/965mkyhz257r1ge/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/965mkyhzvjgr1ge/image/small",
-            "time": "21:00:00",
-            "date": "02/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
@@ -522,7 +522,7 @@
         },
         {
           "id": "pl-485e71cef6",
-          "name": "Sumgayit FK vs Qarabag | 22:00 02/12",
+          "name": "Sumgayit FK vs Qarabag",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -577,8 +577,8 @@
             "team_b": "Qarabag",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhk33ryk0/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhjnemd7o/image/small",
-            "time": "22:00:00",
-            "date": "02/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LẦY LỘI",
             "is_live": false,
             "cate_type": "football"
@@ -594,7 +594,7 @@
         },
         {
           "id": "pl-af33c7d045",
-          "name": "Fiorentina vs Napoli | 00:00 03/12",
+          "name": "Fiorentina vs Napoli",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -649,8 +649,8 @@
             "team_b": "Napoli",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small",
-            "time": "00:00:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LONG",
             "is_live": false,
             "cate_type": "football"
@@ -666,7 +666,7 @@
         },
         {
           "id": "pl-d40f69da59",
-          "name": "AS Roma vs Verona | 00:00 03/12",
+          "name": "AS Roma vs Verona",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -721,8 +721,8 @@
             "team_b": "Verona",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghkgdq82w/image/small",
-            "time": "00:00:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
@@ -738,7 +738,7 @@
         },
         {
           "id": "pl-7f3575cbae",
-          "name": "Bayer Leverkusen vs RB Leipzig | 00:00 03/12",
+          "name": "Bayer Leverkusen vs RB Leipzig",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -793,8 +793,8 @@
             "team_b": "RB Leipzig",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghewnq82w/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/z318q66hdleqo9j/image/small",
-            "time": "00:00:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÃM LÀNG",
             "is_live": false,
             "cate_type": "football"
@@ -810,7 +810,7 @@
         },
         {
           "id": "pl-3240014c01",
-          "name": "Real Sociedad vs Real Madrid | 01:00 03/12",
+          "name": "Real Sociedad vs Real Madrid",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -865,8 +865,8 @@
             "team_b": "Real Madrid",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4h111q86p/image/small",
-            "time": "01:00:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LẦY LỘI",
             "is_live": false,
             "cate_type": "football"
@@ -882,7 +882,7 @@
         },
         {
           "id": "pl-38f74a94db",
-          "name": "Liverpool vs Sunderland | 02:30 03/12",
+          "name": "Liverpool vs Sunderland",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -937,8 +937,8 @@
             "team_b": "Sunderland",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small",
-            "time": "02:30:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LIỀU LĨNH",
             "is_live": false,
             "cate_type": "football"
@@ -954,7 +954,7 @@
         },
         {
           "id": "pl-91765fa754",
-          "name": "Chelsea vs Crystal Palace | 02:30 03/12",
+          "name": "Chelsea vs Crystal Palace",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1009,8 +1009,8 @@
             "team_b": "Crystal Palace",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small",
-            "time": "02:30:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
@@ -1026,7 +1026,7 @@
         },
         {
           "id": "pl-03d9280637",
-          "name": "Man City vs Leeds United | 02:30 03/12",
+          "name": "Man City vs Leeds United",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1081,8 +1081,8 @@
             "team_b": "Leeds United",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small",
-            "time": "02:30:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LONG",
             "is_live": false,
             "cate_type": "football"
@@ -1098,7 +1098,7 @@
         },
         {
           "id": "pl-a4a961d4a1",
-          "name": "Brentford vs Arsenal | 03:15 03/12",
+          "name": "Brentford vs Arsenal",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1153,8 +1153,8 @@
             "team_b": "Arsenal",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
-            "time": "03:15:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LẦY LỘI",
             "is_live": false,
             "cate_type": "football"
@@ -1170,7 +1170,7 @@
         },
         {
           "id": "pl-46526af970",
-          "name": "Newcastle vs Man Utd | 03:15 03/12",
+          "name": "Newcastle vs Man Utd",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1225,8 +1225,8 @@
             "team_b": "Man Utd",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
-            "time": "03:15:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LA LÀNG",
             "is_live": false,
             "cate_type": "football"
@@ -1242,7 +1242,7 @@
         },
         {
           "id": "pl-295af235cc",
-          "name": "Barcelona vs Atl. Madrid | 03:30 03/12",
+          "name": "Barcelona vs Atl. Madrid",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1297,8 +1297,8 @@
             "team_b": "Atl. Madrid",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghodjr6od/image/small",
-            "time": "03:30:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÃM LÀNG",
             "is_live": false,
             "cate_type": "football"
@@ -1308,6 +1308,510 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyove2ryk_b6948406_20261202.png?v=b6948406",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-c1c6706641",
+          "name": "ISPE FC vs Shan United",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c1c6706641",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c1c6706641",
+                  "name": "ISPE FC vs Shan United",
+                  "streams": [
+                    {
+                      "id": "st-c1c6706641",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c0cfb5f64e",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1e19329005204dabbac2227fa99335af/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Myanmar Professional League",
+            "team_a": "ISPE FC",
+            "team_b": "Shan United",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohj71lq1zp/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1ghep3jmoep/image/small",
+            "time": "",
+            "date": "",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1nj0pq0j_c675bade_20261202.png?v=c675bade",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-274ec8810e",
+          "name": "Adelaide United vs BG Pathum United",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-274ec8810e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-274ec8810e",
+                  "name": "Adelaide United vs BG Pathum United",
+                  "streams": [
+                    {
+                      "id": "st-274ec8810e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9522cb3270",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/750d8e6d729247f2b852c84f21ecafcf/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Champions League Two",
+            "team_a": "Adelaide United",
+            "team_b": "BG Pathum United",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekhvp7erepz/image/small",
+            "time": "",
+            "date": "",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhnlk8yqvy_3d51da85_20261202.png?v=3d51da85",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-fafc366ad8",
+          "name": "Phnom Penh Crown FC vs Gangwon FC",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fafc366ad8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-fafc366ad8",
+                  "name": "Phnom Penh Crown FC vs Gangwon FC",
+                  "streams": [
+                    {
+                      "id": "st-fafc366ad8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4ebda523b3",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/beceed5f30b44456a568fe6cb75add1a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Champions League Two",
+            "team_a": "Phnom Penh Crown FC",
+            "team_b": "Gangwon FC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/2y8m4zh3egxql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h78n0q0j6/image/small",
+            "time": "",
+            "date": "",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hx97k0qo9_44d313d6_20261202.png?v=44d313d6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-3a6d3cdbd8",
+          "name": "Italy U17 vs Bỉ U17",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3a6d3cdbd8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3a6d3cdbd8",
+                  "name": "Italy U17 vs Bỉ U17",
+                  "streams": [
+                    {
+                      "id": "st-3a6d3cdbd8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-32f6c2a598",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/acdd6878d7f14b0a929a485d68bb19b6/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Italy U17",
+            "team_b": "Bỉ U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l5ergphonwjr8k0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwy4kqdyj/image/small",
+            "time": "",
+            "date": "",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7h41j6xqdy_b45d5c98_20261202.png?v=b45d5c98",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-ba18902262",
+          "name": "Croatia U17 vs Argentina U17",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ba18902262",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ba18902262",
+                  "name": "Croatia U17 vs Argentina U17",
+                  "streams": [
+                    {
+                      "id": "st-ba18902262",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-465a88e8c7",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/b974e5ccb103434fb7a55ec6838b30aa/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Croatia U17",
+            "team_b": "Argentina U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/2y8m4zh3jo9ql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h7jp3q0j6/image/small",
+            "time": "",
+            "date": "",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghkgj3yr6o_85264ea7_20261202.png?v=85264ea7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-8309730bc5",
+          "name": "Brazil U17 vs Ma Rốc U17",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8309730bc5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8309730bc5",
+                  "name": "Brazil U17 vs Ma Rốc U17",
+                  "streams": [
+                    {
+                      "id": "st-8309730bc5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-200398d83b",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d794203dad654156b966b1f723092e57/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Brazil U17",
+            "team_b": "Ma Rốc U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkg8om2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh5z5kmd7o/image/small",
+            "time": "",
+            "date": "",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxo07gm2w_e9e347d0_20261202.png?v=e9e347d0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-3a92fcd49e",
+          "name": "Tây Ban Nha U17 vs Ireland U17",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3a92fcd49e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3a92fcd49e",
+                  "name": "Tây Ban Nha U17 vs Ireland U17",
+                  "streams": [
+                    {
+                      "id": "st-3a92fcd49e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-60e7e97a72",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f8347a30518e4a6f87928c3c297fac26/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Tây Ban Nha U17",
+            "team_b": "Ireland U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/n54qllh2908qvy9/image/small",
+            "time": "",
+            "date": "",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh94eolqwz_d99508f1_20261202.png?v=d99508f1",
             "width": 1600,
             "height": 1200
           }
@@ -1395,7 +1899,7 @@
         },
         {
           "id": "pl-2de5837bfc",
-          "name": "Ninh Bình vs Vĩnh Long | 16:30 02/12",
+          "name": "Ninh Bình vs Vĩnh Long",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1450,8 +1954,8 @@
             "team_b": "Vĩnh Long",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/cc/Logo_t%E1%BB%89nh_Ninh_B%C3%ACnh.svg/250px-Logo_t%E1%BB%89nh_Ninh_B%C3%ACnh.svg.png",
             "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png",
-            "time": "16:30:00",
-            "date": "02/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LIỀU LĨNH",
             "is_live": false,
             "cate_type": "bongchuyen"
@@ -1467,7 +1971,7 @@
         },
         {
           "id": "pl-d7413830b0",
-          "name": "Hưng Yên vs Ninh Bình | 19:00 02/12",
+          "name": "Hưng Yên vs Ninh Bình",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1522,8 +2026,8 @@
             "team_b": "Ninh Bình",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/7/72/Logo_H%C6%B0ng_Y%C3%AAn.svg/250px-Logo_H%C6%B0ng_Y%C3%AAn.svg.png",
             "logo_b": "https://upload.wikimedia.org/wikipedia/vi/d/da/Logo_LP_Bank_Ninh_B%C3%ACnh.png",
-            "time": "19:00:00",
-            "date": "02/12",
+            "time": "",
+            "date": "",
             "blv": "LÃM LÀNG",
             "is_live": false,
             "cate_type": "bongchuyen"
@@ -1539,7 +2043,7 @@
         },
         {
           "id": "pl-c6a09415f2",
-          "name": "TP.HCM vs Hà Nội | 14:00 03/12",
+          "name": "TP.HCM vs Hà Nội",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1594,8 +2098,8 @@
             "team_b": "Hà Nội",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
             "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Logo_Hanoi.png/250px-Logo_Hanoi.png",
-            "time": "14:00:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LIỀU LĨNH",
             "is_live": false,
             "cate_type": "bongchuyen"
@@ -1611,7 +2115,7 @@
         },
         {
           "id": "pl-67b1ec7387",
-          "name": "TP.HCM vs Ninh Bình | 16:30 03/12",
+          "name": "TP.HCM vs Ninh Bình",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1666,8 +2170,8 @@
             "team_b": "Ninh Bình",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
             "logo_b": "https://upload.wikimedia.org/wikipedia/vi/d/da/Logo_LP_Bank_Ninh_B%C3%ACnh.png",
-            "time": "16:30:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÃM LÀNG",
             "is_live": false,
             "cate_type": "bongchuyen"
@@ -1683,7 +2187,7 @@
         },
         {
           "id": "pl-223753092d",
-          "name": "Công an Nhân dân vs Vĩnh Long | 19:00 03/12",
+          "name": "Công an Nhân dân vs Vĩnh Long",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1738,8 +2242,8 @@
             "team_b": "Vĩnh Long",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png/330px-B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png",
             "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png",
-            "time": "19:00:00",
-            "date": "03/12",
+            "time": "",
+            "date": "",
             "blv": "LÝ LIỀU LĨNH",
             "is_live": false,
             "cate_type": "bongchuyen"
