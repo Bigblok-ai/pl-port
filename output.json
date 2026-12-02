@@ -306,7 +306,7 @@
         },
         {
           "id": "pl-46526af970",
-          "name": "Newcastle vs Manchester United | 03:15 03/12",
+          "name": "Newcastle vs Man Utd | 03:15 03/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -325,7 +325,7 @@
               "contents": [
                 {
                   "id": "ct-46526af970",
-                  "name": "Newcastle vs Manchester United",
+                  "name": "Newcastle vs Man Utd",
                   "streams": [
                     {
                       "id": "st-46526af970",
@@ -358,7 +358,7 @@
           "org_metadata": {
             "league": "English Premier League",
             "team_a": "Newcastle",
-            "team_b": "Manchester United",
+            "team_b": "Man Utd",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
             "time": "03:15:00",
@@ -1164,6 +1164,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhl1gxlryk_b27b0ab1_20261203.png?v=b27b0ab1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-cc577182a7",
+          "name": "Tottenham vs Fulham | 03:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cc577182a7",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-cc577182a7",
+                  "name": "Tottenham vs Fulham",
+                  "streams": [
+                    {
+                      "id": "st-cc577182a7",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8579e2b0b3",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/721cb16540b545048bdaaaec62745f43/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Tottenham",
+            "team_b": "Fulham",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small",
+            "time": "03:00:00",
+            "date": "04/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghldz3lmoe_6e3809bc_20261203.png?v=6e3809bc",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-981dfea7be",
+          "name": "Juventus vs Sassuolo | 03:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-981dfea7be",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-981dfea7be",
+                  "name": "Juventus vs Sassuolo",
+                  "streams": [
+                    {
+                      "id": "st-981dfea7be",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-239ed01013",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/73fe3b5f39cc46838d243af0a4072885/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Coppa Italia",
+            "team_a": "Juventus",
+            "team_b": "Sassuolo",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4hn4dq86p/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh49xpr6od/image/small",
+            "time": "03:00:00",
+            "date": "04/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8gheyk25r6o_17785c69_20261203.png?v=17785c69",
             "width": 1600,
             "height": 1200
           }
