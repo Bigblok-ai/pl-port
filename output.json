@@ -879,6 +879,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-127b1daee1",
+          "name": "Al Khaleej vs Al Ittihad(KSA) | 19:55 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-127b1daee1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-127b1daee1",
+                  "name": "Al Khaleej vs Al Ittihad(KSA)",
+                  "streams": [
+                    {
+                      "id": "st-127b1daee1",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ea06f18a39",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/df26baaccc1e4ca5b106ab580aa273d2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Professional League",
+            "team_a": "Al Khaleej",
+            "team_b": "Al Ittihad(KSA)",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwzl8qdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small",
+            "time": "19:55:00",
+            "date": "04/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgpzoor51_e19fbefe_20261203.png?v=e19fbefe",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
