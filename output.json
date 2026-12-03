@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-274ec8810e",
-          "name": "Adelaide United vs BG Pathum United | 17:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-274ec8810e",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-274ec8810e",
-                  "name": "Adelaide United vs BG Pathum United",
-                  "streams": [
-                    {
-                      "id": "st-274ec8810e",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5186666a89",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/750d8e6d729247f2b852c84f21ecafcf/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Champions League Two",
-            "team_a": "Adelaide United",
-            "team_b": "BG Pathum United",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekhvp7erepz/image/small",
-            "time": "17:00:00",
-            "date": "03/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhnlk8yqvy_3d51da85_20261203.png?v=3d51da85",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-fafc366ad8",
           "name": "Phnom Penh Crown FC vs Gangwon FC | 19:15 03/12",
