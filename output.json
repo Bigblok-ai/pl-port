@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-c1c6706641",
-          "name": "ISPE FC vs Shan United | 16:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c1c6706641",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-c1c6706641",
-                  "name": "ISPE FC vs Shan United",
-                  "streams": [
-                    {
-                      "id": "st-c1c6706641",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c0cfb5f64e",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1e19329005204dabbac2227fa99335af/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Myanmar Professional League",
-            "team_a": "ISPE FC",
-            "team_b": "Shan United",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohj71lq1zp/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1ghep3jmoep/image/small",
-            "time": "16:00:00",
-            "date": "03/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1nj0pq0j_c675bade_20261203.png?v=c675bade",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-274ec8810e",
           "name": "Adelaide United vs BG Pathum United | 17:00 03/12",
