@@ -1023,6 +1023,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-b8744c7623",
+          "name": "Toulouse vs PSG | 02:45 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b8744c7623",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b8744c7623",
+                  "name": "Toulouse vs PSG",
+                  "streams": [
+                    {
+                      "id": "st-b8744c7623",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4278beba92",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d3f2af3b8dca4a89b75493d2cbc56c89/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "French Ligue 1",
+            "team_a": "Toulouse",
+            "team_b": "PSG",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh6k5q1zp/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small",
+            "time": "02:45:00",
+            "date": "05/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phjdw49m2w_13c0126e_20261204.png?v=13c0126e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-25c068dedc",
+          "name": "Bologna vs AS Roma | 02:45 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-25c068dedc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-25c068dedc",
+                  "name": "Bologna vs AS Roma",
+                  "streams": [
+                    {
+                      "id": "st-25c068dedc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4ec70c0b14",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/0dbd9e72d4974cb6992acb97ba361274/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Bologna",
+            "team_b": "AS Roma",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdw6ql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small",
+            "time": "02:45:00",
+            "date": "05/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghgejkkq82_44144c94_20261204.png?v=44144c94",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
