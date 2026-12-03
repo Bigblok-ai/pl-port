@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -84,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghkgj3yr6o_85264ea7_20261203.png?v=85264ea7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-8309730bc5",
-          "name": "Brazil U17 vs Ma Rốc U17 | 22:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8309730bc5",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-8309730bc5",
-                  "name": "Brazil U17 vs Ma Rốc U17",
-                  "streams": [
-                    {
-                      "id": "st-8309730bc5",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-200398d83b",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d794203dad654156b966b1f723092e57/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Brazil U17",
-            "team_b": "Ma Rốc U17",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkg8om2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh5z5kmd7o/image/small",
-            "time": "22:00:00",
-            "date": "03/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxo07gm2w_e9e347d0_20261203.png?v=e9e347d0",
             "width": 1600,
             "height": 1200
           }
