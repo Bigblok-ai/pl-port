@@ -116,8 +116,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-9522cb3270",
-                          "name": "LÝ LẦY LỘI",
+                          "id": "lnk-5186666a89",
+                          "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/750d8e6d729247f2b852c84f21ecafcf/index.m3u8",
@@ -147,7 +147,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekhvp7erepz/image/small",
             "time": "17:00:00",
             "date": "03/12",
-            "blv": "LÝ LẦY LỘI",
+            "blv": "LÃM LÀNG",
             "is_live": false,
             "cate_type": "football"
           },
@@ -989,8 +989,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-a5038141a8",
-                          "name": "LÃM LÀNG",
+                          "id": "lnk-7ea4f0d799",
+                          "name": "LÝ LIỀU LĨNH",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/78e20983d5b04bb9b98bca07170a0f1b/index.m3u8",
@@ -1020,7 +1020,7 @@
             "logo_b": "https://upload.wikimedia.org/wikipedia/vi/d/da/Logo_LP_Bank_Ninh_B%C3%ACnh.png",
             "time": "16:30:00",
             "date": "03/12",
-            "blv": "LÃM LÀNG",
+            "blv": "LÝ LIỀU LĨNH",
             "is_live": false,
             "cate_type": "bongchuyen"
           },
