@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-2c58056831",
-          "name": "Hy Lạp U17 vs Senegal U17 | 21:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2c58056831",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-2c58056831",
-                  "name": "Hy Lạp U17 vs Senegal U17",
-                  "streams": [
-                    {
-                      "id": "st-2c58056831",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d6fc3c886a",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1dc9e4573b4b4e6893fe5ed6fdd7babc/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Hy Lạp U17",
-            "team_b": "Senegal U17",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4586r6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhj416ql07/image/small",
-            "time": "21:00:00",
-            "date": "04/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyh84e7er1g_46aae604_20261204.png?v=46aae604",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-9d844495b8",
           "name": "Serbia U17 vs Pháp U17 | 22:00 04/12",
