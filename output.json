@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-a766414cf7",
-          "name": "Al Nassr vs Al Qadsiah | 00:30 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a766414cf7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-a766414cf7",
-                  "name": "Al Nassr vs Al Qadsiah",
-                  "streams": [
-                    {
-                      "id": "st-a766414cf7",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b6c9bfe2e9",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7d68e8bd26a34da0805750061e54e7c2/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Nassr",
-            "team_b": "Al Qadsiah",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/d23xmvkh5p0qg8n/image/small",
-            "time": "00:30:00",
-            "date": "05/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohlo31lq1z_9ad1ee45_20261205.png?v=9ad1ee45",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-abb8b969a4",
           "name": "Bayern Munich vs Paderborn 07 | 02:30 05/12",
