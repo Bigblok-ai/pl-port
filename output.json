@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-2871b03f35",
-          "name": "Galatasaray vs Caykur Rizespor | 00:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2871b03f35",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-2871b03f35",
-                  "name": "Galatasaray vs Caykur Rizespor",
-                  "streams": [
-                    {
-                      "id": "st-2871b03f35",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-55f802eeae",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/0ea99fe0710e4ae6b00545e3666e6672/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkish Super League",
-            "team_a": "Galatasaray",
-            "team_b": "Caykur Rizespor",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hp66qo9j/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghdgkr6od/image/small",
-            "time": "00:00:00",
-            "date": "05/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6191xqg8_385471cf_20261205.png?v=385471cf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-a766414cf7",
           "name": "Al Nassr vs Al Qadsiah | 00:30 05/12",
