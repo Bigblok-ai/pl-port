@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-1023fa6965",
-          "name": "Mali U17 vs Venezuela U17 | 20:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1023fa6965",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-1023fa6965",
-                  "name": "Mali U17 vs Venezuela U17",
-                  "streams": [
-                    {
-                      "id": "st-1023fa6965",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bb884eb0f7",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/587376cb37ac48d3a31c6d087dbb1dff/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Mali U17",
-            "team_b": "Venezuela U17",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohkw4oq1zp/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h717dq0j6/image/small",
-            "time": "20:00:00",
-            "date": "04/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1hd5y31moj_4d499998_20261204.png?v=4d499998",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-2c58056831",
           "name": "Hy Lạp U17 vs Senegal U17 | 21:00 04/12",
@@ -1109,6 +1037,311 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph46519r8k_2ca8fe06_20261204.png?v=2ca8fe06",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-57d09baeab",
+          "name": "Man Utd vs Coventry City | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-57d09baeab",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-57d09baeab",
+                  "name": "Man Utd vs Coventry City",
+                  "streams": [
+                    {
+                      "id": "st-57d09baeab",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6af404e470",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/47eab41bbfb0420da7da23db6d8aed57/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-a98d0f6cc0",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pull.digitalcdn.net/live/22fc7ea1cd404a33a283f4c05151308c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Man Utd",
+            "team_b": "Coventry City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh30zq1zp/image/small",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "LÝ LA LÀNG, LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2042f5124cb74d71915e361049d5ea63_bf195ff3_20261204.png?v=bf195ff3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-545b03ed1e",
+          "name": "AFC Bournemouth vs Hull City | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-545b03ed1e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-545b03ed1e",
+                  "name": "AFC Bournemouth vs Hull City",
+                  "streams": [
+                    {
+                      "id": "st-545b03ed1e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-83d7784644",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/9fc4237771864ce4bcae9b52e0fe07bf/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "AFC Bournemouth",
+            "team_b": "Hull City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zh5d9zyql0_52f8aef5_20261204.png?v=52f8aef5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-ffe8fc7e5d",
+          "name": "Aston Villa vs Crystal Palace | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ffe8fc7e5d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ffe8fc7e5d",
+                  "name": "Aston Villa vs Crystal Palace",
+                  "streams": [
+                    {
+                      "id": "st-ffe8fc7e5d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-78e34b2b16",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/667159aa66e646288bdba318fe317f4f/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Aston Villa",
+            "team_b": "Crystal Palace",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl30n0q1z_44edffe7_20261204.png?v=44edffe7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-aa2ad5149a",
+          "name": "Leeds United vs Ipswich | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-aa2ad5149a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-aa2ad5149a",
+                  "name": "Leeds United vs Ipswich",
+                  "streams": [
+                    {
+                      "id": "st-aa2ad5149a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6382a95073",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4c064935a65749b58e038bf9002ac019/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Leeds United",
+            "team_b": "Ipswich",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghge91xq82_7bfd4bc6_20261204.png?v=7bfd4bc6",
             "width": 1600,
             "height": 1200
           }
