@@ -1045,83 +1045,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-fb4953b7d1",
-          "name": "Thanh Hóa vs Hưng Yên | 19:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fb4953b7d1",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-fb4953b7d1",
-                  "name": "Thanh Hóa vs Hưng Yên",
-                  "streams": [
-                    {
-                      "id": "st-fb4953b7d1",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4ed5b173e6",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/9a41e14e811f4306a0050aca72cf995d/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nữ Đại hội TDTT",
-            "team_a": "Thanh Hóa",
-            "team_b": "Hưng Yên",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/6c/Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg/250px-Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/7/72/Logo_H%C6%B0ng_Y%C3%AAn.svg/250px-Logo_H%C6%B0ng_Y%C3%AAn.svg.png",
-            "time": "19:00:00",
-            "date": "04/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/af0210aff0424504924b57fe43920dae_5cdcc259_20261204.png?v=5cdcc259",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-b768e047da",
           "name": "Gunma Greenwings Women vs Hisamitsu Springs Women | 11:05 05/12",
