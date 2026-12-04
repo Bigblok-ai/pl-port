@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-abb8b969a4",
-          "name": "Bayern Munich vs Paderborn 07 | 02:30 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-abb8b969a4",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-abb8b969a4",
-                  "name": "Bayern Munich vs Paderborn 07",
-                  "streams": [
-                    {
-                      "id": "st-abb8b969a4",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9284dcfca4",
-                          "name": "LÝ LÀNG LÁ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/fbd799af1e3a4f2e99038d946b7515e7/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Bayern Munich",
-            "team_b": "Paderborn 07",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kn54qllh6lyqvy9/image/small",
-            "time": "02:30:00",
-            "date": "05/12",
-            "blv": "LÝ LÀNG LÁ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6nklemoj_419c14ef_20261205.png?v=419c14ef",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-b8744c7623",
           "name": "Toulouse vs PSG | 02:45 05/12",
