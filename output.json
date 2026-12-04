@@ -1112,6 +1112,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-214711a96d",
+          "name": "Bayer Leverkusen vs B. Monchengladbach | 21:30 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-214711a96d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-214711a96d",
+                  "name": "Bayer Leverkusen vs B. Monchengladbach",
+                  "streams": [
+                    {
+                      "id": "st-214711a96d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-651169f167",
+                          "name": "LÝ LÀNG LÁ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/7fa65cd5735842a9a02acd0b027e640d/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Bayer Leverkusen",
+            "team_b": "B. Monchengladbach",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghewnq82w/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh9o4r1ge/image/small",
+            "time": "21:30:00",
+            "date": "05/12",
+            "blv": "LÝ LÀNG LÁ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph46519r8k_2ca8fe06_20261204.png?v=2ca8fe06",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
