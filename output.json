@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-10bea282e0",
-          "name": "FC Tokyo vs Kawasaki Frontale | 16:30 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-10bea282e0",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-10bea282e0",
-                  "name": "FC Tokyo vs Kawasaki Frontale",
-                  "streams": [
-                    {
-                      "id": "st-10bea282e0",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-264d155922",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d319875be98f4f798f1711cada25e4c8/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Japanese J1 League",
-            "team_a": "FC Tokyo",
-            "team_b": "Kawasaki Frontale",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hd6jqo9j/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlho65ryk0/image/small",
-            "time": "16:30:00",
-            "date": "04/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyw5lvryk_933f3ff7_20261204.png?v=933f3ff7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-224bd076c4",
           "name": "Hồ Chí Minh vs Nam Định | 18:00 04/12",
@@ -1100,7 +1028,7 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1113,10 +1041,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1165,7 +1093,7 @@
             "time": "19:00:00",
             "date": "04/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
