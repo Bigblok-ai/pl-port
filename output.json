@@ -1464,6 +1464,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-6e2949f306",
+          "name": "Gunma Greenwings Women vs Hisamitsu Springs Women | 11:05 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6e2949f306",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-6e2949f306",
+                  "name": "Gunma Greenwings Women vs Hisamitsu Springs Women",
+                  "streams": [
+                    {
+                      "id": "st-6e2949f306",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-952dae28cb",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2eb60db1a13e4a50bd147c58aac36b6f/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Gunma Greenwings Women",
+            "team_b": "Hisamitsu Springs Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/djDTeKyB-v3YmnHll.png",
+            "time": "11:05:00",
+            "date": "06/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/79dd815336f34f0fa0085b87ef8c9516_5f19e0f1_20261204.png?v=5f19e0f1",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
