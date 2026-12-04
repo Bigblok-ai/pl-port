@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-798cd7307c",
-          "name": "Nhật Bản U17 vs Colombia U17 | 23:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-798cd7307c",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-798cd7307c",
-                  "name": "Nhật Bản U17 vs Colombia U17",
-                  "streams": [
-                    {
-                      "id": "st-798cd7307c",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9513a3c30c",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/643a00b2bb04425ab6c929903bebcc15/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Nhật Bản U17",
-            "team_b": "Colombia U17",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phezgm2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y0or5jhl0zzqwzv/image/small",
-            "time": "23:00:00",
-            "date": "04/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekh29ov1rep_4f4ff312_20261205.png?v=4f4ff312",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-2871b03f35",
           "name": "Galatasaray vs Caykur Rizespor | 00:00 05/12",
