@@ -1023,6 +1023,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-956b3550da",
+          "name": "TDTT Bắc Ninh vs HL Hà Tĩnh | 18:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-956b3550da",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-956b3550da",
+                  "name": "TDTT Bắc Ninh vs HL Hà Tĩnh",
+                  "streams": [
+                    {
+                      "id": "st-956b3550da",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-22e43435f4",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4ecb1f6ab3e8443b931b4d0c23d2fb2e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "TDTT Bắc Ninh",
+            "team_b": "HL Hà Tĩnh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66h06dgqo9j/image/small",
+            "time": "18:00:00",
+            "date": "05/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6g25wq86_f982d49b_20261204.png?v=f982d49b",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
