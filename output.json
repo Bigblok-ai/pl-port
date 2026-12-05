@@ -17,95 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-d5c754ab15",
-          "name": "Chelsea vs Liverpool | 19:30 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d5c754ab15",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-d5c754ab15",
-                  "name": "Chelsea vs Liverpool",
-                  "streams": [
-                    {
-                      "id": "st-d5c754ab15",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f88be9564d",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/ef3e0a8c9c564030a6024a86a5a105bd/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-a1b68fc047",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pull.digitalcdn.net/live/271e737fb6d9454d8f0e188b7df76273/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Chelsea",
-            "team_b": "Liverpool",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
-            "time": "19:30:00",
-            "date": "05/12",
-            "blv": "LÝ LA LÀNG, LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/9ca31f80e69f4b9c8399701e90c78f14_f9778c69_20261205.png?v=f9778c69",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-2fc82fc4e7",
           "name": "Monza vs Como | 21:00 05/12",
           "type": "single",
@@ -250,6 +161,78 @@
           }
         },
         {
+          "id": "pl-aa2ad5149a",
+          "name": "Leeds United vs Ipswich | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-aa2ad5149a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-aa2ad5149a",
+                  "name": "Leeds United vs Ipswich",
+                  "streams": [
+                    {
+                      "id": "st-aa2ad5149a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6382a95073",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4c064935a65749b58e038bf9002ac019/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Leeds United",
+            "team_b": "Ipswich",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "LÃM LÀNG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghge91xq82_7bfd4bc6_20261205.png?v=7bfd4bc6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-57d09baeab",
           "name": "Man Utd vs Coventry City | 22:00 05/12",
           "type": "single",
@@ -339,6 +322,78 @@
           }
         },
         {
+          "id": "pl-545b03ed1e",
+          "name": "AFC Bournemouth vs Hull City | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-545b03ed1e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-545b03ed1e",
+                  "name": "AFC Bournemouth vs Hull City",
+                  "streams": [
+                    {
+                      "id": "st-545b03ed1e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bbd625a286",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/6cb0187da5744a7bb89a9205c6c89895/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "AFC Bournemouth",
+            "team_b": "Hull City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small",
+            "time": "22:00:00",
+            "date": "05/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zh5d9zyql0_52f8aef5_20261205.png?v=52f8aef5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-ffe8fc7e5d",
           "name": "Aston Villa vs Crystal Palace | 22:00 05/12",
           "type": "single",
@@ -406,78 +461,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl30n0q1z_44edffe7_20261205.png?v=44edffe7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-aa2ad5149a",
-          "name": "Leeds United vs Ipswich | 22:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-aa2ad5149a",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-aa2ad5149a",
-                  "name": "Leeds United vs Ipswich",
-                  "streams": [
-                    {
-                      "id": "st-aa2ad5149a",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6382a95073",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4c064935a65749b58e038bf9002ac019/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Leeds United",
-            "team_b": "Ipswich",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small",
-            "time": "22:00:00",
-            "date": "05/12",
-            "blv": "LÃM LÀNG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghge91xq82_7bfd4bc6_20261205.png?v=7bfd4bc6",
             "width": 1600,
             "height": 1200
           }
@@ -1558,6 +1541,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h68n94moj_2f9a7a0c_20261205.png?v=2f9a7a0c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-9f682b5c8a",
+          "name": "Schalke 04 vs Dortmund | 21:30 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9f682b5c8a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9f682b5c8a",
+                  "name": "Schalke 04 vs Dortmund",
+                  "streams": [
+                    {
+                      "id": "st-9f682b5c8a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ddbfbd76a8",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/446b24a173674fa9928da0e6a951e68d/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Schalke 04",
+            "team_b": "Dortmund",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkvryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghe4nq82w/image/small",
+            "time": "21:30:00",
+            "date": "06/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh903w4m7v_82972b02_20261205.png?v=82972b02",
             "width": 1600,
             "height": 1200
           }
