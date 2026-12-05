@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-545b03ed1e",
-          "name": "AFC Bournemouth vs Hull City | 22:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-545b03ed1e",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-545b03ed1e",
-                  "name": "AFC Bournemouth vs Hull City",
-                  "streams": [
-                    {
-                      "id": "st-545b03ed1e",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bbd625a286",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6cb0187da5744a7bb89a9205c6c89895/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "AFC Bournemouth",
-            "team_b": "Hull City",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small",
-            "time": "22:00:00",
-            "date": "05/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zh5d9zyql0_52f8aef5_20261205.png?v=52f8aef5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-ffe8fc7e5d",
           "name": "Aston Villa vs Crystal Palace | 22:00 05/12",
           "type": "single",
@@ -155,7 +83,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl30n0q1z_44edffe7_20261205.png?v=44edffe7",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl30n0q1z_44edffe7_20261206.png?v=44edffe7",
             "width": 1600,
             "height": 1200
           }
@@ -227,7 +155,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh90ej7m7v_7ddedca9_20261205.png?v=7ddedca9",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh90ej7m7v_7ddedca9_20261206.png?v=7ddedca9",
             "width": 1600,
             "height": 1200
           }
@@ -299,7 +227,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl4e6ryo_bf195ff3_20261205.png?v=bf195ff3",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl4e6ryo_bf195ff3_20261206.png?v=bf195ff3",
             "width": 1600,
             "height": 1200
           }
@@ -371,7 +299,79 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4jozpr8k_7f98716a_20261205.png?v=7f98716a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4jozpr8k_7f98716a_20261206.png?v=7f98716a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-007a93f7ac",
+          "name": "Villarreal vs Real Sociedad | 00:30 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-007a93f7ac",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-007a93f7ac",
+                  "name": "Villarreal vs Real Sociedad",
+                  "streams": [
+                    {
+                      "id": "st-007a93f7ac",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cf18a45ad5",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/23e4d1cb108049dc9e39e39b78744c62/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Villarreal",
+            "team_b": "Real Sociedad",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hvwwrz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small",
+            "time": "00:30:00",
+            "date": "06/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whw4e2jryo_6a9dff0c_20261206.png?v=6a9dff0c",
             "width": 1600,
             "height": 1200
           }
@@ -443,79 +443,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgd410rep_a594a641_20261205.png?v=a594a641",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-007a93f7ac",
-          "name": "Villarreal vs Real Sociedad | 00:30 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-007a93f7ac",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-007a93f7ac",
-                  "name": "Villarreal vs Real Sociedad",
-                  "streams": [
-                    {
-                      "id": "st-007a93f7ac",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cf18a45ad5",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/23e4d1cb108049dc9e39e39b78744c62/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Spanish La Liga",
-            "team_a": "Villarreal",
-            "team_b": "Real Sociedad",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hvwwrz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small",
-            "time": "00:30:00",
-            "date": "06/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whw4e2jryo_6a9dff0c_20261205.png?v=6a9dff0c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgd410rep_a594a641_20261206.png?v=a594a641",
             "width": 1600,
             "height": 1200
           }
@@ -587,7 +515,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8gheo4z0r6o_758926f6_20261205.png?v=758926f6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8gheo4z0r6o_758926f6_20261206.png?v=758926f6",
             "width": 1600,
             "height": 1200
           }
@@ -659,7 +587,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvdoljmd7_79dc0c6f_20261205.png?v=79dc0c6f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvdoljmd7_79dc0c6f_20261206.png?v=79dc0c6f",
             "width": 1600,
             "height": 1200
           }
@@ -731,7 +659,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8k1zwqwz_24e3fe1e_20261205.png?v=24e3fe1e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8k1zwqwz_24e3fe1e_20261206.png?v=24e3fe1e",
             "width": 1600,
             "height": 1200
           }
@@ -803,7 +731,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghglvpwq82_307305d9_20261205.png?v=307305d9",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghglvpwq82_307305d9_20261206.png?v=307305d9",
             "width": 1600,
             "height": 1200
           }
@@ -875,7 +803,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl8p4eq1z_2c51a42c_20261205.png?v=2c51a42c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl8p4eq1z_2c51a42c_20261206.png?v=2c51a42c",
             "width": 1600,
             "height": 1200
           }
@@ -947,7 +875,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hk89gdrz8_33e29bde_20261205.png?v=33e29bde",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hk89gdrz8_33e29bde_20261206.png?v=33e29bde",
             "width": 1600,
             "height": 1200
           }
@@ -1019,7 +947,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4gy77r8k_e8b02f23_20261205.png?v=e8b02f23",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4gy77r8k_e8b02f23_20261206.png?v=e8b02f23",
             "width": 1600,
             "height": 1200
           }
@@ -1091,7 +1019,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehg729kr51_680d9be2_20261205.png?v=680d9be2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehg729kr51_680d9be2_20261206.png?v=680d9be2",
             "width": 1600,
             "height": 1200
           }
@@ -1163,7 +1091,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6jxpjqg8_be553e66_20261205.png?v=be553e66",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6jxpjqg8_be553e66_20261206.png?v=be553e66",
             "width": 1600,
             "height": 1200
           }
@@ -1235,7 +1163,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhny6dxqvy_d4c59e68_20261205.png?v=d4c59e68",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhny6dxqvy_d4c59e68_20261206.png?v=d4c59e68",
             "width": 1600,
             "height": 1200
           }
@@ -1307,7 +1235,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h68n94moj_2f9a7a0c_20261205.png?v=2f9a7a0c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h68n94moj_2f9a7a0c_20261206.png?v=2f9a7a0c",
             "width": 1600,
             "height": 1200
           }
@@ -1379,7 +1307,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh903w4m7v_82972b02_20261205.png?v=82972b02",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh903w4m7v_82972b02_20261206.png?v=82972b02",
             "width": 1600,
             "height": 1200
           }
@@ -1451,7 +1379,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghe6x5kr6o_30855745_20261205.png?v=30855745",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghe6x5kr6o_30855745_20261206.png?v=30855745",
             "width": 1600,
             "height": 1200
           }
@@ -1540,7 +1468,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/02719fd9c8d84c3a839647fe7252f8a4_20f74194_20261205.png?v=20f74194",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/02719fd9c8d84c3a839647fe7252f8a4_20f74194_20261206.png?v=20f74194",
             "width": 1600,
             "height": 1200
           }
@@ -1612,7 +1540,79 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnj03nm0v_c415a537_20261205.png?v=c415a537",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnj03nm0v_c415a537_20261206.png?v=c415a537",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-04c8e4e3b6",
+          "name": "Juventus vs Udinese | 00:00 07/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-04c8e4e3b6",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-04c8e4e3b6",
+                  "name": "Juventus vs Udinese",
+                  "streams": [
+                    {
+                      "id": "st-04c8e4e3b6",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-89ea7460e0",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/704684ca2c914b7181bc8426237bef1a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Juventus",
+            "team_b": "Udinese",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4hn4dq86p/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkgryk0/image/small",
+            "time": "00:00:00",
+            "date": "07/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phjdk42m2w_d8cda8ec_20261206.png?v=d8cda8ec",
             "width": 1600,
             "height": 1200
           }
@@ -1693,7 +1693,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/79dd815336f34f0fa0085b87ef8c9516_5f19e0f1_20261205.png?v=5f19e0f1",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/79dd815336f34f0fa0085b87ef8c9516_5f19e0f1_20261206.png?v=5f19e0f1",
             "width": 1600,
             "height": 1200
           }
@@ -1765,7 +1765,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/24c488d8983442c193c41e4293401acd_d1b7d7f5_20261205.png?v=d1b7d7f5",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/24c488d8983442c193c41e4293401acd_d1b7d7f5_20261206.png?v=d1b7d7f5",
             "width": 1600,
             "height": 1200
           }
@@ -1837,7 +1837,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/9952c13516d745c18ab6646755f112c2_c7c691ef_20261205.png?v=c7c691ef",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/9952c13516d745c18ab6646755f112c2_c7c691ef_20261206.png?v=c7c691ef",
             "width": 1600,
             "height": 1200
           }
@@ -1909,7 +1909,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1e2e61a0fb8d47049e926068f9395f9d_253113ee_20261205.png?v=253113ee",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1e2e61a0fb8d47049e926068f9395f9d_253113ee_20261206.png?v=253113ee",
             "width": 1600,
             "height": 1200
           }
@@ -1981,7 +1981,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2cce272aff40463da738a6d769959740_457001d8_20261205.png?v=457001d8",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2cce272aff40463da738a6d769959740_457001d8_20261206.png?v=457001d8",
             "width": 1600,
             "height": 1200
           }
