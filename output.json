@@ -1345,6 +1345,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-9deb48aec0",
+          "name": "Hà Nội FC vs XM Hải Phòng FC | 19:15 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9deb48aec0",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9deb48aec0",
+                  "name": "Hà Nội FC vs XM Hải Phòng FC",
+                  "streams": [
+                    {
+                      "id": "st-9deb48aec0",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9655b20511",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/52e5375fabf44187b9e0730267a81dd6/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "Hà Nội FC",
+            "team_b": "XM Hải Phòng FC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1ghen9wmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4n15moep/image/small",
+            "time": "19:15:00",
+            "date": "06/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehg729kr51_680d9be2_20261205.png?v=680d9be2",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
