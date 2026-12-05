@@ -1642,6 +1642,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-814c9e19d9",
+          "name": "TP Hồ Chí Minh vs Quảng Ninh | 14:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-814c9e19d9",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-814c9e19d9",
+                  "name": "TP Hồ Chí Minh vs Quảng Ninh",
+                  "streams": [
+                    {
+                      "id": "st-814c9e19d9",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f49ca81f48",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/a833c5b65dc040a9b15c2a1b6d8b09af/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nữ Đại hội TDTT",
+            "team_a": "TP Hồ Chí Minh",
+            "team_b": "Quảng Ninh",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c2/Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png/250px-Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png",
+            "time": "14:00:00",
+            "date": "06/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/9952c13516d745c18ab6646755f112c2_c7c691ef_20261205.png?v=c7c691ef",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-3ff407aae9",
+          "name": "Hà Nội vs Hưng Yên | 19:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3ff407aae9",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3ff407aae9",
+                  "name": "Hà Nội vs Hưng Yên",
+                  "streams": [
+                    {
+                      "id": "st-3ff407aae9",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-27d855ad23",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/e005397cf53d4e63baadf16b1ee909eb/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nữ Đại hội TDTT",
+            "team_a": "Hà Nội",
+            "team_b": "Hưng Yên",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Logo_Hanoi.png/250px-Logo_Hanoi.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/7/72/Logo_H%C6%B0ng_Y%C3%AAn.svg/250px-Logo_H%C6%B0ng_Y%C3%AAn.svg.png",
+            "time": "19:00:00",
+            "date": "06/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2cce272aff40463da738a6d769959740_457001d8_20261205.png?v=457001d8",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
