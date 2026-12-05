@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-2fc82fc4e7",
-          "name": "Monza vs Como | 21:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2fc82fc4e7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-2fc82fc4e7",
-                  "name": "Monza vs Como",
-                  "streams": [
-                    {
-                      "id": "st-2fc82fc4e7",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e7e386bf1a",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/e29102ab8a524bacb2afc46dad97af56/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italian Serie A",
-            "team_a": "Monza",
-            "team_b": "Como",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l7oqdehn42er510/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hnz4q0j6/image/small",
-            "time": "21:00:00",
-            "date": "05/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1j7wgq0j_f4fb2554_20261205.png?v=f4fb2554",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-214711a96d",
           "name": "Bayer Leverkusen vs B. Monchengladbach | 21:30 05/12",
