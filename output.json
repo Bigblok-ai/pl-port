@@ -1417,6 +1417,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-1eb8828739",
+          "name": "Everton vs Fulham | 21:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1eb8828739",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1eb8828739",
+                  "name": "Everton vs Fulham",
+                  "streams": [
+                    {
+                      "id": "st-1eb8828739",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-68922bd22d",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/667e1aeaa0f144c5bd2b96ebddd0fb76/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Everton",
+            "team_b": "Fulham",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small",
+            "time": "21:00:00",
+            "date": "06/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhny6dxqvy_d4c59e68_20261205.png?v=d4c59e68",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-9a6eaa197f",
+          "name": "Newcastle vs Sunderland | 21:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9a6eaa197f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9a6eaa197f",
+                  "name": "Newcastle vs Sunderland",
+                  "streams": [
+                    {
+                      "id": "st-9a6eaa197f",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-66984c0470",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2becba35b385462e9da27d044cd4256d/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Newcastle",
+            "team_b": "Sunderland",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small",
+            "time": "21:00:00",
+            "date": "06/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h68n94moj_2f9a7a0c_20261205.png?v=2f9a7a0c",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
