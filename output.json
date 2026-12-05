@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-07fad97d15",
-          "name": "Barcelona vs Celta | 03:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-07fad97d15",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-07fad97d15",
-                  "name": "Barcelona vs Celta",
-                  "streams": [
-                    {
-                      "id": "st-07fad97d15",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f6a5474a44",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/08824db21853450ea1a0271311ba1920/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Spanish La Liga",
-            "team_a": "Barcelona",
-            "team_b": "Celta",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zh90gql07/image/small",
-            "time": "03:00:00",
-            "date": "06/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8k1zwqwz_24e3fe1e_20261206.png?v=24e3fe1e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-cefad416b0",
           "name": "Persebaya vs Persib Bandung | 15:30 06/12",
