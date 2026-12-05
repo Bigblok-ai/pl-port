@@ -1129,6 +1129,294 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-cefad416b0",
+          "name": "Persebaya vs Persib Bandung | 15:30 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cefad416b0",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-cefad416b0",
+                  "name": "Persebaya vs Persib Bandung",
+                  "streams": [
+                    {
+                      "id": "st-cefad416b0",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-14bf35c887",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/7a083921b3504d58acd288d901ae77f2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Indonesian Super League",
+            "team_a": "Persebaya",
+            "team_b": "Persib Bandung",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/k82rekh931jrepz/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4z7xr6od/image/small",
+            "time": "15:30:00",
+            "date": "06/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghglvpwq82_307305d9_20261205.png?v=307305d9",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-1096e7004c",
+          "name": "Bà Rịa Vũng Tàu vs Đồng Tháp | 17:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1096e7004c",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1096e7004c",
+                  "name": "Bà Rịa Vũng Tàu vs Đồng Tháp",
+                  "streams": [
+                    {
+                      "id": "st-1096e7004c",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d6e354f98f",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/81a56edfab5d4db88fa94f5325a4acb3/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National First Class League",
+            "team_a": "Bà Rịa Vũng Tàu",
+            "team_b": "Đồng Tháp",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y39mp1hjk42mojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4wxymoep/image/small",
+            "time": "17:00:00",
+            "date": "06/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl8p4eq1z_2c51a42c_20261205.png?v=2c51a42c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-bb97494adc",
+          "name": "Ninh Bình vs Công An Hà Nội | 18:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bb97494adc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-bb97494adc",
+                  "name": "Ninh Bình vs Công An Hà Nội",
+                  "streams": [
+                    {
+                      "id": "st-bb97494adc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7d9aa421a6",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/281c914f5e344b7f9a51b6e6d4d240f4/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "Ninh Bình",
+            "team_b": "Công An Hà Nội",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hny0vrz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/23xmvkho9w9qg8n/image/small",
+            "time": "18:00:00",
+            "date": "06/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hk89gdrz8_33e29bde_20261205.png?v=33e29bde",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-937ece79a5",
+          "name": "Sông Lam Nghệ An vs Thanh Hóa | 18:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-937ece79a5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-937ece79a5",
+                  "name": "Sông Lam Nghệ An vs Thanh Hóa",
+                  "streams": [
+                    {
+                      "id": "st-937ece79a5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e2644d3ea6",
+                          "name": "LÝ LÀNG LÁ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/650c2f541b3747e89316366f06d11308/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "Sông Lam Nghệ An",
+            "team_b": "Thanh Hóa",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohkz16q1zp/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8kw3q86p/image/small",
+            "time": "18:00:00",
+            "date": "06/12",
+            "blv": "LÝ LÀNG LÁ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4gy77r8k_e8b02f23_20261205.png?v=e8b02f23",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
