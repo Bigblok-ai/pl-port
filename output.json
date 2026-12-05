@@ -1278,83 +1278,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-64022b0f62",
-          "name": "Okayama Seagulls Women vs Himeji Victorina Women | 12:05 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-64022b0f62",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-64022b0f62",
-                  "name": "Okayama Seagulls Women vs Himeji Victorina Women",
-                  "streams": [
-                    {
-                      "id": "st-64022b0f62",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-802848859b",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/dd6ff62f649a45cbb54e29590633c7ba/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "SV.League Women",
-            "team_a": "Okayama Seagulls Women",
-            "team_b": "Himeji Victorina Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
-            "time": "12:05:00",
-            "date": "05/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/306343306f144ee08a053eaf3b453a2e_d1b7d7f5_20261205.png?v=d1b7d7f5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-254595c7c0",
           "name": "Khánh Hòa vs TP.HCM | 14:00 05/12",
