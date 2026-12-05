@@ -1599,6 +1599,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-1e236df99e",
+          "name": "Athletic Bilbao vs Real Madrid | 22:15 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1e236df99e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1e236df99e",
+                  "name": "Athletic Bilbao vs Real Madrid",
+                  "streams": [
+                    {
+                      "id": "st-1e236df99e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3f5a77587f",
+                          "name": "LÝ LÀNG LÁ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/7ca733763811448d99a3961d30d20600/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Athletic Bilbao",
+            "team_b": "Real Madrid",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhd6yqwzv/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4h111q86p/image/small",
+            "time": "22:15:00",
+            "date": "06/12",
+            "blv": "LÝ LÀNG LÁ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghe6x5kr6o_30855745_20261205.png?v=30855745",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
