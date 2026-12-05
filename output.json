@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-90455e4ede",
-          "name": "Hoàng Anh Gia Lai vs Bình Phước | 17:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-90455e4ede",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-90455e4ede",
-                  "name": "Hoàng Anh Gia Lai vs Bình Phước",
-                  "streams": [
-                    {
-                      "id": "st-90455e4ede",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f6b3f3c52c",
-                          "name": "LÝ LÀNG LÁ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/836ff2e0492e41ed9f03577efc088622/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "Hoàng Anh Gia Lai",
-            "team_b": "Bình Phước",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyhpy5r1ge/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4he7kjq86p/image/small",
-            "time": "17:00:00",
-            "date": "05/12",
-            "blv": "LÝ LÀNG LÁ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghl67g9moe_364e1b14_20261205.png?v=364e1b14",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-956b3550da",
           "name": "TDTT Bắc Ninh vs HL Hà Tĩnh | 18:00 05/12",
           "type": "single",
@@ -168,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -237,7 +165,7 @@
             "time": "19:30:00",
             "date": "05/12",
             "blv": "LÝ LA LÀNG, LÝ LONG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
