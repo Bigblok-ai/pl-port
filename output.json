@@ -1284,8 +1284,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-254595c7c0",
-          "name": "Khánh Hòa vs TP.HCM | 14:00 05/12",
+          "id": "pl-5a57d46545",
+          "name": "Quân Đội vs Quảng Ninh | 16:30 05/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1295,78 +1295,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-254595c7c0",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-254595c7c0",
-                  "name": "Khánh Hòa vs TP.HCM",
-                  "streams": [
-                    {
-                      "id": "st-254595c7c0",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-999d30ea3c",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/18ba6db3f93544a8aafb50786b26dab4/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nam Đại hội TDTT",
-            "team_a": "Khánh Hòa",
-            "team_b": "TP.HCM",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Emblem_of_Khanhhoa_Province.svg/250px-Emblem_of_Khanhhoa_Province.svg.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
-            "time": "14:00:00",
-            "date": "05/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/d9d7aebc375d42d9b8f790329aa25c27_fb10f3c9_20261205.png?v=fb10f3c9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-5a57d46545",
-          "name": "Quân Đội vs Quảng Ninh | 16:30 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1415,7 +1343,7 @@
             "time": "16:30:00",
             "date": "05/12",
             "blv": "LÝ LIỀU LĨNH",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
