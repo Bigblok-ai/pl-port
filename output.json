@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-214711a96d",
-          "name": "Bayer Leverkusen vs B. Monchengladbach | 21:30 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-214711a96d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-214711a96d",
-                  "name": "Bayer Leverkusen vs B. Monchengladbach",
-                  "streams": [
-                    {
-                      "id": "st-214711a96d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-651169f167",
-                          "name": "LÝ LÀNG LÁ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7fa65cd5735842a9a02acd0b027e640d/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Bayer Leverkusen",
-            "team_b": "B. Monchengladbach",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghewnq82w/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh9o4r1ge/image/small",
-            "time": "21:30:00",
-            "date": "05/12",
-            "blv": "LÝ LÀNG LÁ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph46519r8k_2ca8fe06_20261205.png?v=2ca8fe06",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-545b03ed1e",
           "name": "AFC Bournemouth vs Hull City | 22:00 05/12",
@@ -1596,6 +1524,167 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghe6x5kr6o_30855745_20261205.png?v=30855745",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-1e8e878dd8",
+          "name": "Tottenham vs Arsenal | 23:30 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1e8e878dd8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1e8e878dd8",
+                  "name": "Tottenham vs Arsenal",
+                  "streams": [
+                    {
+                      "id": "st-1e8e878dd8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d77a1c8b42",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/739ff13112ab472196c0594bbdff04f0/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-8c0863ec30",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pull.digitalcdn.net/live/1ec53eacf5fb43c692a45a9ccdb7613f/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Tottenham",
+            "team_b": "Arsenal",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
+            "time": "23:30:00",
+            "date": "06/12",
+            "blv": "LÝ LA LÀNG, LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/02719fd9c8d84c3a839647fe7252f8a4_20f74194_20261205.png?v=20f74194",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-39cc268c28",
+          "name": "Elversberg vs Stuttgart | 23:30 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-39cc268c28",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-39cc268c28",
+                  "name": "Elversberg vs Stuttgart",
+                  "streams": [
+                    {
+                      "id": "st-39cc268c28",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-238b41b0f6",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/88779d93fcb240fcaddc8e602e3fed32/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Elversberg",
+            "team_b": "Stuttgart",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hop0q0j6/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phd7em2wd/image/small",
+            "time": "23:30:00",
+            "date": "06/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnj03nm0v_c415a537_20261205.png?v=c415a537",
             "width": 1600,
             "height": 1200
           }
