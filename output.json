@@ -726,8 +726,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-994f130f8c",
-                          "name": "LÝ LẠNH LÙNG",
+                          "id": "lnk-b4489642ef",
+                          "name": "LÝ LIỀU LĨNH",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/cc20c237231042a585eb64fdbe4b4199/index.m3u8",
@@ -757,7 +757,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9z9q82w/image/small",
             "time": "22:15:00",
             "date": "05/12",
-            "blv": "LÝ LẠNH LÙNG",
+            "blv": "LÝ LIỀU LĨNH",
             "is_live": false,
             "cate_type": "football"
           },
