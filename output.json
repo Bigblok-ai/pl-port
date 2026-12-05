@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-ac24d198c7",
-          "name": "Lâm Đồng vs Hung Yen | 15:30 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ac24d198c7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ac24d198c7",
-                  "name": "Lâm Đồng vs Hung Yen",
-                  "streams": [
-                    {
-                      "id": "st-ac24d198c7",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-df43929947",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/8032252d04d74877986a14160749fbdc/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National First Class League",
-            "team_a": "Lâm Đồng",
-            "team_b": "Hung Yen",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghg9nkr6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h9k60q86p/image/small",
-            "time": "15:30:00",
-            "date": "05/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4gdy2r8k_2f1f62ca_20261205.png?v=2f1f62ca",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-90455e4ede",
           "name": "Hoàng Anh Gia Lai vs Bình Phước | 17:00 05/12",
