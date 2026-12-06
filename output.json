@@ -1625,6 +1625,294 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-8441f7e5f4",
+          "name": "NEC Red Rockets Women vs Eczacibasi Women | 20:00 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8441f7e5f4",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8441f7e5f4",
+                  "name": "NEC Red Rockets Women vs Eczacibasi Women",
+                  "streams": [
+                    {
+                      "id": "st-8441f7e5f4",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f0f393d211",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d2356acb91ff4f14a45d72ef47a44478/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vô địch Thế giới các CLB Women",
+            "team_a": "NEC Red Rockets Women",
+            "team_b": "Eczacibasi Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
+            "time": "20:00:00",
+            "date": "08/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/9761e441dcda4977ab936da55d9a8e85_fcbf7afe_20261206.png?v=fcbf7afe",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-f01bea0cc5",
+          "name": "Vakifbank Women vs Zhetysu Women | 23:30 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f01bea0cc5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-f01bea0cc5",
+                  "name": "Vakifbank Women vs Zhetysu Women",
+                  "streams": [
+                    {
+                      "id": "st-f01bea0cc5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-318e979ba5",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/9d51744809814a4c8e80550ad67123b2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vô địch Thế giới các CLB Women",
+            "team_a": "Vakifbank Women",
+            "team_b": "Zhetysu Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/4pts8pWg-EchZz4j3.png",
+            "time": "23:30:00",
+            "date": "08/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/630723aca24b449288a3c81b18b336c5_605f4e76_20261206.png?v=605f4e76",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-8cf4497de4",
+          "name": "Vakifbank Women vs Al Ahly Women | 20:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8cf4497de4",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8cf4497de4",
+                  "name": "Vakifbank Women vs Al Ahly Women",
+                  "streams": [
+                    {
+                      "id": "st-8cf4497de4",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-314c4e4622",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/11be0e1242df442596fac1dbdb3e6c45/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vô địch Thế giới các CLB Women",
+            "team_a": "Vakifbank Women",
+            "team_b": "Al Ahly Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/t6mMqfXg-WlsdGN3i.png",
+            "time": "20:00:00",
+            "date": "09/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/224808fac8ab4937b883d32c4904abb8_33a3bb07_20261206.png?v=33a3bb07",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-f8260c5679",
+          "name": "NEC Red Rockets Women vs Alianza Lima Women | 23:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f8260c5679",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-f8260c5679",
+                  "name": "NEC Red Rockets Women vs Alianza Lima Women",
+                  "streams": [
+                    {
+                      "id": "st-f8260c5679",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-acebbc75cd",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/eb35e12b43014326ae8eb520f6fe7f4b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vô địch Thế giới các CLB Women",
+            "team_a": "NEC Red Rockets Women",
+            "team_b": "Alianza Lima Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/2yQrOAhl-AccabXmc.png",
+            "time": "23:30:00",
+            "date": "09/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a3502c15334046beaa36c5eafdeed276_1a1f052f_20261206.png?v=1a1f052f",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
