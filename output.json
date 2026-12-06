@@ -1261,7 +1261,7 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1274,10 +1274,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1326,7 +1326,7 @@
             "time": "11:05:00",
             "date": "06/12",
             "blv": "LÝ LIỀU LĨNH",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
@@ -1484,7 +1484,7 @@
         },
         {
           "id": "pl-069a84ee14",
-          "name": "Đà Nẵng vs Vĩnh Long | 16:30 06/12",
+          "name": "TP Hồ Chí Minh vs Vĩnh Long | 16:30 06/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1503,7 +1503,7 @@
               "contents": [
                 {
                   "id": "ct-069a84ee14",
-                  "name": "Đà Nẵng vs Vĩnh Long",
+                  "name": "TP Hồ Chí Minh vs Vĩnh Long",
                   "streams": [
                     {
                       "id": "st-069a84ee14",
@@ -1535,9 +1535,9 @@
           ],
           "org_metadata": {
             "league": "Nam Đại hội TDTT",
-            "team_a": "Đà Nẵng",
+            "team_a": "TP Hồ Chí Minh",
             "team_b": "Vĩnh Long",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
             "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png",
             "time": "16:30:00",
             "date": "06/12",
@@ -1549,7 +1549,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1e2e61a0fb8d47049e926068f9395f9d_253113ee_20261206.png?v=253113ee",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1e2e61a0fb8d47049e926068f9395f9d_2a9555cb_20261206.png?v=2a9555cb",
             "width": 1600,
             "height": 1200
           }
