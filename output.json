@@ -1167,6 +1167,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-9adb98a88e",
+          "name": "Sevilla vs Malaga | 03:00 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9adb98a88e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9adb98a88e",
+                  "name": "Sevilla vs Malaga",
+                  "streams": [
+                    {
+                      "id": "st-9adb98a88e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-534532ac5e",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/eb79e85122574910bc127cb7a9581715/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Sevilla",
+            "team_b": "Malaga",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hokxq0j6/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9k82rekh4eerepz/image/small",
+            "time": "03:00:00",
+            "date": "08/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnj1z3m0v_1ccc7f00_20261207.png?v=1ccc7f00",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
