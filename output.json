@@ -1337,6 +1337,294 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-5c70899958",
+          "name": "Ninh Bình vs Tây Ninh | 16:30 07/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5c70899958",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5c70899958",
+                  "name": "Ninh Bình vs Tây Ninh",
+                  "streams": [
+                    {
+                      "id": "st-5c70899958",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2f6b03badf",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/bd3d63fd1e954198aaa8103ea0dce3e1/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nữ Đại hội TDTT",
+            "team_a": "Ninh Bình",
+            "team_b": "Tây Ninh",
+            "logo_a": "https://upload.wikimedia.org/wikipedia/vi/d/da/Logo_LP_Bank_Ninh_B%C3%ACnh.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/3/36/Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png/250px-Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png",
+            "time": "16:30:00",
+            "date": "07/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/e052360781564479950f14a65fd9d5f0_d64b49fb_20261206.png?v=d64b49fb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-6b209ef2fc",
+          "name": "Đà Nẵng vs Ninh Bình | 19:00 07/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6b209ef2fc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-6b209ef2fc",
+                  "name": "Đà Nẵng vs Ninh Bình",
+                  "streams": [
+                    {
+                      "id": "st-6b209ef2fc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-628b603c9c",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/c1f94bd1a741494fb5929ba45a52b38f/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nam Đại hội TDTT",
+            "team_a": "Đà Nẵng",
+            "team_b": "Ninh Bình",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png",
+            "logo_b": "https://upload.wikimedia.org/wikipedia/vi/d/da/Logo_LP_Bank_Ninh_B%C3%ACnh.png",
+            "time": "19:00:00",
+            "date": "07/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/59f71c6ca09f4ca1a54a942e6d0cea8e_5ce2403c_20261206.png?v=5ce2403c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-0ba2a15878",
+          "name": "Quân Đội vs Thanh Hóa | 14:00 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0ba2a15878",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0ba2a15878",
+                  "name": "Quân Đội vs Thanh Hóa",
+                  "streams": [
+                    {
+                      "id": "st-0ba2a15878",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c3d09d4c15",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ba4a7678dbd744da8276f570ba5773fb/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nữ Đại hội TDTT",
+            "team_a": "Quân Đội",
+            "team_b": "Thanh Hóa",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Logo_Q%C4%90NDVN.png/250px-Logo_Q%C4%90NDVN.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/6c/Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg/250px-Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg.png",
+            "time": "14:00:00",
+            "date": "08/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/7457e3e95bd345c88debd24a6d266e73_e0a24282_20261206.png?v=e0a24282",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-3fb1383023",
+          "name": "Quân Đội vs Hà Nội | 16:30 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3fb1383023",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3fb1383023",
+                  "name": "Quân Đội vs Hà Nội",
+                  "streams": [
+                    {
+                      "id": "st-3fb1383023",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-364256a2fa",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/c5fb2d9ccaf9495e8e703579369dba76/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nam Đại hội TDTT",
+            "team_a": "Quân Đội",
+            "team_b": "Hà Nội",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Logo_Q%C4%90NDVN.png/250px-Logo_Q%C4%90NDVN.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Logo_Hanoi.png/250px-Logo_Hanoi.png",
+            "time": "16:30:00",
+            "date": "08/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4755e8a8ef454ffbb88ead49d10eeb69_2b0624aa_20261206.png?v=2b0624aa",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
