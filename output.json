@@ -1256,6 +1256,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-1db09cc942",
+          "name": "PT Prachuap FC vs BG Pathum United | 19:00 07/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1db09cc942",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1db09cc942",
+                  "name": "PT Prachuap FC vs BG Pathum United",
+                  "streams": [
+                    {
+                      "id": "st-1db09cc942",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bc6fc000ff",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/32e480e631df451b9121098cd1b661ca/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Thai League 1",
+            "team_a": "PT Prachuap FC",
+            "team_b": "BG Pathum United",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/zp5rzgh714lq82w/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekhvp7erepz/image/small",
+            "time": "19:00:00",
+            "date": "07/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhv9zjnmd7_905673d8_20261206.png?v=905673d8",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
