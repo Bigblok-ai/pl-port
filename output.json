@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-9f682b5c8a",
-          "name": "Schalke 04 vs Dortmund | 21:30 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9f682b5c8a",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9f682b5c8a",
-                  "name": "Schalke 04 vs Dortmund",
-                  "streams": [
-                    {
-                      "id": "st-9f682b5c8a",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ddbfbd76a8",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/446b24a173674fa9928da0e6a951e68d/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Schalke 04",
-            "team_b": "Dortmund",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkvryk0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghe4nq82w/image/small",
-            "time": "21:30:00",
-            "date": "06/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh903w4m7v_82972b02_20261206.png?v=82972b02",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-1e236df99e",
           "name": "Athletic Bilbao vs Real Madrid | 22:15 06/12",
           "type": "single",
@@ -329,10 +257,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -381,7 +309,7 @@
             "time": "00:00:00",
             "date": "07/12",
             "blv": "LÝ LẦY LỘI",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
