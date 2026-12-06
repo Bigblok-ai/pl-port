@@ -1256,6 +1256,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-994220e09a",
+          "name": "SHB Đà Nẵng vs Thể Công Viettel | 18:00 07/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-994220e09a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-994220e09a",
+                  "name": "SHB Đà Nẵng vs Thể Công Viettel",
+                  "streams": [
+                    {
+                      "id": "st-994220e09a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-34e7cc8fae",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/220da5e831134318a51895669af326a1/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "SHB Đà Nẵng",
+            "team_b": "Thể Công Viettel",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhg9k9ryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryohy553q1zp/image/small",
+            "time": "18:00:00",
+            "date": "07/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl8496q1z_769ba0e3_20261206.png?v=769ba0e3",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
