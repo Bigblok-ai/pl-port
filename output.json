@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-1db09cc942",
-          "name": "PT Prachuap FC vs BG Pathum United | 19:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1db09cc942",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-1db09cc942",
-                  "name": "PT Prachuap FC vs BG Pathum United",
-                  "streams": [
-                    {
-                      "id": "st-1db09cc942",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bc6fc000ff",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/32e480e631df451b9121098cd1b661ca/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Thai League 1",
-            "team_a": "PT Prachuap FC",
-            "team_b": "BG Pathum United",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/zp5rzgh714lq82w/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekhvp7erepz/image/small",
-            "time": "19:00:00",
-            "date": "07/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhv9zjnmd7_905673d8_20261207.png?v=905673d8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-8a31cfade7",
           "name": "Nhật Bản U17 vs Pháp U17 | 20:00 07/12",
@@ -1092,6 +1020,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnlnn8m0v_4107cc9d_20261207.png?v=4107cc9d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-9902c5018d",
+          "name": "Manchester Utd U19 vs RB Leipzig U19 | 21:00 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9902c5018d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9902c5018d",
+                  "name": "Manchester Utd U19 vs RB Leipzig U19",
+                  "streams": [
+                    {
+                      "id": "st-9902c5018d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bab3550d8c",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d13c075a1be44ed1aba60aef787fc6d1/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Youth League",
+            "team_a": "Manchester Utd U19",
+            "team_b": "RB Leipzig U19",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlnx2qwzv/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh09npmd7o/image/small",
+            "time": "21:00:00",
+            "date": "08/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh9v99wm7v_f86bade2_20261207.png?v=f86bade2",
             "width": 1600,
             "height": 1200
           }
