@@ -1023,6 +1023,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-b9bf4c3f69",
+          "name": "Madura United vs Bali United | 19:00 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b9bf4c3f69",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b9bf4c3f69",
+                  "name": "Madura United vs Bali United",
+                  "streams": [
+                    {
+                      "id": "st-b9bf4c3f69",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-44e36e1004",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d4776fe4cab945a99c1950b81734d434/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Indonesian Super League",
+            "team_a": "Madura United",
+            "team_b": "Bali United",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7h1381qdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small",
+            "time": "19:00:00",
+            "date": "08/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhk6de8r1g_ed1a0647_20261207.png?v=ed1a0647",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
