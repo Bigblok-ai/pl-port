@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-610740145e",
-          "name": "Tây Ban Nha U17 vs Argentina U17 | 23:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-610740145e",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-610740145e",
-                  "name": "Tây Ban Nha U17 vs Argentina U17",
-                  "streams": [
-                    {
-                      "id": "st-610740145e",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-de2bf7eb21",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/5c3a202ce71f40f092de72c982b00277/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Tây Ban Nha U17",
-            "team_b": "Argentina U17",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h7jp3q0j6/image/small",
-            "time": "23:00:00",
-            "date": "07/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehj6le7r51_fda39d8f_20261208.png?v=fda39d8f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-060e6071d3",
           "name": "Venezia vs Sassuolo | 00:30 08/12",
