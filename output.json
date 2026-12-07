@@ -1023,6 +1023,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-7abfb09e45",
+          "name": "Bayern Munchen U19 vs Slavia Praha U19 | 22:00 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7abfb09e45",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7abfb09e45",
+                  "name": "Bayern Munchen U19 vs Slavia Praha U19",
+                  "streams": [
+                    {
+                      "id": "st-7abfb09e45",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7643aa93dd",
+                          "name": "LÝ LÀNG LÁ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/73df8ba89af848dfad6112e03c69e035/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Youth League",
+            "team_a": "Bayern Munchen U19",
+            "team_b": "Slavia Praha U19",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/2y8m4zh34ovql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jw2r09hl804rz84/image/small",
+            "time": "22:00:00",
+            "date": "08/12",
+            "blv": "LÝ LÀNG LÁ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghg8ggkq82_9069a4e6_20261207.png?v=9069a4e6",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
