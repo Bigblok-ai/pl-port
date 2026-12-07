@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-994220e09a",
-          "name": "SHB Đà Nẵng vs Thể Công Viettel | 18:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-994220e09a",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-994220e09a",
-                  "name": "SHB Đà Nẵng vs Thể Công Viettel",
-                  "streams": [
-                    {
-                      "id": "st-994220e09a",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-34e7cc8fae",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/220da5e831134318a51895669af326a1/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "SHB Đà Nẵng",
-            "team_b": "Thể Công Viettel",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhg9k9ryk0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryohy553q1zp/image/small",
-            "time": "18:00:00",
-            "date": "07/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl8496q1z_769ba0e3_20261207.png?v=769ba0e3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-1db09cc942",
           "name": "PT Prachuap FC vs BG Pathum United | 19:00 07/12",
           "type": "single",
@@ -240,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,7 +220,7 @@
             "time": "20:45:00",
             "date": "07/12",
             "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1092,6 +1020,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhk6de8r1g_ed1a0647_20261207.png?v=ed1a0647",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-cf1f930765",
+          "name": "Napoli Youth vs Club Brugge U19 | 20:00 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cf1f930765",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-cf1f930765",
+                  "name": "Napoli Youth vs Club Brugge U19",
+                  "streams": [
+                    {
+                      "id": "st-cf1f930765",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-710b171e88",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/37b3ab0896414d168753ed1d1abc37b0/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Youth League",
+            "team_a": "Napoli Youth",
+            "team_b": "Club Brugge U19",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/23xmvkhowdeqg8n/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jw2r09hnd66rz84/image/small",
+            "time": "20:00:00",
+            "date": "08/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnlnn8m0v_4107cc9d_20261207.png?v=4107cc9d",
             "width": 1600,
             "height": 1200
           }
