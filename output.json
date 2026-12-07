@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-541b3cce03",
-          "name": "Yangon City vs ISPE FC | 16:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-541b3cce03",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-541b3cce03",
-                  "name": "Yangon City vs ISPE FC",
-                  "streams": [
-                    {
-                      "id": "st-541b3cce03",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d973633ae2",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/c949f81bdd254bf198bd73423701a629/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Myanmar Professional League",
-            "team_a": "Yangon City",
-            "team_b": "ISPE FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/k82rekh1035repz/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryohj71lq1zp/image/small",
-            "time": "16:00:00",
-            "date": "07/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1njzpq0j_ba1e1300_20261207.png?v=ba1e1300",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-994220e09a",
           "name": "SHB Đà Nẵng vs Thể Công Viettel | 18:00 07/12",
