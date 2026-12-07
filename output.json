@@ -1106,8 +1106,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-abb641ae8b",
-          "name": "Công an Nhân dân vs Khánh Hòa | 14:00 07/12",
+          "id": "pl-5c70899958",
+          "name": "Ninh Bình vs Tây Ninh | 16:30 07/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1117,78 +1117,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-abb641ae8b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-abb641ae8b",
-                  "name": "Công an Nhân dân vs Khánh Hòa",
-                  "streams": [
-                    {
-                      "id": "st-abb641ae8b",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bb7fa2787c",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/68ae5b88bdad4244a6b1ba0893165e48/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nam Đại hội TDTT",
-            "team_a": "Công an Nhân dân",
-            "team_b": "Khánh Hòa",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/7/7b/Logo_CLB_C%C3%B4ng_an_nh%C3%A2n_d%C3%A2n_%282026%29.png/250px-Logo_CLB_C%C3%B4ng_an_nh%C3%A2n_d%C3%A2n_%282026%29.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Emblem_of_Khanhhoa_Province.svg/250px-Emblem_of_Khanhhoa_Province.svg.png",
-            "time": "14:00:00",
-            "date": "07/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/bf80f9b8678d47cc85600ecb4f16209f_a8e57213_20261207.png?v=a8e57213",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-5c70899958",
-          "name": "Ninh Bình vs Tây Ninh | 16:30 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1237,7 +1165,7 @@
             "time": "16:30:00",
             "date": "07/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
