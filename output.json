@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -84,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehj6le7r51_fda39d8f_20261208.png?v=fda39d8f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-e944125b86",
-          "name": "Al-Wasl vs Al Ittihad(KSA) | 23:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e944125b86",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-e944125b86",
-                  "name": "Al-Wasl vs Al Ittihad(KSA)",
-                  "streams": [
-                    {
-                      "id": "st-e944125b86",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-08bc866be7",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/146b6b33897244539c94e3bd1ff17515/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Champions League Elite",
-            "team_a": "Al-Wasl",
-            "team_b": "Al Ittihad(KSA)",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwnkkqdyj/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small",
-            "time": "23:00:00",
-            "date": "07/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8v0j2qwz_72c98c0a_20261208.png?v=72c98c0a",
             "width": 1600,
             "height": 1200
           }
