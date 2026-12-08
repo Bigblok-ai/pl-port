@@ -1184,6 +1184,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-1121e8d3ab",
+          "name": "Al-Rayyan SC vs Al Taawoun | 23:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1121e8d3ab",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1121e8d3ab",
+                  "name": "Al-Rayyan SC vs Al Taawoun",
+                  "streams": [
+                    {
+                      "id": "st-1121e8d3ab",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-39df4f6825",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4ea98bc4af204cf4802ff3ff31232db6/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Champions League Two",
+            "team_a": "Al-Rayyan SC",
+            "team_b": "Al Taawoun",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y39mp1h391pmojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/zp5rzghj93nq82w/image/small",
+            "time": "23:00:00",
+            "date": "09/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hnxlj0qdy_f21df119_20261208.png?v=f21df119",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
