@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-9902c5018d",
-          "name": "Manchester Utd U19 vs RB Leipzig U19 | 21:00 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9902c5018d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9902c5018d",
-                  "name": "Manchester Utd U19 vs RB Leipzig U19",
-                  "streams": [
-                    {
-                      "id": "st-9902c5018d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bab3550d8c",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d13c075a1be44ed1aba60aef787fc6d1/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Youth League",
-            "team_a": "Manchester Utd U19",
-            "team_b": "RB Leipzig U19",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlnx2qwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh09npmd7o/image/small",
-            "time": "21:00:00",
-            "date": "08/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh9v99wm7v_f86bade2_20261208.png?v=f86bade2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-7abfb09e45",
           "name": "Bayern Munchen U19 vs Slavia Praha U19 | 22:00 08/12",
