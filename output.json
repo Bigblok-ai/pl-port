@@ -1184,6 +1184,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-da049d9dff",
+          "name": "Arema vs Java United F.C. | 15:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-da049d9dff",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-da049d9dff",
+                  "name": "Arema vs Java United F.C.",
+                  "streams": [
+                    {
+                      "id": "st-da049d9dff",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a75b5901e5",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/fa756de85bef4fdc86236f129b249360/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Indonesian Super League",
+            "team_a": "Arema",
+            "team_b": "Java United F.C.",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekh324grepz/image/small",
+            "time": "15:30:00",
+            "date": "09/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h62gyomoj_169f185d_20261208.png?v=169f185d",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
