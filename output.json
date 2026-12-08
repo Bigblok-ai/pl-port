@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-f3b39075fc",
-          "name": "Villarreal vs Sabah FK | 00:45 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f3b39075fc",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-f3b39075fc",
-                  "name": "Villarreal vs Sabah FK",
-                  "streams": [
-                    {
-                      "id": "st-f3b39075fc",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f81e1605c3",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/c16f7e9dc1f9448ba16a3040439fb33a/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Champions League",
-            "team_a": "Villarreal",
-            "team_b": "Sabah FK",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hvwwrz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/23xmvkhddk0qg8n/image/small",
-            "time": "00:45:00",
-            "date": "09/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phjly27m2w_6087c2e1_20261209.png?v=6087c2e1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-885ca411f6",
           "name": "Barcelona vs Man City | 03:00 09/12",
