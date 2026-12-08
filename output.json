@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-5e9df181bf",
-          "name": "Viking vs Feyenoord | 00:45 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5e9df181bf",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-5e9df181bf",
-                  "name": "Viking vs Feyenoord",
-                  "streams": [
-                    {
-                      "id": "st-5e9df181bf",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-963e1f2b0f",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/729979a5b6bf4772950244bb809b8078/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Champions League",
-            "team_a": "Viking",
-            "team_b": "Feyenoord",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghz8emoep/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghdeom0ve/image/small",
-            "time": "00:45:00",
-            "date": "09/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1wl60q0j_a481e859_20261209.png?v=a481e859",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-f3b39075fc",
           "name": "Villarreal vs Sabah FK | 00:45 09/12",
