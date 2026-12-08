@@ -1267,6 +1267,78 @@
           }
         },
         {
+          "id": "pl-e561de5bbc",
+          "name": "Quân Đội vs TP Hồ Chí Minh | 14:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e561de5bbc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-e561de5bbc",
+                  "name": "Quân Đội vs TP Hồ Chí Minh",
+                  "streams": [
+                    {
+                      "id": "st-e561de5bbc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1a8c66e252",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/527cc999d9aa465e98cf93afce2cdde7/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nữ Đại hội TDTT",
+            "team_a": "Quân Đội",
+            "team_b": "TP Hồ Chí Minh",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Logo_Q%C4%90NDVN.png/250px-Logo_Q%C4%90NDVN.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
+            "time": "14:00:00",
+            "date": "09/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/28c3a190a8fa4d5daefdde6c698539fd_6c176e59_20261208.png?v=6c176e59",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-8cf4497de4",
           "name": "Vakifbank Women vs Al Ahly Women | 20:00 09/12",
           "type": "single",
