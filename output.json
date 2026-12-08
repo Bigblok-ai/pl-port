@@ -17,8 +17,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-78fed3cbb9",
-          "name": "PSM Makassar vs Persik Kediri | 15:30 08/12",
+          "id": "pl-0943035db2",
+          "name": "Barcelona U19 vs Manchester City U19 | 18:00 08/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -28,78 +28,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-78fed3cbb9",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-78fed3cbb9",
-                  "name": "PSM Makassar vs Persik Kediri",
-                  "streams": [
-                    {
-                      "id": "st-78fed3cbb9",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f369b9b3b9",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/858eb7ef3360492da097a2c88e6fc7f9/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indonesian Super League",
-            "team_a": "PSM Makassar",
-            "team_b": "Persik Kediri",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh6699m7vx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h741nq0j6/image/small",
-            "time": "15:30:00",
-            "date": "08/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghn3yxem0v_84d7d7c4_20261208.png?v=84d7d7c4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-0943035db2",
-          "name": "Barcelona U19 vs Manchester City U19 | 18:00 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -148,7 +76,7 @@
             "time": "18:00:00",
             "date": "08/12",
             "blv": "LÝ LONG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
