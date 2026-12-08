@@ -449,78 +449,6 @@
           }
         },
         {
-          "id": "pl-63550d796e",
-          "name": "Al Jabalain vs Al Ittihad(KSA) | 00:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-63550d796e",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-63550d796e",
-                  "name": "Al Jabalain vs Al Ittihad(KSA)",
-                  "streams": [
-                    {
-                      "id": "st-63550d796e",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-45fb04d8b5",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/297db035547c4ce280a682e1829e0d92/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Arabia Kings Cup",
-            "team_a": "Al Jabalain",
-            "team_b": "Al Ittihad(KSA)",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/965mkyh7kzwr1ge/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small",
-            "time": "00:00:00",
-            "date": "09/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8v9zgqwz_ee0d1460_20261208.png?v=ee0d1460",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-5e9df181bf",
           "name": "Viking vs Feyenoord | 00:45 09/12",
           "type": "single",
@@ -620,8 +548,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-049b96fa92",
-                          "name": "LÝ LẦY LỘI",
+                          "id": "lnk-f81e1605c3",
+                          "name": "LÝ LẠNH LÙNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/c16f7e9dc1f9448ba16a3040439fb33a/index.m3u8",
@@ -651,7 +579,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/23xmvkhddk0qg8n/image/small",
             "time": "00:45:00",
             "date": "09/12",
-            "blv": "LÝ LẦY LỘI",
+            "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
           },
@@ -821,78 +749,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkjd51r1g_82932273_20261208.png?v=82932273",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-723ae8e80f",
-          "name": "Napoli vs Club Brugge | 03:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-723ae8e80f",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-723ae8e80f",
-                  "name": "Napoli vs Club Brugge",
-                  "streams": [
-                    {
-                      "id": "st-723ae8e80f",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-25edfa06c8",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/cf262048e8534340b315a52c4b430a07/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Champions League",
-            "team_a": "Napoli",
-            "team_b": "Club Brugge",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghowor6od/image/small",
-            "time": "03:00:00",
-            "date": "09/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghl5y2dmoe_db9e2aa7_20261208.png?v=db9e2aa7",
             "width": 1600,
             "height": 1200
           }
@@ -1069,8 +925,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-d64ba81202",
-                          "name": "LÝ LẦY LỘI",
+                          "id": "lnk-5f668299c3",
+                          "name": "LÝ LẠNH LÙNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/cfc33106dd6e4ac1a4d6a388bad4b34e/index.m3u8",
@@ -1100,7 +956,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/kn54qllhyydqvy9/image/small",
             "time": "03:00:00",
             "date": "09/12",
-            "blv": "LÝ LẦY LỘI",
+            "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
           },
