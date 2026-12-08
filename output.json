@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-b9bf4c3f69",
-          "name": "Madura United vs Bali United | 19:00 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b9bf4c3f69",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-b9bf4c3f69",
-                  "name": "Madura United vs Bali United",
-                  "streams": [
-                    {
-                      "id": "st-b9bf4c3f69",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-44e36e1004",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d4776fe4cab945a99c1950b81734d434/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indonesian Super League",
-            "team_a": "Madura United",
-            "team_b": "Bali United",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7h1381qdyj/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small",
-            "time": "19:00:00",
-            "date": "08/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhk6de8r1g_ed1a0647_20261208.png?v=ed1a0647",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-cf1f930765",
           "name": "Napoli Youth vs Club Brugge U19 | 20:00 08/12",
@@ -1261,83 +1189,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-8441f7e5f4",
-          "name": "NEC Red Rockets Women vs Eczacibasi Women | 20:00 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8441f7e5f4",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-8441f7e5f4",
-                  "name": "NEC Red Rockets Women vs Eczacibasi Women",
-                  "streams": [
-                    {
-                      "id": "st-8441f7e5f4",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f0f393d211",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d2356acb91ff4f14a45d72ef47a44478/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vô địch Thế giới các CLB Women",
-            "team_a": "NEC Red Rockets Women",
-            "team_b": "Eczacibasi Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
-            "time": "20:00:00",
-            "date": "08/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/9761e441dcda4977ab936da55d9a8e85_fcbf7afe_20261208.png?v=fcbf7afe",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-f01bea0cc5",
           "name": "Vakifbank Women vs Zhetysu Women | 23:30 08/12",
