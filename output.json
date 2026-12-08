@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-b71c7a084d",
-          "name": "Al Gharafa vs Al Nassr | 23:00 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b71c7a084d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-b71c7a084d",
-                  "name": "Al Gharafa vs Al Nassr",
-                  "streams": [
-                    {
-                      "id": "st-b71c7a084d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ea4fbc8713",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6e270cfdfd7a48cfb6dee8d842c16c0e/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Champions League Elite",
-            "team_a": "Al Gharafa",
-            "team_b": "Al Nassr",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l5ergpho0nlr8k0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small",
-            "time": "23:00:00",
-            "date": "08/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh98337m7v_b80a9bcf_20261209.png?v=b80a9bcf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-5e9df181bf",
           "name": "Viking vs Feyenoord | 00:45 09/12",
@@ -1261,83 +1189,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-f01bea0cc5",
-          "name": "Vakifbank Women vs Zhetysu Women | 23:30 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f01bea0cc5",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-f01bea0cc5",
-                  "name": "Vakifbank Women vs Zhetysu Women",
-                  "streams": [
-                    {
-                      "id": "st-f01bea0cc5",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-318e979ba5",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/9d51744809814a4c8e80550ad67123b2/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vô địch Thế giới các CLB Women",
-            "team_a": "Vakifbank Women",
-            "team_b": "Zhetysu Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/4pts8pWg-EchZz4j3.png",
-            "time": "23:30:00",
-            "date": "08/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/630723aca24b449288a3c81b18b336c5_605f4e76_20261209.png?v=605f4e76",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-e561de5bbc",
           "name": "Quân Đội vs TP Hồ Chí Minh | 14:00 09/12",
