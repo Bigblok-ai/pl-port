@@ -1112,6 +1112,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-cd8804c000",
+          "name": "Tampines Rovers vs Hồ Chí Minh | 18:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cd8804c000",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-cd8804c000",
+                  "name": "Tampines Rovers vs Hồ Chí Minh",
+                  "streams": [
+                    {
+                      "id": "st-cd8804c000",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ed3e754390",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/581b946699b841a6a04b07714e116a33/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Asean Club Championship Shopee Cup",
+            "team_a": "Tampines Rovers",
+            "team_b": "Hồ Chí Minh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdeh51yr510/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1gheowwmoep/image/small",
+            "time": "18:30:00",
+            "date": "09/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl8l94q1z_c13b8c0f_20261208.png?v=c13b8c0f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-c5cedd35c6",
+          "name": "Kuching City FC vs Borneo FC | 18:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c5cedd35c6",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c5cedd35c6",
+                  "name": "Kuching City FC vs Borneo FC",
+                  "streams": [
+                    {
+                      "id": "st-c5cedd35c6",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-af09c093ed",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/490b9898a6be4d78942e0be1259a9f98/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Asean Club Championship Shopee Cup",
+            "team_a": "Kuching City FC",
+            "team_b": "Borneo FC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghgzx3r6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghg2jlr6od/image/small",
+            "time": "18:30:00",
+            "date": "09/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl1jgryo_074ed761_20261208.png?v=074ed761",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
