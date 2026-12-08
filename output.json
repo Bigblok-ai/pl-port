@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -161,6 +161,78 @@
           }
         },
         {
+          "id": "pl-7f1bff6172",
+          "name": "Aston Villa vs PSG | 03:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7f1bff6172",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7f1bff6172",
+                  "name": "Aston Villa vs PSG",
+                  "streams": [
+                    {
+                      "id": "st-7f1bff6172",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5a8d4729cd",
+                          "name": "LÝ LÀNG LÁ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/c0826fee9308405e8a1821d7ebae5896/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Champions League",
+            "team_a": "Aston Villa",
+            "team_b": "PSG",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small",
+            "time": "03:00:00",
+            "date": "09/12",
+            "blv": "LÝ LÀNG LÁ",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkjd51r1g_82932273_20261209.png?v=82932273",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-885ca411f6",
           "name": "Barcelona vs Man City | 03:00 09/12",
           "type": "single",
@@ -245,78 +317,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/95bdf198026f48e9b2e04cae8124248f_847dc45f_20261209.png?v=847dc45f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-7f1bff6172",
-          "name": "Aston Villa vs PSG | 03:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7f1bff6172",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-7f1bff6172",
-                  "name": "Aston Villa vs PSG",
-                  "streams": [
-                    {
-                      "id": "st-7f1bff6172",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5a8d4729cd",
-                          "name": "LÝ LÀNG LÁ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/c0826fee9308405e8a1821d7ebae5896/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Champions League",
-            "team_a": "Aston Villa",
-            "team_b": "PSG",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small",
-            "time": "03:00:00",
-            "date": "09/12",
-            "blv": "LÝ LÀNG LÁ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkjd51r1g_82932273_20261209.png?v=82932273",
             "width": 1600,
             "height": 1200
           }
