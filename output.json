@@ -1184,6 +1184,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-eaa4a35109",
+          "name": "Liverpool U19 vs FC Porto U19 | 22:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-eaa4a35109",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-eaa4a35109",
+                  "name": "Liverpool U19 vs FC Porto U19",
+                  "streams": [
+                    {
+                      "id": "st-eaa4a35109",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8db07baaf",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4a46f93b5afc4a4e938bed624e335277/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Youth League",
+            "team_a": "Liverpool U19",
+            "team_b": "FC Porto U19",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7pho54xm2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlpwzrz84/image/small",
+            "time": "22:00:00",
+            "date": "09/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6g6yvq86_b2e4eff7_20261208.png?v=b2e4eff7",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -1339,6 +1411,78 @@
           }
         },
         {
+          "id": "pl-3dfd1e6d71",
+          "name": "Quân Đội vs TP Hồ Chí Minh | 16:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3dfd1e6d71",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3dfd1e6d71",
+                  "name": "Quân Đội vs TP Hồ Chí Minh",
+                  "streams": [
+                    {
+                      "id": "st-3dfd1e6d71",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4a50b636dd",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/3c14fb9a02264a03850597470f40e744/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nam Đại hội TDTT",
+            "team_a": "Quân Đội",
+            "team_b": "TP Hồ Chí Minh",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Logo_Q%C4%90NDVN.png/250px-Logo_Q%C4%90NDVN.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
+            "time": "16:30:00",
+            "date": "09/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/7230630bb01c4ee4ab744529af644cbf_6c176e59_20261208.png?v=6c176e59",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-8cf4497de4",
           "name": "Vakifbank Women vs Al Ahly Women | 20:00 09/12",
           "type": "single",
@@ -1478,6 +1622,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a3502c15334046beaa36c5eafdeed276_1a1f052f_20261208.png?v=1a1f052f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-15a23157c8",
+          "name": "Hà Nội vs Tây Ninh | 14:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-15a23157c8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-15a23157c8",
+                  "name": "Hà Nội vs Tây Ninh",
+                  "streams": [
+                    {
+                      "id": "st-15a23157c8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d984cd41b4",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/689017a0345e45e5a2de31a972f75526/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nữ Đại hội TDTT",
+            "team_a": "Hà Nội",
+            "team_b": "Tây Ninh",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Logo_Hanoi.png/250px-Logo_Hanoi.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/3/36/Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png/250px-Logo_t%E1%BB%89nh_T%C3%A2y_Ninh_%282026%29.png",
+            "time": "14:00:00",
+            "date": "10/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1e52c68ce7774df7b2f52f99f718da6d_ee189687_20261208.png?v=ee189687",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-f170246db5",
+          "name": "Công An Nhân Dân vs Ninh Bình | 16:30 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f170246db5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-f170246db5",
+                  "name": "Công An Nhân Dân vs Ninh Bình",
+                  "streams": [
+                    {
+                      "id": "st-f170246db5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3f5deac923",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/3a794606b74341b88b73ee2d6879804a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nam Đại hội TDTT",
+            "team_a": "Công An Nhân Dân",
+            "team_b": "Ninh Bình",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png/330px-B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png",
+            "logo_b": "https://upload.wikimedia.org/wikipedia/vi/d/da/Logo_LP_Bank_Ninh_B%C3%ACnh.png",
+            "time": "16:30:00",
+            "date": "10/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2ba13902920e4b9ea63cb6e0e2111bdb_770aea9c_20261208.png?v=770aea9c",
             "width": 1600,
             "height": 1200
           }
