@@ -44,8 +44,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-ddbae8da92",
-                          "name": "LÝ LẠNH LÙNG",
+                          "id": "lnk-f369b9b3b9",
+                          "name": "LÝ LÈO",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/858eb7ef3360492da097a2c88e6fc7f9/index.m3u8",
@@ -75,7 +75,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h741nq0j6/image/small",
             "time": "15:30:00",
             "date": "08/12",
-            "blv": "LÝ LẠNH LÙNG",
+            "blv": "LÝ LÈO",
             "is_live": false,
             "cate_type": "football"
           },
