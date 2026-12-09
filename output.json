@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-26a69c7eab",
-          "name": "Real Betis vs Como | 00:45 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-26a69c7eab",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-26a69c7eab",
-                  "name": "Real Betis vs Como",
-                  "streams": [
-                    {
-                      "id": "st-26a69c7eab",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a9242a55fc",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/dd0a42c58e414eeeadb525e6df0af16a/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Champions League",
-            "team_a": "Real Betis",
-            "team_b": "Como",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/d23xmvkhz9nqg8n/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hnz4q0j6/image/small",
-            "time": "00:45:00",
-            "date": "10/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6e10dqg8_da9a56d0_20261210.png?v=da9a56d0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-7c16af272c",
           "name": "Vallecano vs Athletic Bilbao | 02:00 10/12",
