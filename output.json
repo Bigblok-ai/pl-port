@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-c5cedd35c6",
-          "name": "Kuching City FC vs Borneo FC | 18:30 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c5cedd35c6",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-c5cedd35c6",
-                  "name": "Kuching City FC vs Borneo FC",
-                  "streams": [
-                    {
-                      "id": "st-c5cedd35c6",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-af09c093ed",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/490b9898a6be4d78942e0be1259a9f98/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Asean Club Championship Shopee Cup",
-            "team_a": "Kuching City FC",
-            "team_b": "Borneo FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghgzx3r6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghg2jlr6od/image/small",
-            "time": "18:30:00",
-            "date": "09/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl1jgryo_074ed761_20261209.png?v=074ed761",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-2b9db841f8",
           "name": "Ratchaburi vs Manila Digger FC | 19:00 09/12",
