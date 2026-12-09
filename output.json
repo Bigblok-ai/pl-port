@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-eaa4a35109",
-          "name": "Liverpool U19 vs FC Porto U19 | 22:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-eaa4a35109",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-eaa4a35109",
-                  "name": "Liverpool U19 vs FC Porto U19",
-                  "streams": [
-                    {
-                      "id": "st-eaa4a35109",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8db07baaf",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4a46f93b5afc4a4e938bed624e335277/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Youth League",
-            "team_a": "Liverpool U19",
-            "team_b": "FC Porto U19",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7pho54xm2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlpwzrz84/image/small",
-            "time": "22:00:00",
-            "date": "09/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6g6yvq86_b2e4eff7_20261209.png?v=b2e4eff7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-1121e8d3ab",
           "name": "Al-Rayyan SC vs Al Taawoun | 23:00 09/12",
@@ -155,7 +83,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hnxlj0qdy_f21df119_20261209.png?v=f21df119",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hnxlj0qdy_f21df119_20261210.png?v=f21df119",
             "width": 1600,
             "height": 1200
           }
@@ -227,7 +155,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6e10dqg8_da9a56d0_20261209.png?v=da9a56d0",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6e10dqg8_da9a56d0_20261210.png?v=da9a56d0",
             "width": 1600,
             "height": 1200
           }
@@ -299,7 +227,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghgnv34q82_3cff05d1_20261209.png?v=3cff05d1",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghgnv34q82_3cff05d1_20261210.png?v=3cff05d1",
             "width": 1600,
             "height": 1200
           }
@@ -371,7 +299,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6n9enq86_65e32115_20261209.png?v=65e32115",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6n9enq86_65e32115_20261210.png?v=65e32115",
             "width": 1600,
             "height": 1200
           }
@@ -460,7 +388,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3af2ed298cc94631bf96702206cf254b_5ea616c0_20261209.png?v=5ea616c0",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3af2ed298cc94631bf96702206cf254b_5ea616c0_20261210.png?v=5ea616c0",
             "width": 1600,
             "height": 1200
           }
@@ -532,7 +460,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1wl1eq0j_7d11fb17_20261209.png?v=7d11fb17",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1wl1eq0j_7d11fb17_20261210.png?v=7d11fb17",
             "width": 1600,
             "height": 1200
           }
@@ -604,7 +532,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgvw39r51_c9f66f90_20261209.png?v=c9f66f90",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgvw39r51_c9f66f90_20261210.png?v=c9f66f90",
             "width": 1600,
             "height": 1200
           }
@@ -676,7 +604,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phjlyz9m2w_3b5effc7_20261209.png?v=3b5effc7",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phjlyz9m2w_3b5effc7_20261210.png?v=3b5effc7",
             "width": 1600,
             "height": 1200
           }
@@ -748,7 +676,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvdx2omd7_4518d90e_20261209.png?v=4518d90e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvdx2omd7_4518d90e_20261210.png?v=4518d90e",
             "width": 1600,
             "height": 1200
           }
@@ -820,7 +748,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1hdvj35moj_c288bd34_20261209.png?v=c288bd34",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1hdvj35moj_c288bd34_20261210.png?v=c288bd34",
             "width": 1600,
             "height": 1200
           }
@@ -892,7 +820,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jnwjq0j_f9ae2a9f_20261209.png?v=f9ae2a9f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jnwjq0j_f9ae2a9f_20261210.png?v=f9ae2a9f",
             "width": 1600,
             "height": 1200
           }
@@ -964,7 +892,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4hye7o6q86_c8feb8ad_20261209.png?v=c8feb8ad",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4hye7o6q86_c8feb8ad_20261210.png?v=c8feb8ad",
             "width": 1600,
             "height": 1200
           }
@@ -1036,7 +964,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8pdn2qwz_4474b772_20261209.png?v=4474b772",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8pdn2qwz_4474b772_20261210.png?v=4474b772",
             "width": 1600,
             "height": 1200
           }
@@ -1108,7 +1036,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekh2980xrep_de015835_20261209.png?v=de015835",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekh2980xrep_de015835_20261210.png?v=de015835",
             "width": 1600,
             "height": 1200
           }
@@ -1180,7 +1108,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1wn7vq0j_9816fe8d_20261209.png?v=9816fe8d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1wn7vq0j_9816fe8d_20261210.png?v=9816fe8d",
             "width": 1600,
             "height": 1200
           }
@@ -1261,7 +1189,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a3502c15334046beaa36c5eafdeed276_1a1f052f_20261209.png?v=1a1f052f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a3502c15334046beaa36c5eafdeed276_1a1f052f_20261210.png?v=1a1f052f",
             "width": 1600,
             "height": 1200
           }
@@ -1333,7 +1261,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1e52c68ce7774df7b2f52f99f718da6d_ee189687_20261209.png?v=ee189687",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1e52c68ce7774df7b2f52f99f718da6d_ee189687_20261210.png?v=ee189687",
             "width": 1600,
             "height": 1200
           }
@@ -1405,7 +1333,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2ba13902920e4b9ea63cb6e0e2111bdb_770aea9c_20261209.png?v=770aea9c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2ba13902920e4b9ea63cb6e0e2111bdb_770aea9c_20261210.png?v=770aea9c",
             "width": 1600,
             "height": 1200
           }
@@ -1477,7 +1405,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/5469ef683f4b461d866cf905b493661a_5d39b887_20261209.png?v=5d39b887",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/5469ef683f4b461d866cf905b493661a_5d39b887_20261210.png?v=5d39b887",
             "width": 1600,
             "height": 1200
           }
