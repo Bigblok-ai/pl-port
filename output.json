@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -245,78 +245,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgvw39r51_c9f66f90_20261210.png?v=c9f66f90",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-f9c1c1bccd",
-          "name": "Liverpool vs FC Porto | 03:00 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f9c1c1bccd",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-f9c1c1bccd",
-                  "name": "Liverpool vs FC Porto",
-                  "streams": [
-                    {
-                      "id": "st-f9c1c1bccd",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d9ffa2bbc7",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/a2443ae478b2478abc1dd0877b04a849/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Champions League",
-            "team_a": "Liverpool",
-            "team_b": "FC Porto",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwl4ryk0/image/small",
-            "time": "03:00:00",
-            "date": "10/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phjlyz9m2w_3b5effc7_20261210.png?v=3b5effc7",
             "width": 1600,
             "height": 1200
           }
