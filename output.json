@@ -1112,6 +1112,222 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-a460f835d3",
+          "name": "Marseille vs Celta | 00:45 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a460f835d3",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-a460f835d3",
+                  "name": "Marseille vs Celta",
+                  "streams": [
+                    {
+                      "id": "st-a460f835d3",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-08b7c8dda7",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/b1813d518a004ac6bc1fadb6bec59a67/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Europa League",
+            "team_a": "Marseille",
+            "team_b": "Celta",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hyl1rz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zh90gql07/image/small",
+            "time": "00:45:00",
+            "date": "11/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6e74zqg8_6a780d3c_20261210.png?v=6a780d3c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-0ae469fbce",
+          "name": "Jagiellonia vs Crystal Palace | 00:45 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0ae469fbce",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0ae469fbce",
+                  "name": "Jagiellonia vs Crystal Palace",
+                  "streams": [
+                    {
+                      "id": "st-0ae469fbce",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0dfddb6efd",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/364f94a9fe7e41129ce784d10b064fd9/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Europa League",
+            "team_a": "Jagiellonia",
+            "team_b": "Crystal Palace",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h8l6mojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small",
+            "time": "00:45:00",
+            "date": "11/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhg5lozrep_2606c649_20261210.png?v=2606c649",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-40d51f3933",
+          "name": "Hapoel Beer Sheva vs Juventus | 00:45 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-40d51f3933",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-40d51f3933",
+                  "name": "Hapoel Beer Sheva vs Juventus",
+                  "streams": [
+                    {
+                      "id": "st-40d51f3933",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7dfcbce817",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/9507d7d8e8f74751b5f5164a845433a4/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Europa League",
+            "team_a": "Hapoel Beer Sheva",
+            "team_b": "Juventus",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p3glrw7h57xqdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4hn4dq86p/image/small",
+            "time": "00:45:00",
+            "date": "11/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhnlvxwqvy_c3ced31e_20261210.png?v=c3ced31e",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
