@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-cd8804c000",
-          "name": "Tampines Rovers vs Hồ Chí Minh | 18:30 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-cd8804c000",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-cd8804c000",
-                  "name": "Tampines Rovers vs Hồ Chí Minh",
-                  "streams": [
-                    {
-                      "id": "st-cd8804c000",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ed3e754390",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/581b946699b841a6a04b07714e116a33/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Asean Club Championship Shopee Cup",
-            "team_a": "Tampines Rovers",
-            "team_b": "Hồ Chí Minh",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdeh51yr510/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1gheowwmoep/image/small",
-            "time": "18:30:00",
-            "date": "09/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl8l94q1z_c13b8c0f_20261209.png?v=c13b8c0f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-c5cedd35c6",
           "name": "Kuching City FC vs Borneo FC | 18:30 09/12",
