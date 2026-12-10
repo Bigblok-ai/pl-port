@@ -1095,6 +1095,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-bd61318d4e",
+          "name": "Al Wehdat vs Al-Salt | 23:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bd61318d4e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-bd61318d4e",
+                  "name": "Al Wehdat vs Al-Salt",
+                  "streams": [
+                    {
+                      "id": "st-bd61318d4e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-11c4e16e9d",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/8624b9fa1c7d4056935cdb533a362b1a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Jordan Premier League",
+            "team_a": "Al Wehdat",
+            "team_b": "Al-Salt",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8yomo4h2z17q0j6/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4hkxn6q0j6/image/small",
+            "time": "23:00:00",
+            "date": "11/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnhn117nm7v_78aa6c82_20261210.png?v=78aa6c82",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
