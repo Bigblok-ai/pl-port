@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-ae0ecbae65",
-          "name": "Brighton vs Monaco | 03:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ae0ecbae65",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ae0ecbae65",
-                  "name": "Brighton vs Monaco",
-                  "streams": [
-                    {
-                      "id": "st-ae0ecbae65",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-96eb13d591",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/abf4452ef3c0400bab40f4ad9cb38275/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Europa Conference League",
-            "team_a": "Brighton",
-            "team_b": "Monaco",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/yl5ergph6ner8k0/image/small",
-            "time": "03:00:00",
-            "date": "11/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hx9lkoqo9_7e6ba774_20261211.png?v=7e6ba774",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-682ba7baa8",
           "name": "Milan vs Sunderland | 03:00 11/12",
