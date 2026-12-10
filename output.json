@@ -737,6 +737,78 @@
           }
         },
         {
+          "id": "pl-ae0ecbae65",
+          "name": "Brighton vs Monaco | 03:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ae0ecbae65",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ae0ecbae65",
+                  "name": "Brighton vs Monaco",
+                  "streams": [
+                    {
+                      "id": "st-ae0ecbae65",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-96eb13d591",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/abf4452ef3c0400bab40f4ad9cb38275/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Europa Conference League",
+            "team_a": "Brighton",
+            "team_b": "Monaco",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/yl5ergph6ner8k0/image/small",
+            "time": "03:00:00",
+            "date": "11/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hx9lkoqo9_7e6ba774_20261210.png?v=7e6ba774",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-9b9b5985c8",
           "name": "Bayer Leverkusen vs Besiktas JK | 03:00 11/12",
           "type": "single",
@@ -876,78 +948,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phjl4k8m2w_33279ca4_20261210.png?v=33279ca4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-3bcf1bca0b",
-          "name": "AFC Bournemouth vs Viktoria Plzen | 03:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3bcf1bca0b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-3bcf1bca0b",
-                  "name": "AFC Bournemouth vs Viktoria Plzen",
-                  "streams": [
-                    {
-                      "id": "st-3bcf1bca0b",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4a68de277c",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/9d7104564d224333b28b5e7707eac6ed/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Europa League",
-            "team_a": "AFC Bournemouth",
-            "team_b": "Viktoria Plzen",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhj0xmd7o/image/small",
-            "time": "03:00:00",
-            "date": "11/12",
-            "blv": "LÝ LÈO",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghgn87gq82_23739f35_20261210.png?v=23739f35",
             "width": 1600,
             "height": 1200
           }
