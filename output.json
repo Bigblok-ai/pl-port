@@ -1248,6 +1248,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-33a245c2af",
+          "name": "Quân đội vs Hà Nội | 14:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-33a245c2af",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-33a245c2af",
+                  "name": "Quân đội vs Hà Nội",
+                  "streams": [
+                    {
+                      "id": "st-33a245c2af",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f2fce8ba6f",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2e57f78bf2444626bb824ab631cba35b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CHUNG KẾT Nữ Đại hội TDTT",
+            "team_a": "Quân đội",
+            "team_b": "Hà Nội",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Logo_Q%C4%90NDVN.png/250px-Logo_Q%C4%90NDVN.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Logo_Hanoi.png/250px-Logo_Hanoi.png",
+            "time": "14:00:00",
+            "date": "11/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/7c9c52a2ff8c42f09d356a6ad20451b9_2b0624aa_20261210.png?v=2b0624aa",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-5bdda39b84",
+          "name": "Quân Đội vs Công An Nhân Dân | 16:30 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5bdda39b84",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5bdda39b84",
+                  "name": "Quân Đội vs Công An Nhân Dân",
+                  "streams": [
+                    {
+                      "id": "st-5bdda39b84",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b77a330754",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/5f2217ae5de34397bbf908e8dae4aede/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CHUNG KẾT Nam Đại hội TDTT",
+            "team_a": "Quân Đội",
+            "team_b": "Công An Nhân Dân",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Logo_Q%C4%90NDVN.png/250px-Logo_Q%C4%90NDVN.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/B%…t_Nam.png/330px-B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png",
+            "time": "16:30:00",
+            "date": "11/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/45e0a0d512614b17b76c7fc2b09fc674_5817f4db_20261210.png?v=5817f4db",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
