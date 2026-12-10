@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-0ae469fbce",
-          "name": "Jagiellonia vs Crystal Palace | 00:45 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0ae469fbce",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-0ae469fbce",
-                  "name": "Jagiellonia vs Crystal Palace",
-                  "streams": [
-                    {
-                      "id": "st-0ae469fbce",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0dfddb6efd",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/364f94a9fe7e41129ce784d10b064fd9/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Europa League",
-            "team_a": "Jagiellonia",
-            "team_b": "Crystal Palace",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h8l6mojx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small",
-            "time": "00:45:00",
-            "date": "11/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhg5lozrep_2606c649_20261211.png?v=2606c649",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-ae0ecbae65",
           "name": "Brighton vs Monaco | 03:00 11/12",
@@ -948,6 +876,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvo43dmd7_c7622855_20261211.png?v=c7622855",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-7195fa738f",
+          "name": "Udinese vs Frosinone | 02:45 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7195fa738f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7195fa738f",
+                  "name": "Udinese vs Frosinone",
+                  "streams": [
+                    {
+                      "id": "st-7195fa738f",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-adc196d35e",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/92a026c5cc874e279f963294a7f2db87/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Udinese",
+            "team_b": "Frosinone",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkgryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/56ypq3nho80md7o/image/small",
+            "time": "02:45:00",
+            "date": "12/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhk976lr1g_a018cfc1_20261211.png?v=a018cfc1",
             "width": 1600,
             "height": 1200
           }
