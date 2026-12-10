@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-3776b7a73d",
-          "name": "Công An Hà Nội vs Svay Rieng FC | 19:30 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3776b7a73d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-3776b7a73d",
-                  "name": "Công An Hà Nội vs Svay Rieng FC",
-                  "streams": [
-                    {
-                      "id": "st-3776b7a73d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fa339f17dd",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/51bd1191d4a74af0a12c01e2d45807eb/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Asean Club Championship Shopee Cup",
-            "team_a": "Công An Hà Nội",
-            "team_b": "Svay Rieng FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/23xmvkho9w9qg8n/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghg80kr6od/image/small",
-            "time": "19:30:00",
-            "date": "10/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jnwjq0j_f9ae2a9f_20261210.png?v=f9ae2a9f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-0317b36bf5",
           "name": "Tây Ban Nha U17 vs Senegal U17 | 20:00 10/12",
           "type": "single",
@@ -240,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,7 +220,7 @@
             "time": "22:00:00",
             "date": "10/12",
             "blv": "LÝ LONG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
