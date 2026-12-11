@@ -116,8 +116,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-f34869fa9a",
-                          "name": "LÝ LÀNG LÁ",
+                          "id": "lnk-0ebf5b8469",
+                          "name": "LÝ LẠNH LÙNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/955ae97d2c9a4850a30b80ceec7727a5/index.m3u8",
@@ -147,7 +147,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1ghen9wmoep/image/small",
             "time": "19:15:00",
             "date": "11/12",
-            "blv": "LÝ LÀNG LÁ",
+            "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
           },
@@ -260,8 +260,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-36266405bc",
-                          "name": "LÝ LÀNG LÁ",
+                          "id": "lnk-430228abc5",
+                          "name": "LÝ LẠNH LÙNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/3cc973ac1e97490292f05889718b34e7/index.m3u8",
@@ -291,7 +291,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryohw6wq1zp/image/small",
             "time": "21:50:00",
             "date": "11/12",
-            "blv": "LÝ LÀNG LÁ",
+            "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
           },
@@ -620,8 +620,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-220bd89410",
-                          "name": "LÝ LÀNG LÁ",
+                          "id": "lnk-984d55eb38",
+                          "name": "LÝ LONG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/2c30b8e09af142429655cd7046960dd8/index.m3u8",
@@ -651,7 +651,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hokxq0j6/image/small",
             "time": "03:00:00",
             "date": "12/12",
-            "blv": "LÝ LÀNG LÁ",
+            "blv": "LÝ LONG",
             "is_live": false,
             "cate_type": "football"
           },
