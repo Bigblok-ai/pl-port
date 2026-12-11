@@ -807,6 +807,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-1ba0c6c0ad",
+          "name": "Erzurumspor vs Kasimpasa | 17:30 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1ba0c6c0ad",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1ba0c6c0ad",
+                  "name": "Erzurumspor vs Kasimpasa",
+                  "streams": [
+                    {
+                      "id": "st-1ba0c6c0ad",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5937a924bf",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4a0f8ae47a5142c9aa9e2f8c05a442f5/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkish Super League",
+            "team_a": "Erzurumspor",
+            "team_b": "Kasimpasa",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh42dem0ve/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlh81wryk0/image/small",
+            "time": "17:30:00",
+            "date": "12/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgp6pgrep_ed9cac05_20261211.png?v=ed9cac05",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
