@@ -1616,6 +1616,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-38851847db",
+          "name": "Como vs Bologna | 02:45 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-38851847db",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-38851847db",
+                  "name": "Como vs Bologna",
+                  "streams": [
+                    {
+                      "id": "st-38851847db",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1de6f7ec47",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ea2c42a5d7da4479a0d4d1068dbf86e4/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Como",
+            "team_b": "Bologna",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hnz4q0j6/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdw6ql07/image/small",
+            "time": "02:45:00",
+            "date": "13/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6z3e1qg8_67954dd0_20261212.png?v=67954dd0",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
