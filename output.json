@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -84,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h638xvq86_20f36ab1_20261211.png?v=20f36ab1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-999b00366d",
-          "name": "Văn Hiến vs Than Quảng Ninh | 17:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-999b00366d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-999b00366d",
-                  "name": "Văn Hiến vs Than Quảng Ninh",
-                  "streams": [
-                    {
-                      "id": "st-999b00366d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-967e64d627",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7b2190f6cf5b4bfb95fcfcfaf0a06ed4/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National First Class League",
-            "team_a": "Văn Hiến",
-            "team_b": "Than Quảng Ninh",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohj834q1zp/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlh6nkryk0/image/small",
-            "time": "17:00:00",
-            "date": "11/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvx8ekmd7_ff54ec44_20261211.png?v=ff54ec44",
             "width": 1600,
             "height": 1200
           }
