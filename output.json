@@ -1095,6 +1095,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-4080fe4951",
+          "name": "Dortmund vs Augsburg | 21:30 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4080fe4951",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4080fe4951",
+                  "name": "Dortmund vs Augsburg",
+                  "streams": [
+                    {
+                      "id": "st-4080fe4951",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e5bcb7bc91",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/57f0c3d95690450b81300cfdfbf28a4f/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Dortmund",
+            "team_b": "Augsburg",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghe4nq82w/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzvnr510/image/small",
+            "time": "21:30:00",
+            "date": "12/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnj0evm0v_63e077f1_20261211.png?v=63e077f1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-0fcf61e5bc",
+          "name": "Stuttgart vs Union Berlin | 21:30 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0fcf61e5bc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0fcf61e5bc",
+                  "name": "Stuttgart vs Union Berlin",
+                  "streams": [
+                    {
+                      "id": "st-0fcf61e5bc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0c21faae36",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1b4befd7aafa4244a8f57265712f320b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Stuttgart",
+            "team_b": "Union Berlin",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phd7em2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8gh613r6od/image/small",
+            "time": "21:30:00",
+            "date": "12/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6nkz9moj_388de7a5_20261211.png?v=388de7a5",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
