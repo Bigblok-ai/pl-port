@@ -1688,6 +1688,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-13046a8de8",
+          "name": "Real Betis vs Racing Santander | 03:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-13046a8de8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-13046a8de8",
+                  "name": "Real Betis vs Racing Santander",
+                  "streams": [
+                    {
+                      "id": "st-13046a8de8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b69679eb14",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1e01aa9238a242569290ec6e08b52e7f/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Real Betis",
+            "team_b": "Racing Santander",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/d23xmvkhz9nqg8n/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh33zq1zp/image/small",
+            "time": "03:00:00",
+            "date": "13/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6n9zvmoj_660c3b3f_20261212.png?v=660c3b3f",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
