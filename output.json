@@ -1239,6 +1239,222 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-d2b2af04eb",
+          "name": "Ipswich vs Newcastle | 22:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d2b2af04eb",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-d2b2af04eb",
+                  "name": "Ipswich vs Newcastle",
+                  "streams": [
+                    {
+                      "id": "st-d2b2af04eb",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cd33468682",
+                          "name": "LÝ LÀNG LÁ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d8c2f62d1df54e0e890f2a69dd7292f0/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Ipswich",
+            "team_b": "Newcastle",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small",
+            "time": "22:00:00",
+            "date": "12/12",
+            "blv": "LÝ LÀNG LÁ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hne5lyqdy_db9647a6_20261211.png?v=db9647a6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-143dcce0bd",
+          "name": "Fulham vs Brentford | 22:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-143dcce0bd",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-143dcce0bd",
+                  "name": "Fulham vs Brentford",
+                  "streams": [
+                    {
+                      "id": "st-143dcce0bd",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8aa8a71326",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/8bd9c99185624e1b9e29f03e0a961d57/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Fulham",
+            "team_b": "Brentford",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small",
+            "time": "22:00:00",
+            "date": "12/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phjde5km2w_7e2942c2_20261211.png?v=7e2942c2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-83b194a3f0",
+          "name": "Liverpool vs Leeds United | 22:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-83b194a3f0",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-83b194a3f0",
+                  "name": "Liverpool vs Leeds United",
+                  "streams": [
+                    {
+                      "id": "st-83b194a3f0",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-67f9cb99ef",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/a34e491369af4ff6bd46ab83114a3b95/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Liverpool",
+            "team_b": "Leeds United",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small",
+            "time": "22:00:00",
+            "date": "12/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phjde5pm2w_77c532d1_20261211.png?v=77c532d1",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
