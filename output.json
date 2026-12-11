@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-ef952cdb37",
-          "name": "Elche vs Sevilla | 03:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ef952cdb37",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ef952cdb37",
-                  "name": "Elche vs Sevilla",
-                  "streams": [
-                    {
-                      "id": "st-ef952cdb37",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-984d55eb38",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/2c30b8e09af142429655cd7046960dd8/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Spanish La Liga",
-            "team_a": "Elche",
-            "team_b": "Sevilla",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhd2gqwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hokxq0j6/image/small",
-            "time": "03:00:00",
-            "date": "12/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hxpkw0qo9_78835171_20261212.png?v=78835171",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-73435449f4",
           "name": "Melbourne Victory vs Newcastle Jets | 15:40 12/12",
