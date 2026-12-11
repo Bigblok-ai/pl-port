@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-d80e7f5ce7",
-          "name": "Terengganu FC vs Kelantan Red Warrior | 20:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d80e7f5ce7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-d80e7f5ce7",
-                  "name": "Terengganu FC vs Kelantan Red Warrior",
-                  "streams": [
-                    {
-                      "id": "st-d80e7f5ce7",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b7f0f92d1d",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/faad69d36fd04aceb2561fae1e279186/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Malaysian Super League",
-            "team_a": "Terengganu FC",
-            "team_b": "Kelantan Red Warrior",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hl0gyrz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y39mp1h9ze6mojx/image/small",
-            "time": "20:00:00",
-            "date": "11/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hxe1lgqo9_d6a28545_20261211.png?v=d6a28545",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-97d73e110a",
           "name": "Al Kholood vs Al Hilal | 21:50 11/12",
           "type": "single",
@@ -168,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +148,7 @@
             "time": "23:00:00",
             "date": "11/12",
             "blv": "LÝ LÈO",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
