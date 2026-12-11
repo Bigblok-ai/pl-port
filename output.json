@@ -17,8 +17,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-12e37b9147",
-          "name": "Adelaide United vs Macarthur FC | 15:40 11/12",
+          "id": "pl-3f6a9c77df",
+          "name": "Nam Định vs Sông Lam Nghệ An | 18:00 11/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -28,78 +28,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-12e37b9147",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-12e37b9147",
-                  "name": "Adelaide United vs Macarthur FC",
-                  "streams": [
-                    {
-                      "id": "st-12e37b9147",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-389b90d59a",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1ec1616edd164a46865ab81fad5a0666/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Australia A-League",
-            "team_a": "Adelaide United",
-            "team_b": "Macarthur FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66h47j0qo9j/image/small",
-            "time": "15:40:00",
-            "date": "11/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h638xvq86_20f36ab1_20261211.png?v=20f36ab1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-3f6a9c77df",
-          "name": "Nam Định vs Sông Lam Nghệ An | 18:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -148,7 +76,7 @@
             "time": "18:00:00",
             "date": "11/12",
             "blv": "LÝ LA LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
