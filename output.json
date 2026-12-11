@@ -807,6 +807,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-73435449f4",
+          "name": "Melbourne Victory vs Newcastle Jets | 15:40 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-73435449f4",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-73435449f4",
+                  "name": "Melbourne Victory vs Newcastle Jets",
+                  "streams": [
+                    {
+                      "id": "st-73435449f4",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5979131297",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/b792ddbda9f74f7bbd3794379c7cc1d1/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Australia A-League",
+            "team_a": "Melbourne Victory",
+            "team_b": "Newcastle Jets",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/n54qllh25jvqvy9/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwzkpqdyj/image/small",
+            "time": "15:40:00",
+            "date": "12/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkv7olr1g_463d8f0e_20261211.png?v=463d8f0e",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
