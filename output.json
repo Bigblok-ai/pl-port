@@ -1472,6 +1472,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-f7347c4bb1",
+          "name": "Thanh Hóa vs Hồ Chí Minh | 17:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f7347c4bb1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-f7347c4bb1",
+                  "name": "Thanh Hóa vs Hồ Chí Minh",
+                  "streams": [
+                    {
+                      "id": "st-f7347c4bb1",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0f81566a46",
+                          "name": "LÝ LÀNG LÁ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1e3ab2079c7f46d4a7dcfc20564101d2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "Thanh Hóa",
+            "team_b": "Hồ Chí Minh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8kw3q86p/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1gheowwmoep/image/small",
+            "time": "17:00:00",
+            "date": "13/12",
+            "blv": "LÝ LÀNG LÁ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghey3o4r6o_6a2e1163_20261212.png?v=6a2e1163",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
