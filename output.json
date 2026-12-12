@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-4080fe4951",
-          "name": "Dortmund vs Augsburg | 21:30 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4080fe4951",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-4080fe4951",
-                  "name": "Dortmund vs Augsburg",
-                  "streams": [
-                    {
-                      "id": "st-4080fe4951",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e5bcb7bc91",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/57f0c3d95690450b81300cfdfbf28a4f/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Dortmund",
-            "team_b": "Augsburg",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghe4nq82w/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzvnr510/image/small",
-            "time": "21:30:00",
-            "date": "12/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnj0evm0v_63e077f1_20261212.png?v=63e077f1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-0fcf61e5bc",
-          "name": "Stuttgart vs Union Berlin | 21:30 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0fcf61e5bc",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-0fcf61e5bc",
-                  "name": "Stuttgart vs Union Berlin",
-                  "streams": [
-                    {
-                      "id": "st-0fcf61e5bc",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0c21faae36",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1b4befd7aafa4244a8f57265712f320b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Stuttgart",
-            "team_b": "Union Berlin",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phd7em2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8gh613r6od/image/small",
-            "time": "21:30:00",
-            "date": "12/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6nkz9moj_388de7a5_20261212.png?v=388de7a5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-d2b2af04eb",
           "name": "Ipswich vs Newcastle | 22:00 12/12",
@@ -1685,6 +1541,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9wh5902nryo_6d33e0d6_20261212.png?v=6d33e0d6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-f48bd878ba",
+          "name": "Hoffenheim vs Bayern Munich | 23:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f48bd878ba",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-f48bd878ba",
+                  "name": "Hoffenheim vs Bayern Munich",
+                  "streams": [
+                    {
+                      "id": "st-f48bd878ba",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3f22d893c8",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/03493f8730e74d478abbd48e7acfffc2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Hoffenheim",
+            "team_b": "Bayern Munich",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh3wyq1zp/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small",
+            "time": "23:30:00",
+            "date": "13/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6n76lq86_9f276148_20261212.png?v=9f276148",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-43680f3c6d",
+          "name": "Coventry City vs Aston Villa | 23:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-43680f3c6d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-43680f3c6d",
+                  "name": "Coventry City vs Aston Villa",
+                  "streams": [
+                    {
+                      "id": "st-43680f3c6d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ae20cbe699",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/421d995537664ee1bc1ad53ad2d48a13/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Coventry City",
+            "team_b": "Aston Villa",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh30zq1zp/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small",
+            "time": "23:30:00",
+            "date": "13/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvdo1jmd7_39431aca_20261212.png?v=39431aca",
             "width": 1600,
             "height": 1200
           }
