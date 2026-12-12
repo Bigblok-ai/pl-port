@@ -1400,6 +1400,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-ffb5ffb380",
+          "name": "Senegal U17 vs Pháp U17 | 19:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ffb5ffb380",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ffb5ffb380",
+                  "name": "Senegal U17 vs Pháp U17",
+                  "streams": [
+                    {
+                      "id": "st-ffb5ffb380",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-72ae720fb2",
+                          "name": "LÝ LÀNG LÁ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d78db5d02e704960a5ac8d4edbdf22aa/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Senegal U17",
+            "team_b": "Pháp U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhj416ql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh6zpem7vx/image/small",
+            "time": "19:30:00",
+            "date": "13/12",
+            "blv": "LÝ LÀNG LÁ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghgk9zym0v_f59f68b0_20261212.png?v=f59f68b0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-fb4fc0f614",
+          "name": "Atl. Madrid vs Valencia | 20:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fb4fc0f614",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-fb4fc0f614",
+                  "name": "Atl. Madrid vs Valencia",
+                  "streams": [
+                    {
+                      "id": "st-fb4fc0f614",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-975d46db3e",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/65e40074b8c64902a24060bd70702bfe/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Atl. Madrid",
+            "team_b": "Valencia",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghodjr6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhd2lmd7o/image/small",
+            "time": "20:00:00",
+            "date": "13/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkxz2pr1g_cdc59cf1_20261212.png?v=cdc59cf1",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
