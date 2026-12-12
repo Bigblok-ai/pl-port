@@ -1544,6 +1544,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-5f7ce31c77",
+          "name": "Lazio vs AS Roma | 18:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5f7ce31c77",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5f7ce31c77",
+                  "name": "Lazio vs AS Roma",
+                  "streams": [
+                    {
+                      "id": "st-5f7ce31c77",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-37b92eee7f",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/7ddae7720d7c41b8bbfcb783e23409e5/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Lazio",
+            "team_b": "AS Roma",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1hg44mojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small",
+            "time": "18:30:00",
+            "date": "13/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4jogpr8k_5f83921b_20261212.png?v=5f83921b",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
