@@ -1616,6 +1616,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-be49d81e76",
+          "name": "Tây Ban Nha U17 vs Italy U17 | 23:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-be49d81e76",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-be49d81e76",
+                  "name": "Tây Ban Nha U17 vs Italy U17",
+                  "streams": [
+                    {
+                      "id": "st-be49d81e76",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ab490484ad",
+                          "name": "LÝ LÀNG LÁ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/8bb060f09dd947cf930ef6ca2314a16e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Tây Ban Nha U17",
+            "team_b": "Italy U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l5ergphonwjr8k0/image/small",
+            "time": "23:00:00",
+            "date": "13/12",
+            "blv": "LÝ LÀNG LÁ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9wh5902nryo_6d33e0d6_20261212.png?v=6d33e0d6",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
