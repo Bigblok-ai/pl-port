@@ -1544,6 +1544,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-9cd550a54b",
+          "name": "Real Sociedad vs Getafe | 00:30 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9cd550a54b",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9cd550a54b",
+                  "name": "Real Sociedad vs Getafe",
+                  "streams": [
+                    {
+                      "id": "st-9cd550a54b",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a9d6a23597",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2678f04951084601b8672892758bd3ba/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Real Sociedad",
+            "team_b": "Getafe",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz33r510/image/small",
+            "time": "00:30:00",
+            "date": "14/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgk1oer51_42ac02eb_20261213.png?v=42ac02eb",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
