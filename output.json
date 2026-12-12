@@ -188,8 +188,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-b69679eb14",
-                          "name": "LÝ LIỀU LĨNH",
+                          "id": "lnk-13b8f6a57a",
+                          "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/1e01aa9238a242569290ec6e08b52e7f/index.m3u8",
@@ -219,7 +219,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh33zq1zp/image/small",
             "time": "03:00:00",
             "date": "13/12",
-            "blv": "LÝ LIỀU LĨNH",
+            "blv": "LÃM LÀNG",
             "is_live": true,
             "cate_type": "football"
           },
