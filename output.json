@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -101,78 +101,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/06f57962411346e9a5ccc14307fd91b1_3b958915_20261213.png?v=3b958915",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-26e1deeafc",
-          "name": "Malaga vs Barcelona | 00:30 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-26e1deeafc",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-26e1deeafc",
-                  "name": "Malaga vs Barcelona",
-                  "streams": [
-                    {
-                      "id": "st-26e1deeafc",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-52bce965f1",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/3aab8d450fb8417491242f2245dd3431/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Spanish La Liga",
-            "team_a": "Malaga",
-            "team_b": "Barcelona",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9k82rekh4eerepz/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small",
-            "time": "00:30:00",
-            "date": "13/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph46pwnr8k_d952ef0e_20261213.png?v=d952ef0e",
             "width": 1600,
             "height": 1200
           }
