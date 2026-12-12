@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-f730f4bd16",
-          "name": "HL Hà Tĩnh vs SHB Đà Nẵng | 18:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f730f4bd16",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-f730f4bd16",
-                  "name": "HL Hà Tĩnh vs SHB Đà Nẵng",
-                  "streams": [
-                    {
-                      "id": "st-f730f4bd16",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fe4c34e243",
-                          "name": "LÝ LÀNG LÁ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6e1a72c09673411493ac129350463f4d/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "HL Hà Tĩnh",
-            "team_b": "SHB Đà Nẵng",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/318q66h06dgqo9j/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhg9k9ryk0/image/small",
-            "time": "18:00:00",
-            "date": "12/12",
-            "blv": "LÝ LÀNG LÁ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyde0dryk_8caf0ff5_20261212.png?v=8caf0ff5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-91191ecac4",
           "name": "Hertha Berlin vs Darmstadt 98 | 19:00 12/12",
