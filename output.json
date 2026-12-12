@@ -1544,6 +1544,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-cb5e2f746d",
+          "name": "Napoli vs Milan | 02:45 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cb5e2f746d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-cb5e2f746d",
+                  "name": "Napoli vs Milan",
+                  "streams": [
+                    {
+                      "id": "st-cb5e2f746d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8bb4dc05c5",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/28370574bfd948f6a878f4a9cafc9f38/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Napoli",
+            "team_b": "Milan",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/yl5ergph63er8k0/image/small",
+            "time": "02:45:00",
+            "date": "14/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl3kw4q1z_d0ab6ab6_20261213.png?v=d0ab6ab6",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
