@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-88c05a3915",
-          "name": "Al Nassr vs Al Shabab | 23:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-88c05a3915",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-88c05a3915",
-                  "name": "Al Nassr vs Al Shabab",
-                  "streams": [
-                    {
-                      "id": "st-88c05a3915",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-132eb0c9a5",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/db0f15649f644fdeb7e3c5d88b4e33b7/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Nassr",
-            "team_b": "Al Shabab",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlv47qwzv/image/small",
-            "time": "23:00:00",
-            "date": "12/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghgkegyq82_1c1a2377_20261213.png?v=1c1a2377",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-1d1599db50",
           "name": "PSG vs Paris FC | 23:15 12/12",
