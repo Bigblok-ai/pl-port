@@ -162,7 +162,7 @@
         },
         {
           "id": "pl-8a5200447a",
-          "name": "OL vs Marseille | 02:45 14/12",
+          "name": "Lyon vs Marseille | 02:45 14/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -181,7 +181,7 @@
               "contents": [
                 {
                   "id": "ct-8a5200447a",
-                  "name": "OL vs Marseille",
+                  "name": "Lyon vs Marseille",
                   "streams": [
                     {
                       "id": "st-8a5200447a",
@@ -213,7 +213,7 @@
           ],
           "org_metadata": {
             "league": "French Ligue 1",
-            "team_a": "OL",
+            "team_a": "Lyon",
             "team_b": "Marseille",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1hg8lmojx/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hyl1rz84/image/small",
