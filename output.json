@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-fb4fc0f614",
-          "name": "Atl. Madrid vs Valencia | 20:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fb4fc0f614",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-fb4fc0f614",
-                  "name": "Atl. Madrid vs Valencia",
-                  "streams": [
-                    {
-                      "id": "st-fb4fc0f614",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-975d46db3e",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/65e40074b8c64902a24060bd70702bfe/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Spanish La Liga",
-            "team_a": "Atl. Madrid",
-            "team_b": "Valencia",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghodjr6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhd2lmd7o/image/small",
-            "time": "20:00:00",
-            "date": "13/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkxz2pr1g_cdc59cf1_20261213.png?v=cdc59cf1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-6aaf7730d5",
           "name": "Brighton vs Everton | 21:00 13/12",
@@ -1541,6 +1469,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhk6yz3md7_12b93b0b_20261213.png?v=12b93b0b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-bb8f85a4c1",
+          "name": "Smouha SC vs Zamalek | 22:00 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bb8f85a4c1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-bb8f85a4c1",
+                  "name": "Smouha SC vs Zamalek",
+                  "streams": [
+                    {
+                      "id": "st-bb8f85a4c1",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f0017d2eb6",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/34211a0c22f349f7828530f6f2f11ff8/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Egyptian Premier League",
+            "team_a": "Smouha SC",
+            "team_b": "Zamalek",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hnjo6rz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8889q86p/image/small",
+            "time": "22:00:00",
+            "date": "14/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkoyd2rz8_7b1b4cd5_20261213.png?v=7b1b4cd5",
             "width": 1600,
             "height": 1200
           }
