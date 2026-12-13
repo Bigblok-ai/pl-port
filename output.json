@@ -563,23 +563,6 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
-                        },
-                        {
-                          "id": "lnk-222ebc6cbc",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pull.digitalcdn.net/live/c7719d6d77694e8a93881378bec388af/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
                         }
                       ]
                     }
@@ -596,7 +579,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
             "time": "02:00:00",
             "date": "14/12",
-            "blv": "LÃM LÀNG, LÝ LA LÀNG",
+            "blv": "LÝ LA LÀNG",
             "is_live": false,
             "cate_type": "football"
           },
@@ -781,8 +764,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-551c6f50eb",
-                          "name": "LÝ LÀNG LÁ",
+                          "id": "lnk-792083bc4b",
+                          "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/ceb44876b53747c49cb9b779f2c91c6f/index.m3u8",
@@ -812,7 +795,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehkx5r510/image/small",
             "time": "03:00:00",
             "date": "14/12",
-            "blv": "LÝ LÀNG LÁ",
+            "blv": "LÃM LÀNG",
             "is_live": false,
             "cate_type": "football"
           },
