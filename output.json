@@ -1258,6 +1258,78 @@
           }
         },
         {
+          "id": "pl-8a5200447a",
+          "name": "OL vs Marseille | 02:45 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8a5200447a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8a5200447a",
+                  "name": "OL vs Marseille",
+                  "streams": [
+                    {
+                      "id": "st-8a5200447a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9c4fb5dce8",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/8e9db801bbee4f53adb4098cc8690580/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "French Ligue 1",
+            "team_a": "OL",
+            "team_b": "Marseille",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1hg8lmojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hyl1rz84/image/small",
+            "time": "02:45:00",
+            "date": "14/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh9pxvgm7v_de04e028_20261213.png?v=de04e028",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-cb5e2f746d",
           "name": "Napoli vs Milan | 02:45 14/12",
           "type": "single",
