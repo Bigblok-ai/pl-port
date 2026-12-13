@@ -1913,6 +1913,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-1beb789ea5",
+          "name": "Gunma Greenwings Women vs Himeji Victorina Women | 16:30 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1beb789ea5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1beb789ea5",
+                  "name": "Gunma Greenwings Women vs Himeji Victorina Women",
+                  "streams": [
+                    {
+                      "id": "st-1beb789ea5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e44a647d5c",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/3c5ebef1899a455e97fec4a37a7044a7/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Gunma Greenwings Women",
+            "team_b": "Himeji Victorina Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
+            "time": "16:30:00",
+            "date": "17/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6277b9e2120045698052909c1e83b466_5b84c198_20261213.png?v=5b84c198",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-ce9ec41760",
+          "name": "Vakifbank Women vs Opole Women | 23:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ce9ec41760",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ce9ec41760",
+                  "name": "Vakifbank Women vs Opole Women",
+                  "streams": [
+                    {
+                      "id": "st-ce9ec41760",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4964252457",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/56ff3111f3654278b7d1c5189ff998bb/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Champions League Women",
+            "team_a": "Vakifbank Women",
+            "team_b": "Opole Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/SCjNT9Yg-MR5BlNNp.png",
+            "time": "23:00:00",
+            "date": "17/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a8b22a1cd06f430088590006d5d7933f_a9b7ab5e_20261213.png?v=a9b7ab5e",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
