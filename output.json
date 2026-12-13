@@ -1472,6 +1472,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-0a0cd81619",
+          "name": "Persita vs Bhayangkara Presisi | 15:30 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0a0cd81619",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0a0cd81619",
+                  "name": "Persita vs Bhayangkara Presisi",
+                  "streams": [
+                    {
+                      "id": "st-0a0cd81619",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b8fe0e01f3",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/61f535a235d24c2ea786702209b1017b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Indonesian Super League",
+            "team_a": "Persita",
+            "team_b": "Bhayangkara Presisi",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh137nm7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4hex4dq86p/image/small",
+            "time": "15:30:00",
+            "date": "14/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvjyl5md7_7b0c74d1_20261213.png?v=7b0c74d1",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
