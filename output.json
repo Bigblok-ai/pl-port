@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-15e0115abd",
-          "name": "Becamex Hồ Chí Minh vs Hung Yen | 18:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-15e0115abd",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-15e0115abd",
-                  "name": "Becamex Hồ Chí Minh vs Hung Yen",
-                  "streams": [
-                    {
-                      "id": "st-15e0115abd",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-55e6d1fc2d",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/579ce790e6fd4134a060dd54d7997785/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National First Class League",
-            "team_a": "Becamex Hồ Chí Minh",
-            "team_b": "Hung Yen",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8d9gq86p/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h9k60q86p/image/small",
-            "time": "18:00:00",
-            "date": "13/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phj4v8em2w_11503b11_20261213.png?v=11503b11",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-5f7ce31c77",
           "name": "Lazio vs AS Roma | 18:30 13/12",
