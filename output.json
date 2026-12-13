@@ -1095,6 +1095,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-58de752e03",
+          "name": "Espanyol vs Celta | 03:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-58de752e03",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-58de752e03",
+                  "name": "Espanyol vs Celta",
+                  "streams": [
+                    {
+                      "id": "st-58de752e03",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fbc8a56864",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2fbd6363761549f1a8ae8201e6f83572/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Espanyol",
+            "team_b": "Celta",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzzpr510/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zh90gql07/image/small",
+            "time": "03:00:00",
+            "date": "15/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghlz12nmoe_0f7e32bc_20261214.png?v=0f7e32bc",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-523ebf2c3e",
+          "name": "Hull City vs Tottenham | 03:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-523ebf2c3e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-523ebf2c3e",
+                  "name": "Hull City vs Tottenham",
+                  "streams": [
+                    {
+                      "id": "st-523ebf2c3e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e33ab96bf9",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/a9028783e6124b06a788bfc989715cec/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Hull City",
+            "team_b": "Tottenham",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small",
+            "time": "03:00:00",
+            "date": "15/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8dk04qwz_aa7f21ac_20261214.png?v=aa7f21ac",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
