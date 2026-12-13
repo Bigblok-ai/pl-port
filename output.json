@@ -90,7 +90,7 @@
         },
         {
           "id": "pl-56cab90388",
-          "name": "Crystal Palace vs Man Utd | 02:00 14/12",
+          "name": "Crystal Palace vs Manchester United | 02:00 14/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -109,7 +109,7 @@
               "contents": [
                 {
                   "id": "ct-56cab90388",
-                  "name": "Crystal Palace vs Man Utd",
+                  "name": "Crystal Palace vs Manchester United",
                   "streams": [
                     {
                       "id": "st-56cab90388",
@@ -142,7 +142,7 @@
           "org_metadata": {
             "league": "English Premier League",
             "team_a": "Crystal Palace",
-            "team_b": "Man Utd",
+            "team_b": "Manchester United",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
             "time": "02:00:00",
