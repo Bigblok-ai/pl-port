@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-ac62cfa5d0",
-          "name": "Western Sydney vs Wellington Phoenix | 15:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ac62cfa5d0",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ac62cfa5d0",
-                  "name": "Western Sydney vs Wellington Phoenix",
-                  "streams": [
-                    {
-                      "id": "st-ac62cfa5d0",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8097131264",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/88fc7bad811549e68fb8433c32949734/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Australia A-League",
-            "team_a": "Western Sydney",
-            "team_b": "Wellington Phoenix",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlv6jrz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/zp5rzghjj3eq82w/image/small",
-            "time": "15:00:00",
-            "date": "13/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh65391qg8_a62b2d74_20261213.png?v=a62b2d74",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-f7347c4bb1",
           "name": "Thanh Hóa vs Hồ Chí Minh | 17:00 13/12",
@@ -1694,6 +1622,294 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/13610cb82f7640c5a56b3dc27bf0a8ee_ff6ed141_20261213.png?v=ff6ed141",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-835e244daa",
+          "name": "Expressway Co Women vs Hyundai E&C Hillstate Women | 17:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-835e244daa",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-835e244daa",
+                  "name": "Expressway Co Women vs Hyundai E&C Hillstate Women",
+                  "streams": [
+                    {
+                      "id": "st-835e244daa",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1f59c99c20",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ed3ebfdd827347648bcf67e912e7fa5f/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Volleyball League Women",
+            "team_a": "Expressway Co Women",
+            "team_b": "Hyundai E&C Hillstate Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/2wkn81yB-WnWXnBkk.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png",
+            "time": "17:00:00",
+            "date": "15/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/296d76a9cbc84f9e8e2a017daa819ca1_890ac688_20261213.png?v=890ac688",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-2ee8ab5c42",
+          "name": "Volei Renata (BRA) vs Ziraat Bankasi (TUR) | 22:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2ee8ab5c42",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-2ee8ab5c42",
+                  "name": "Volei Renata (BRA) vs Ziraat Bankasi (TUR)",
+                  "streams": [
+                    {
+                      "id": "st-2ee8ab5c42",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c233c360a2",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/dae0abbeaa3a476f8d9bdea854f54c91/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Club World Championship",
+            "team_a": "Volei Renata (BRA)",
+            "team_b": "Ziraat Bankasi (TUR)",
+            "logo_a": "https://static.flashscore.com/res/image/data/jNemZEEa-S0bIXGWP.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/nN1hHJYA-vaQC7xt4.png",
+            "time": "22:00:00",
+            "date": "15/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/c88e5cd9b17b45efba190f154eb70953_93f840ba_20261213.png?v=93f840ba",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-77b460814f",
+          "name": "Galatasaray Women vs Voluntari Women | 23:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-77b460814f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-77b460814f",
+                  "name": "Galatasaray Women vs Voluntari Women",
+                  "streams": [
+                    {
+                      "id": "st-77b460814f",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-78a61c69ca",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/37aedb6fe27740bcbde6d6146df538ac/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sultanlar Ligi",
+            "team_a": "Galatasaray Women",
+            "team_b": "Voluntari Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/x417hkDa-GdosgdYA.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/vsoBcLAr-hOHEEr9G.png",
+            "time": "23:00:00",
+            "date": "15/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/51bc009c2bdb457b99020aa685db56a6_7ab11134_20261213.png?v=7ab11134",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-f219ebe9d5",
+          "name": "Daejeon KGC Women vs Hungkuk Women | 17:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f219ebe9d5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-f219ebe9d5",
+                  "name": "Daejeon KGC Women vs Hungkuk Women",
+                  "streams": [
+                    {
+                      "id": "st-f219ebe9d5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5eb645ebfe",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/39096bff5dac4307b705866c738922c2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Volleyball League Women",
+            "team_a": "Daejeon KGC Women",
+            "team_b": "Hungkuk Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/C6oehGYg-YPeUstG1.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png",
+            "time": "17:00:00",
+            "date": "16/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3435ae6d870f41d29d121d62f047f3c7_cae8622c_20261213.png?v=cae8622c",
             "width": 1600,
             "height": 1200
           }
