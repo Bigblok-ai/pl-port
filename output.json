@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-6aaf7730d5",
-          "name": "Brighton vs Everton | 21:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6aaf7730d5",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-6aaf7730d5",
-                  "name": "Brighton vs Everton",
-                  "streams": [
-                    {
-                      "id": "st-6aaf7730d5",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ab524763ce",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/3be3ce6ad1014cff845498d8d14609b3/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Brighton",
-            "team_b": "Everton",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small",
-            "time": "21:00:00",
-            "date": "13/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zh5d91yql0_ef8df1df_20261213.png?v=ef8df1df",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-e4bb827179",
           "name": "Dep. La Coruna vs Athletic Bilbao | 22:15 13/12",
@@ -240,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,7 +220,7 @@
             "time": "23:30:00",
             "date": "13/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -312,10 +240,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -364,7 +292,7 @@
             "time": "23:30:00",
             "date": "13/12",
             "blv": "LÝ LONG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1397,6 +1325,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkoyd2rz8_7b1b4cd5_20261213.png?v=7b1b4cd5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-ddd7fa9ab6",
+          "name": "Al Sadd vs Al-Rayyan SC | 23:00 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ddd7fa9ab6",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ddd7fa9ab6",
+                  "name": "Al Sadd vs Al-Rayyan SC",
+                  "streams": [
+                    {
+                      "id": "st-ddd7fa9ab6",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-53173dd6d3",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/76c0e816233b437491a7d2cd0ef4625a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Qatar Crown Prince Cup",
+            "team_a": "Al Sadd",
+            "team_b": "Al-Rayyan SC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhdn6ryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y39mp1h391pmojx/image/small",
+            "time": "23:00:00",
+            "date": "14/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghkg2d8r6o_f42dbf1b_20261213.png?v=f42dbf1b",
             "width": 1600,
             "height": 1200
           }
