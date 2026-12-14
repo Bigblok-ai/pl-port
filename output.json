@@ -951,6 +951,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-0d30431453",
+          "name": "Benfica U23 vs Portimonense U23 | 21:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0d30431453",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0d30431453",
+                  "name": "Benfica U23 vs Portimonense U23",
+                  "streams": [
+                    {
+                      "id": "st-0d30431453",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-23dfb3ca24",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/780e20ccd491462e9353f2545e5cb6ef/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Portuguese U23 League",
+            "team_a": "Benfica U23",
+            "team_b": "Portimonense U23",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/pxwrxlh93dyryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y39mp1hjwxgmojx/image/small",
+            "time": "21:00:00",
+            "date": "15/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6kl5pq86_5767e0c1_20261214.png?v=5767e0c1",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
