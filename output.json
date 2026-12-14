@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-2d42ff9623",
-          "name": "FK Van vs Alashkert | 17:30 14/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2d42ff9623",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-2d42ff9623",
-                  "name": "FK Van vs Alashkert",
-                  "streams": [
-                    {
-                      "id": "st-2d42ff9623",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-92ff1f9c9c",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/e0259205daef4bbfa942e7099c99d939/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Armenian Premier League",
-            "team_a": "FK Van",
-            "team_b": "Alashkert",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/23xmvkhd114qg8n/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/zp5rzgh7z0zq82w/image/small",
-            "time": "17:30:00",
-            "date": "14/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgwljwr51_8355237e_20261214.png?v=8355237e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-d7f153ae30",
           "name": "Persib Bandung vs PSS Sleman | 19:00 14/12",
