@@ -951,6 +951,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-8e15047f65",
+          "name": "Levski Sofia vs Ludogorets | 23:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8e15047f65",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8e15047f65",
+                  "name": "Levski Sofia vs Ludogorets",
+                  "streams": [
+                    {
+                      "id": "st-8e15047f65",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-71ebb7261c",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/91e528b34f01433ba768ef2db7c164c2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bulgarian Cup",
+            "team_a": "Levski Sofia",
+            "team_b": "Ludogorets",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/d23xmvkhzjgqg8n/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh01vlmd7o/image/small",
+            "time": "23:00:00",
+            "date": "15/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehj66nlr51_2fab0120_20261214.png?v=2fab0120",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
