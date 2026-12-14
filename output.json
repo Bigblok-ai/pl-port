@@ -879,6 +879,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-cd6e439966",
+          "name": "Al Hazem vs Al Qadsiah | 21:50 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cd6e439966",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-cd6e439966",
+                  "name": "Al Hazem vs Al Qadsiah",
+                  "streams": [
+                    {
+                      "id": "st-cd6e439966",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e9e3f97b9b",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/5041c464deac40ee845a9803a2117168/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Professional League",
+            "team_a": "Al Hazem",
+            "team_b": "Al Qadsiah",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlx8orz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/d23xmvkh5p0qg8n/image/small",
+            "time": "21:50:00",
+            "date": "15/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgkdg1rep_d3c542d7_20261214.png?v=d3c542d7",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
