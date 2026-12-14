@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-1fbcb78820",
-          "name": "Atalanta vs Genoa | 00:30 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1fbcb78820",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-1fbcb78820",
-                  "name": "Atalanta vs Genoa",
-                  "streams": [
-                    {
-                      "id": "st-1fbcb78820",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3d0464ab0e",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/8c7e0a2ef3454140a15d1b09b85ecb70/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italian Serie A",
-            "team_a": "Atalanta",
-            "team_b": "Genoa",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhkkzqwzv/image/small",
-            "time": "00:30:00",
-            "date": "15/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h618gvq86_a4ba7747_20261215.png?v=a4ba7747",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-f6624f3d3a",
           "name": "Juventus vs Monza | 02:45 15/12",
