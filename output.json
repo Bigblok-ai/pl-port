@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-d4ef9a5a2e",
-          "name": "Kerala Blasters FC vs Punjab FC | 21:00 14/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d4ef9a5a2e",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-d4ef9a5a2e",
-                  "name": "Kerala Blasters FC vs Punjab FC",
-                  "streams": [
-                    {
-                      "id": "st-d4ef9a5a2e",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3cfd4e508a",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/c6a32b357d9a4bb78a5828b05406e545/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indian Super League",
-            "team_a": "Kerala Blasters FC",
-            "team_b": "Punjab FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/23xmvkhog7zqg8n/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/23xmvkh3d1kqg8n/image/small",
-            "time": "21:00:00",
-            "date": "14/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhk6yz3md7_12b93b0b_20261214.png?v=12b93b0b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-bb8f85a4c1",
           "name": "Smouha SC vs Zamalek | 22:00 14/12",
@@ -193,23 +121,6 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/e39763480fe94e988094da1c6d3a44fe/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-53173dd6d3",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pull.digitalcdn.net/live/76c0e816233b437491a7d2cd0ef4625a/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
