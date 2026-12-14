@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-d7f153ae30",
-          "name": "Persib Bandung vs PSS Sleman | 19:00 14/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d7f153ae30",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-d7f153ae30",
-                  "name": "Persib Bandung vs PSS Sleman",
-                  "streams": [
-                    {
-                      "id": "st-d7f153ae30",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b5c5d7a2a2",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/96515477f7af42ad86580f9ea4ebd61b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indonesian Super League",
-            "team_a": "Persib Bandung",
-            "team_b": "PSS Sleman",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4z7xr6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l5ergph3lnzr8k0/image/small",
-            "time": "19:00:00",
-            "date": "14/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hnv2zyqdy_16090b78_20261214.png?v=16090b78",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-e433f04977",
           "name": "Al Tai vs Al Najma(KSA) | 19:20 14/12",
