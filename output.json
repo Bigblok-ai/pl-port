@@ -879,6 +879,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-ed47cf6810",
+          "name": "Adelaide United vs Brisbane Roar | 15:30 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ed47cf6810",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ed47cf6810",
+                  "name": "Adelaide United vs Brisbane Roar",
+                  "streams": [
+                    {
+                      "id": "st-ed47cf6810",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0aa4c0c654",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d922d3fc23064165a2989e07127c44f8/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Australia A-League",
+            "team_a": "Adelaide United",
+            "team_b": "Brisbane Roar",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/23xmvkh3vxvqg8n/image/small",
+            "time": "15:30:00",
+            "date": "15/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghlj4l7moe_c9bee61c_20261214.png?v=c9bee61c",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
