@@ -807,6 +807,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-fda2a08006",
+          "name": "Persija Jakarta vs Madura United | 15:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fda2a08006",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-fda2a08006",
+                  "name": "Persija Jakarta vs Madura United",
+                  "streams": [
+                    {
+                      "id": "st-fda2a08006",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-16a5477e2d",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/27d9f0a07f6640a78cb559b09a2309d0/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Indonesian Super League",
+            "team_a": "Persija Jakarta",
+            "team_b": "Madura United",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l5ergpho7p8r8k0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7h1381qdyj/image/small",
+            "time": "15:30:00",
+            "date": "16/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phj1y9pm2w_19b0f586_20261215.png?v=19b0f586",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
