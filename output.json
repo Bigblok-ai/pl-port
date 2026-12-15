@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-8bbc1a77ec",
-          "name": "Zamora CF vs Real Betis | 01:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8bbc1a77ec",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-8bbc1a77ec",
-                  "name": "Zamora CF vs Real Betis",
-                  "streams": [
-                    {
-                      "id": "st-8bbc1a77ec",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d8e3b708c6",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d63c77039ab64b1c8a9767d49e2ba193/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Copa del Rey",
-            "team_a": "Zamora CF",
-            "team_b": "Real Betis",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p4jwq2gh851m0ve/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/d23xmvkhz9nqg8n/image/small",
-            "time": "01:00:00",
-            "date": "16/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4hyevnoq86_24ba7bce_20261216.png?v=24ba7bce",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-9c86324152",
           "name": "Man City vs Bradford City | 03:00 16/12",
