@@ -1095,6 +1095,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-11d9d06de2",
+          "name": "Al Okhdood vs Al Jeel | 19:40 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-11d9d06de2",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-11d9d06de2",
+                  "name": "Al Okhdood vs Al Jeel",
+                  "streams": [
+                    {
+                      "id": "st-11d9d06de2",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-12e45a6039",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2c8f596832ea457e938ea2a725f1d7c7/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Arabia Division 1",
+            "team_a": "Al Okhdood",
+            "team_b": "Al Jeel",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y39mp1h3dl6mojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l5ergphow7pr8k0/image/small",
+            "time": "19:40:00",
+            "date": "16/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhv9jdpmd7_0485752a_20261215.png?v=0485752a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
