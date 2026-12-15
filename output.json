@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -84,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghlj4l7moe_c9bee61c_20261215.png?v=c9bee61c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-43a1777a53",
-          "name": "Phetchaburi PBRU FC vs Khonkaen United | 17:00 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-43a1777a53",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-43a1777a53",
-                  "name": "Phetchaburi PBRU FC vs Khonkaen United",
-                  "streams": [
-                    {
-                      "id": "st-43a1777a53",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-70c3a24a13",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/9ddd42f1425f47d8b0e05bd998eae419/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Thai FA Cup",
-            "team_a": "Phetchaburi PBRU FC",
-            "team_b": "Khonkaen United",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l7oqdeh1vy5r510/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/965mkyh454er1ge/image/small",
-            "time": "17:00:00",
-            "date": "15/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghkgg8lr6o_8f68de79_20261215.png?v=8f68de79",
             "width": 1600,
             "height": 1200
           }
