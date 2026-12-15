@@ -1100,83 +1100,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-835e244daa",
-          "name": "Expressway Co Women vs Hyundai E&C Hillstate Women | 17:00 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-835e244daa",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-835e244daa",
-                  "name": "Expressway Co Women vs Hyundai E&C Hillstate Women",
-                  "streams": [
-                    {
-                      "id": "st-835e244daa",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1f59c99c20",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/ed3ebfdd827347648bcf67e912e7fa5f/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Volleyball League Women",
-            "team_a": "Expressway Co Women",
-            "team_b": "Hyundai E&C Hillstate Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/2wkn81yB-WnWXnBkk.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png",
-            "time": "17:00:00",
-            "date": "15/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/296d76a9cbc84f9e8e2a017daa819ca1_890ac688_20261215.png?v=890ac688",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-2ee8ab5c42",
           "name": "Volei Renata (BRA) vs Ziraat Bankasi (TUR) | 22:00 15/12",
