@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -168,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +220,7 @@
             "time": "00:00:00",
             "date": "16/12",
             "blv": "LÝ LÈO",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1677,6 +1677,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/326ffdf386b246138f5f6b6e20bf4b72_5b84c198_20261215.png?v=5b84c198",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-a1c988715a",
+          "name": "NEC Red Rockets Women vs Astemo Rivale Ibaraki Women | 16:30 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a1c988715a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-a1c988715a",
+                  "name": "NEC Red Rockets Women vs Astemo Rivale Ibaraki Women",
+                  "streams": [
+                    {
+                      "id": "st-a1c988715a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8cb10fa9d1",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/b299db0b966146eda4e08c1ed33a72bf/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "NEC Red Rockets Women",
+            "team_b": "Astemo Rivale Ibaraki Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png",
+            "time": "16:30:00",
+            "date": "18/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/9928620809494c02b7237445b434e073_4a747a68_20261215.png?v=4a747a68",
             "width": 1600,
             "height": 1200
           }
