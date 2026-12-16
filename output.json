@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-8312fce7b0",
-          "name": "Kashima Antlers vs Machida Zelvia | 17:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8312fce7b0",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-8312fce7b0",
-                  "name": "Kashima Antlers vs Machida Zelvia",
-                  "streams": [
-                    {
-                      "id": "st-8312fce7b0",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5bcdb0aac8",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/2b0deecabdff479696a65fe078ad83ec/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Japanese J1 League",
-            "team_a": "Kashima Antlers",
-            "team_b": "Machida Zelvia",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhp8nm7vx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66hoe05qo9j/image/small",
-            "time": "17:00:00",
-            "date": "16/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyw5yvryk_1d11082d_20261216.png?v=1d11082d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-020859fb7f",
           "name": "Hồ Chí Minh vs Kuching City FC | 18:00 16/12",
           "type": "single",
@@ -312,10 +240,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -364,7 +292,7 @@
             "time": "19:00:00",
             "date": "16/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
