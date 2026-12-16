@@ -2184,6 +2184,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-d93e0724b3",
+          "name": "Okayama Seagulls Women vs Osaka Marvelous Women | 12:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d93e0724b3",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-d93e0724b3",
+                  "name": "Okayama Seagulls Women vs Osaka Marvelous Women",
+                  "streams": [
+                    {
+                      "id": "st-d93e0724b3",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b36ed8a52f",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/438a9eabc4c644d4b9d87c225b53153b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Okayama Seagulls Women",
+            "team_b": "Osaka Marvelous Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
+            "time": "12:00:00",
+            "date": "19/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a4d61d271d08475cb6275c6d589705bb_e40efe34_20261216.png?v=e40efe34",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-fd102344ec",
+          "name": "NEC Red Rockets Women vs Astemo Rivale Ibaraki Women | 13:35 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fd102344ec",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-fd102344ec",
+                  "name": "NEC Red Rockets Women vs Astemo Rivale Ibaraki Women",
+                  "streams": [
+                    {
+                      "id": "st-fd102344ec",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9c69ffd9cb",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/524c529a95b64133b0822191cca9d488/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "NEC Red Rockets Women",
+            "team_b": "Astemo Rivale Ibaraki Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png",
+            "time": "13:35:00",
+            "date": "19/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/962281864b254d6eaf1d1db0b4c44493_4a747a68_20261216.png?v=4a747a68",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
