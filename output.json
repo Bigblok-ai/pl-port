@@ -1167,6 +1167,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-fb0910ad71",
+          "name": "HL Hà Tĩnh vs Ninh Bình | 18:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fb0910ad71",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-fb0910ad71",
+                  "name": "HL Hà Tĩnh vs Ninh Bình",
+                  "streams": [
+                    {
+                      "id": "st-fb0910ad71",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-571cab6fd1",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/93aeb1d5ebec422cbbef279019ba297a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "HL Hà Tĩnh",
+            "team_b": "Ninh Bình",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/318q66h06dgqo9j/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jw2r09hny0vrz84/image/small",
+            "time": "18:00:00",
+            "date": "17/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghg84e1q82_7cecbf23_20261216.png?v=7cecbf23",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
