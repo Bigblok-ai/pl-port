@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-8389846680",
-          "name": "Odisha FC vs SC Delhi | 21:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8389846680",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-8389846680",
-                  "name": "Odisha FC vs SC Delhi",
-                  "streams": [
-                    {
-                      "id": "st-8389846680",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8f38e735fa",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/c167c1e0b87041f5bcd4c49d8ead6cc5/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indian Super League",
-            "team_a": "Odisha FC",
-            "team_b": "SC Delhi",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh51pomd7o/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlw4xrz84/image/small",
-            "time": "21:00:00",
-            "date": "16/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7h4k2j4qdy_3807aa25_20261216.png?v=3807aa25",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-056605a7da",
           "name": "Al Fateh vs Al Kholood | 21:30 16/12",
@@ -1308,6 +1236,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h63162q86_8efbb221_20261216.png?v=8efbb221",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-8a34408059",
+          "name": "Al Hilal vs Abha | 23:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8a34408059",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8a34408059",
+                  "name": "Al Hilal vs Abha",
+                  "streams": [
+                    {
+                      "id": "st-8a34408059",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0b7415c607",
+                          "name": "LÝ LẾU LỀU",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f0452ef6a21d4f0fa137c696134d46ee/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Professional League",
+            "team_a": "Al Hilal",
+            "team_b": "Abha",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kdj2ryohw6wq1zp/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66hoopzqo9j/image/small",
+            "time": "23:00:00",
+            "date": "17/12",
+            "blv": "LÝ LẾU LỀU",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hxedx7qo9_290271be_20261216.png?v=290271be",
             "width": 1600,
             "height": 1200
           }
