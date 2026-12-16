@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-056605a7da",
-          "name": "Al Fateh vs Al Kholood | 21:30 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-056605a7da",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-056605a7da",
-                  "name": "Al Fateh vs Al Kholood",
-                  "streams": [
-                    {
-                      "id": "st-056605a7da",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e91268dfef",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/5e33b6167bd443c5a1f6c8fe175325cf/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Fateh",
-            "team_b": "Al Kholood",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/2y8m4zh3x41ql07/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y39mp1hjj8kmojx/image/small",
-            "time": "21:30:00",
-            "date": "16/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkv9ker1g_33b09018_20261216.png?v=33b09018",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-763a958e9c",
           "name": "Al Shabab vs Neom SC | 21:45 16/12",
