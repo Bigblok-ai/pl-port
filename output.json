@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-395caada9d",
-          "name": "PSG vs Mamelodi Sundowns | 23:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-395caada9d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-395caada9d",
-                  "name": "PSG vs Mamelodi Sundowns",
-                  "streams": [
-                    {
-                      "id": "st-395caada9d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4c8e8c04c5",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/a70e3fba14b9417b81e32ccd0b01725c/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA Intercontinental Cup",
-            "team_a": "PSG",
-            "team_b": "Mamelodi Sundowns",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhggw3ryk0/image/small",
-            "time": "23:00:00",
-            "date": "16/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehjnw45r51_353a36a7_20261217.png?v=353a36a7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-4da42e211b",
-          "name": "Al Fayha vs Al Nassr | 23:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4da42e211b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-4da42e211b",
-                  "name": "Al Fayha vs Al Nassr",
-                  "streams": [
-                    {
-                      "id": "st-4da42e211b",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-089ef386c6",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/ee31a77bd655410eb6474e0984e62bfe/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Fayha",
-            "team_b": "Al Nassr",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohk4dnq1zp/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small",
-            "time": "23:00:00",
-            "date": "16/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6l861moj_ab27f0f6_20261217.png?v=ab27f0f6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-26cf469a94",
           "name": "Reus FC Reddis vs Real Sociedad | 01:00 17/12",
@@ -1164,6 +1020,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hxedx7qo9_290271be_20261217.png?v=290271be",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-248cdb66dc",
+          "name": "Cadiz vs Sporting Gijon | 01:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-248cdb66dc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-248cdb66dc",
+                  "name": "Cadiz vs Sporting Gijon",
+                  "streams": [
+                    {
+                      "id": "st-248cdb66dc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f15f4f1de8",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/de9e6c681fc143bd8296b884f7cc0998/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Copa del Rey",
+            "team_a": "Cadiz",
+            "team_b": "Sporting Gijon",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzppr510/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghz3emoep/image/small",
+            "time": "01:00:00",
+            "date": "18/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehj6lkjr51_afa30d34_20261217.png?v=afa30d34",
             "width": 1600,
             "height": 1200
           }
