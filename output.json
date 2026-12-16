@@ -1466,6 +1466,150 @@
           }
         },
         {
+          "id": "pl-4e3c19b05a",
+          "name": "BTL Canh Sát Cơ Động vs TP Đồng Nai | 17:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4e3c19b05a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4e3c19b05a",
+                  "name": "BTL Canh Sát Cơ Động vs TP Đồng Nai",
+                  "streams": [
+                    {
+                      "id": "st-4e3c19b05a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d8a8a01648",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2638ac0db4544597a982a6bf5825e364/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026",
+            "team_a": "BTL Canh Sát Cơ Động",
+            "team_b": "TP Đồng Nai",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/4/4d/Viet_Nam_Mobile_Police_Force.png/250px-Viet_Nam_Mobile_Police_Force.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/d/db/Logo_Dong_Nai.svg/250px-Logo_Dong_Nai.svg.png",
+            "time": "17:00:00",
+            "date": "17/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/28ceb0677569459b889ed6d505bcb08b_969051d0_20261216.png?v=969051d0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-4bb97af6f4",
+          "name": "Thái Nguyển vs Quảng Ninh | 20:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4bb97af6f4",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4bb97af6f4",
+                  "name": "Thái Nguyển vs Quảng Ninh",
+                  "streams": [
+                    {
+                      "id": "st-4bb97af6f4",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8b2e97b5d9",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/9649a095a13c4f0098bbe185609e5857/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026",
+            "team_a": "Thái Nguyển",
+            "team_b": "Quảng Ninh",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c7/Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg/250px-Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c2/Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png/250px-Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png",
+            "time": "20:00:00",
+            "date": "17/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/140bca190e28493c8fc5bcb2c7c526e8_ee28335a_20261216.png?v=ee28335a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-ce9ec41760",
           "name": "Vakifbank Women vs Opole Women | 23:00 17/12",
           "type": "single",
