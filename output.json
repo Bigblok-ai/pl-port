@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-763a958e9c",
-          "name": "Al Shabab vs Neom SC | 21:45 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-763a958e9c",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-763a958e9c",
-                  "name": "Al Shabab vs Neom SC",
-                  "streams": [
-                    {
-                      "id": "st-763a958e9c",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b9da3f6fed",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/31ff5061759b457cabfc12488d2c66fb/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Shabab",
-            "team_b": "Neom SC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlv47qwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y0or5jh1ld0qwzv/image/small",
-            "time": "21:45:00",
-            "date": "16/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph41j48r8k_f407c831_20261216.png?v=f407c831",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-395caada9d",
           "name": "PSG vs Mamelodi Sundowns | 23:00 16/12",
