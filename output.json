@@ -1124,8 +1124,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-b8ef5829d5",
-                          "name": "LÃM LÀNG",
+                          "id": "lnk-2e4327fb80",
+                          "name": "LÝ LÈO",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/a43bd7e5bc024f8a97e5a3bf1d11cdd7/index.m3u8",
@@ -1155,7 +1155,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small",
             "time": "03:00:00",
             "date": "17/12",
-            "blv": "LÃM LÀNG",
+            "blv": "LÝ LÈO",
             "is_live": false,
             "cate_type": "football"
           },
