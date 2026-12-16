@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -84,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zhv34y7ql0_7941f17a_20261217.png?v=7941f17a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-9baa1337f7",
-          "name": "Arosa SC vs Atl. Madrid | 03:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9baa1337f7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9baa1337f7",
-                  "name": "Arosa SC vs Atl. Madrid",
-                  "streams": [
-                    {
-                      "id": "st-9baa1337f7",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f08e4dcba6",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6775d3ab2de34ef9afe8183c7cef0e49/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Copa del Rey",
-            "team_a": "Arosa SC",
-            "team_b": "Atl. Madrid",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/n54qllhezngqvy9/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghodjr6od/image/small",
-            "time": "03:00:00",
-            "date": "17/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7h41ze8qdy_e468c83c_20261217.png?v=e468c83c",
             "width": 1600,
             "height": 1200
           }
