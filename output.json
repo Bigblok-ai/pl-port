@@ -188,11 +188,11 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-9e1561b0a1",
+                          "id": "lnk-b9da3f6fed",
                           "name": "LÝ LẾU LỀU",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/01cc0200019f46bcab9ff1e420962e25/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/31ff5061759b457cabfc12488d2c66fb/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
