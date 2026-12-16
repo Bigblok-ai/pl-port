@@ -1095,6 +1095,294 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-2c6cb24ebd",
+          "name": "Panathinaikos vs Brighton | 03:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2c6cb24ebd",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-2c6cb24ebd",
+                  "name": "Panathinaikos vs Brighton",
+                  "streams": [
+                    {
+                      "id": "st-2c6cb24ebd",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c732bda50e",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/3d91b4bcac754c0b9e2f464e9c59f716/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Europa Conference League",
+            "team_a": "Panathinaikos",
+            "team_b": "Brighton",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehkw6r510/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small",
+            "time": "03:00:00",
+            "date": "18/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohlw8kyq1z_2a995578_20261217.png?v=2a995578",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-42e0809249",
+          "name": "Fleetwood Town vs Everton | 03:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-42e0809249",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-42e0809249",
+                  "name": "Fleetwood Town vs Everton",
+                  "streams": [
+                    {
+                      "id": "st-42e0809249",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e52ccb10bf",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/10b42b0d4e424126a2fbadc2de4598d1/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Football League Cup",
+            "team_a": "Fleetwood Town",
+            "team_b": "Everton",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghkvlq82w/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small",
+            "time": "03:00:00",
+            "date": "18/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09h5lpy2rz8_5c6065e6_20261217.png?v=5c6065e6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-3735913d67",
+          "name": "Granada vs Athletic Bilbao | 03:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3735913d67",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3735913d67",
+                  "name": "Granada vs Athletic Bilbao",
+                  "streams": [
+                    {
+                      "id": "st-3735913d67",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3f04973f71",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/db2ecbdce7e1422fb6de41f6693687aa/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Copa del Rey",
+            "team_a": "Granada",
+            "team_b": "Athletic Bilbao",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdp6ql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhd6yqwzv/image/small",
+            "time": "03:00:00",
+            "date": "18/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergphk3n6wr8k_41da93eb_20261217.png?v=41da93eb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-31729ed1e3",
+          "name": "Real Avila CF vs Real Madrid | 03:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-31729ed1e3",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-31729ed1e3",
+                  "name": "Real Avila CF vs Real Madrid",
+                  "streams": [
+                    {
+                      "id": "st-31729ed1e3",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0a948a33bf",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/765dc3b46792478189f1847bcc16a0cf/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Copa del Rey",
+            "team_a": "Real Avila CF",
+            "team_b": "Real Madrid",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/n54qllh2n94qvy9/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4h111q86p/image/small",
+            "time": "03:00:00",
+            "date": "18/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxo9dlm2w_fa44fe46_20261217.png?v=fa44fe46",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
