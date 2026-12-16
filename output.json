@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-af33c7d045",
-          "name": "Napoli vs Fiorentina | 03:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-af33c7d045",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-af33c7d045",
-                  "name": "Napoli vs Fiorentina",
-                  "streams": [
-                    {
-                      "id": "st-af33c7d045",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2e4327fb80",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/a43bd7e5bc024f8a97e5a3bf1d11cdd7/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Coppa Italia",
-            "team_a": "Napoli",
-            "team_b": "Fiorentina",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghvdoq82w/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small",
-            "time": "03:00:00",
-            "date": "17/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyh8l347r1g_082ba71e_20261217.png?v=082ba71e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-e32066dfa3",
           "name": "Thanh Hóa vs Hà Nội FC | 17:00 17/12",
