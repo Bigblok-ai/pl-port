@@ -1239,6 +1239,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-7aeef7e115",
+          "name": "Al Riyadh vs Al Ittihad(KSA) | 21:45 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7aeef7e115",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7aeef7e115",
+                  "name": "Al Riyadh vs Al Ittihad(KSA)",
+                  "streams": [
+                    {
+                      "id": "st-7aeef7e115",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fd4a66c05f",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/c12e7f79f4c0441081fdb5e95879606c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Professional League",
+            "team_a": "Al Riyadh",
+            "team_b": "Al Ittihad(KSA)",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlg17qwzv/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small",
+            "time": "21:45:00",
+            "date": "17/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h63162q86_8efbb221_20261216.png?v=8efbb221",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
