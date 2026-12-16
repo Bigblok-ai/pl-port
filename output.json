@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-ca065412a4",
-          "name": "Crystal Palace vs Sunderland | 02:30 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ca065412a4",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ca065412a4",
-                  "name": "Crystal Palace vs Sunderland",
-                  "streams": [
-                    {
-                      "id": "st-ca065412a4",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7611057364",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/2d45fdd5feba4b23bd6aaabcaae1d5f7/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Football League Cup",
-            "team_a": "Crystal Palace",
-            "team_b": "Sunderland",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small",
-            "time": "02:30:00",
-            "date": "17/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryoh7kd67q1z_87feffff_20261217.png?v=87feffff",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-7eaef23fc5",
           "name": "Liverpool vs AFC Bournemouth | 03:00 17/12",
