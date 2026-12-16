@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -161,6 +161,78 @@
           }
         },
         {
+          "id": "pl-7eaef23fc5",
+          "name": "Liverpool vs AFC Bournemouth | 03:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7eaef23fc5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7eaef23fc5",
+                  "name": "Liverpool vs AFC Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-7eaef23fc5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-18a4b353ad",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/de31ac807c774976a6b5af07b14a5a81/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Football League Cup",
+            "team_a": "Liverpool",
+            "team_b": "AFC Bournemouth",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small",
+            "time": "03:00:00",
+            "date": "17/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zhv34y7ql0_7941f17a_20261217.png?v=7941f17a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-9baa1337f7",
           "name": "Arosa SC vs Atl. Madrid | 03:00 17/12",
           "type": "single",
@@ -300,78 +372,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyh8l347r1g_082ba71e_20261217.png?v=082ba71e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-7eaef23fc5",
-          "name": "Liverpool vs AFC Bournemouth | 03:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7eaef23fc5",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-7eaef23fc5",
-                  "name": "Liverpool vs AFC Bournemouth",
-                  "streams": [
-                    {
-                      "id": "st-7eaef23fc5",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-18a4b353ad",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/de31ac807c774976a6b5af07b14a5a81/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Football League Cup",
-            "team_a": "Liverpool",
-            "team_b": "AFC Bournemouth",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small",
-            "time": "03:00:00",
-            "date": "17/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zhv34y7ql0_7941f17a_20261217.png?v=7941f17a",
             "width": 1600,
             "height": 1200
           }
