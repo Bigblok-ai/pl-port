@@ -1028,83 +1028,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-7bd4be33bd",
-          "name": "Công An Phú Thọ vs Trẻ Đà Nẵng | 13:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7bd4be33bd",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-7bd4be33bd",
-                  "name": "Công An Phú Thọ vs Trẻ Đà Nẵng",
-                  "streams": [
-                    {
-                      "id": "st-7bd4be33bd",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-04735fbdd6",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/0040f59fc5c6446699582da714887617/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026",
-            "team_a": "Công An Phú Thọ",
-            "team_b": "Trẻ Đà Nẵng",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Logo_B%E1%BB%99_C%C3%B4ng_an_VN.png/330px-Logo_B%E1%BB%99_C%C3%B4ng_an_VN.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png",
-            "time": "13:00:00",
-            "date": "17/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/c33b99026a414549bb615bfece3b1113_2ba85f5e_20261217.png?v=2ba85f5e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-5f8bbeeec5",
           "name": "Cảng Hải Phòng vs Vĩnh Long | 15:00 17/12",
