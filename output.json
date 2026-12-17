@@ -1752,6 +1752,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-d0c42ec35b",
+          "name": "Hisamitsu Springs Women vs Ageo Women | 11:05 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d0c42ec35b",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-d0c42ec35b",
+                  "name": "Hisamitsu Springs Women vs Ageo Women",
+                  "streams": [
+                    {
+                      "id": "st-d0c42ec35b",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f9f7b3137f",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4615591f7f9242bc8610dfee143ce1e7/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Hisamitsu Springs Women",
+            "team_b": "Ageo Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/djDTeKyB-v3YmnHll.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/IDJLoIcM-Q9VBAmE7.png",
+            "time": "11:05:00",
+            "date": "20/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/d56edacf01cb4a0a93c15d75cfeaed4a_4e41ef77_20261217.png?v=4e41ef77",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-670d2da307",
+          "name": "Okayama Seagulls Women vs Osaka Marvelous Women | 12:05 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-670d2da307",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-670d2da307",
+                  "name": "Okayama Seagulls Women vs Osaka Marvelous Women",
+                  "streams": [
+                    {
+                      "id": "st-670d2da307",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c378525847",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4d6f6ce1916448199b5d7fd7b2438dd3/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Okayama Seagulls Women",
+            "team_b": "Osaka Marvelous Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
+            "time": "12:05:00",
+            "date": "20/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6454548219f042b39628289943565138_e40efe34_20261217.png?v=e40efe34",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
