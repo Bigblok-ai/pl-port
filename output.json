@@ -1095,6 +1095,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-39ad026391",
+          "name": "Thể Công Viettel vs Hoàng Anh Gia Lai | 19:15 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-39ad026391",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-39ad026391",
+                  "name": "Thể Công Viettel vs Hoàng Anh Gia Lai",
+                  "streams": [
+                    {
+                      "id": "st-39ad026391",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-822cf9e452",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/68685c06f0904dd7bab64b98fec24436/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "Thể Công Viettel",
+            "team_b": "Hoàng Anh Gia Lai",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohy553q1zp/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyhpy5r1ge/image/small",
+            "time": "19:15:00",
+            "date": "18/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnlpd6m0v_6125ca0d_20261217.png?v=6125ca0d",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
