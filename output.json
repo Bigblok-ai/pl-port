@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-7aeef7e115",
-          "name": "Al Riyadh vs Al Ittihad(KSA) | 21:45 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7aeef7e115",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-7aeef7e115",
-                  "name": "Al Riyadh vs Al Ittihad(KSA)",
-                  "streams": [
-                    {
-                      "id": "st-7aeef7e115",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fd4a66c05f",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/c12e7f79f4c0441081fdb5e95879606c/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Riyadh",
-            "team_b": "Al Ittihad(KSA)",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlg17qwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small",
-            "time": "21:45:00",
-            "date": "17/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h63162q86_8efbb221_20261217.png?v=8efbb221",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-8a34408059",
           "name": "Al Hilal vs Abha | 23:00 17/12",
@@ -1028,83 +956,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-208388418d",
-          "name": "Ziraat Bankasi (TUR) vs Sirjan (IRN) | 22:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-208388418d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-208388418d",
-                  "name": "Ziraat Bankasi (TUR) vs Sirjan (IRN)",
-                  "streams": [
-                    {
-                      "id": "st-208388418d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2951c2912c",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/300725d8389e49e8a5af3c6a3eb019af/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Club World Championship",
-            "team_a": "Ziraat Bankasi (TUR)",
-            "team_b": "Sirjan (IRN)",
-            "logo_a": "https://static.flashscore.com/res/image/data/nN1hHJYA-vaQC7xt4.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/WIS5ure5-I99zFKBb.png",
-            "time": "22:00:00",
-            "date": "17/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/b7ade320e48f472ab529de4914969f57_cad2fc55_20261217.png?v=cad2fc55",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-ce9ec41760",
           "name": "Vakifbank Women vs Opole Women | 23:00 17/12",
