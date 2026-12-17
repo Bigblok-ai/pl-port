@@ -161,78 +161,6 @@
           }
         },
         {
-          "id": "pl-2048f5dc62",
-          "name": "Shan United vs Port FC | 18:30 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2048f5dc62",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-2048f5dc62",
-                  "name": "Shan United vs Port FC",
-                  "streams": [
-                    {
-                      "id": "st-2048f5dc62",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0aafdf83ea",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/b996e0699e8f4c998a690cbde85e5f05/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Asean Club Championship Shopee Cup",
-            "team_a": "Shan United",
-            "team_b": "Port FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1ghep3jmoep/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/965mkyh7ykdr1ge/image/small",
-            "time": "18:30:00",
-            "date": "17/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekh2zyvyrep_57c29a8c_20261217.png?v=57c29a8c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-73d521d13e",
           "name": "Svay Rieng FC vs Lion City | 19:00 17/12",
           "type": "single",
@@ -384,10 +312,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -436,7 +364,7 @@
             "time": "19:15:00",
             "date": "17/12",
             "blv": "LÝ LA LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
