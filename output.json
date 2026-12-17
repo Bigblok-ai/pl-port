@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -84,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhywd68ryk_5ffbba82_20261217.png?v=5ffbba82",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-b00360a40e",
-          "name": "Công An Hà Nội vs XM Hải Phòng FC | 19:15 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b00360a40e",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-b00360a40e",
-                  "name": "Công An Hà Nội vs XM Hải Phòng FC",
-                  "streams": [
-                    {
-                      "id": "st-b00360a40e",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f3c03f1586",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/76bc1257be824b04879b0730a890b549/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "Công An Hà Nội",
-            "team_b": "XM Hải Phòng FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/23xmvkho9w9qg8n/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4n15moep/image/small",
-            "time": "19:15:00",
-            "date": "17/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh9v5p3m7v_f50701ff_20261217.png?v=f50701ff",
             "width": 1600,
             "height": 1200
           }
