@@ -1028,83 +1028,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-ce9ec41760",
-          "name": "Vakifbank Women vs Opole Women | 23:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ce9ec41760",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ce9ec41760",
-                  "name": "Vakifbank Women vs Opole Women",
-                  "streams": [
-                    {
-                      "id": "st-ce9ec41760",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4964252457",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/56ff3111f3654278b7d1c5189ff998bb/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Champions League Women",
-            "team_a": "Vakifbank Women",
-            "team_b": "Opole Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/SCjNT9Yg-MR5BlNNp.png",
-            "time": "23:00:00",
-            "date": "17/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a8b22a1cd06f430088590006d5d7933f_a9b7ab5e_20261218.png?v=a9b7ab5e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-d3d864e6b4",
           "name": "Quân Khu 3 vs Hà Tĩnh | 13:00 18/12",
