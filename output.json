@@ -951,6 +951,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-ad7375d3d5",
+          "name": "Al Taawoun vs Al Faisaly | 21:45 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ad7375d3d5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ad7375d3d5",
+                  "name": "Al Taawoun vs Al Faisaly",
+                  "streams": [
+                    {
+                      "id": "st-ad7375d3d5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-562e72a959",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/08a074ab637c4061958e0657d5641a8d/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Professional League",
+            "team_a": "Al Taawoun",
+            "team_b": "Al Faisaly",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/zp5rzghj93nq82w/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phyzpm2wd/image/small",
+            "time": "21:45:00",
+            "date": "18/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkzdk6rz8_81e311a9_20261217.png?v=81e311a9",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
