@@ -1023,6 +1023,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-48a736e4d1",
+          "name": "Sydney FC vs Perth Glory | 15:40 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-48a736e4d1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-48a736e4d1",
+                  "name": "Sydney FC vs Perth Glory",
+                  "streams": [
+                    {
+                      "id": "st-48a736e4d1",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-17f25a4d02",
+                          "name": "LÝ LẾU LỀU",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/251ccf76aa234f1fae383f80724a2cc2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Australia A-League",
+            "team_a": "Sydney FC",
+            "team_b": "Perth Glory",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlh650ryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/965mkyh74x3r1ge/image/small",
+            "time": "15:40:00",
+            "date": "18/12",
+            "blv": "LÝ LẾU LỀU",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgpn3dr51_c1dce96e_20261217.png?v=c1dce96e",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
