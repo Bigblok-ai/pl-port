@@ -1095,6 +1095,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-d86ab63b7a",
+          "name": "Đồng Tháp vs PVF-CAND FC | 17:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d86ab63b7a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-d86ab63b7a",
+                  "name": "Đồng Tháp vs PVF-CAND FC",
+                  "streams": [
+                    {
+                      "id": "st-d86ab63b7a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4425f35453",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/b3ee024e10fd456fa9b8547b0fd90eec/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National First Class League",
+            "team_a": "Đồng Tháp",
+            "team_b": "PVF-CAND FC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4wxymoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nhz48vmd7o/image/small",
+            "time": "17:00:00",
+            "date": "18/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhnv310qvy_b268134c_20261217.png?v=b268134c",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
