@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-17e78a24b6",
-          "name": "Bengaluru vs East Bengal | 21:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-17e78a24b6",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-17e78a24b6",
-                  "name": "Bengaluru vs East Bengal",
-                  "streams": [
-                    {
-                      "id": "st-17e78a24b6",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-37310280de",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4e62280494704197b824c911c714221b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indian Super League",
-            "team_a": "Bengaluru",
-            "team_b": "East Bengal",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/n54qllhek23qvy9/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4g9om0ve/image/small",
-            "time": "21:00:00",
-            "date": "17/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4hyelkgq0j_1e8e163c_20261217.png?v=1e8e163c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-7aeef7e115",
           "name": "Al Riyadh vs Al Ittihad(KSA) | 21:45 17/12",
@@ -1020,6 +948,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkzdk6rz8_81e311a9_20261217.png?v=81e311a9",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-ae352e50a7",
+          "name": "Al-Ain FC vs Al Sadd | 23:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ae352e50a7",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ae352e50a7",
+                  "name": "Al-Ain FC vs Al Sadd",
+                  "streams": [
+                    {
+                      "id": "st-ae352e50a7",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-957f2540ac",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/6a2112a8426845389f812483a0e6740d/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Qatar-UAE Super Cup",
+            "team_a": "Al-Ain FC",
+            "team_b": "Al Sadd",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h850yq86p/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhdn6ryk0/image/small",
+            "time": "23:00:00",
+            "date": "18/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekh29w8vrep_57cbf761_20261217.png?v=57cbf761",
             "width": 1600,
             "height": 1200
           }
