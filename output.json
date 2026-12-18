@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-ad7375d3d5",
-          "name": "Al Taawoun vs Al Faisaly | 21:45 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ad7375d3d5",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ad7375d3d5",
-                  "name": "Al Taawoun vs Al Faisaly",
-                  "streams": [
-                    {
-                      "id": "st-ad7375d3d5",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-167dada037",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/08a074ab637c4061958e0657d5641a8d/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Taawoun",
-            "team_b": "Al Faisaly",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/zp5rzghj93nq82w/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phyzpm2wd/image/small",
-            "time": "21:45:00",
-            "date": "18/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkzdk6rz8_81e311a9_20261218.png?v=81e311a9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-ae352e50a7",
           "name": "Al-Ain FC vs Al Sadd | 23:00 18/12",
@@ -1965,6 +1893,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/f4c299f596ac4638ae1dbe7378daf19e_8aa9cbe8_20261218.png?v=8aa9cbe8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-7f7d176cfd",
+          "name": "Quảng Ninh vs IPM Bắc Ninh | 17:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7f7d176cfd",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7f7d176cfd",
+                  "name": "Quảng Ninh vs IPM Bắc Ninh",
+                  "streams": [
+                    {
+                      "id": "st-7f7d176cfd",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c75e245f06",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/7c1d715abc46474d9d8380e1e7db56c0/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nữ",
+            "team_a": "Quảng Ninh",
+            "team_b": "IPM Bắc Ninh",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c2/Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png/250px-Logo_t%E1%BB%89nh_Qu%E1%BA%A3ng_Ninh_%28kh%C3%B4ng_ch%C3%ADnh_th%E1%BB%A9c%29.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/2/2b/Bi%E1%BB%83u_tr%C6%B0ng_t%E1%BB%89nh_B%E1%BA%AFc_Ninh.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_t%E1%BB%89nh_B%E1%BA%AFc_Ninh.svg.png",
+            "time": "17:00:00",
+            "date": "21/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/75f33beac75040a585a248eb69253310_297391e3_20261218.png?v=297391e3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-bf559e0b1d",
+          "name": "TP Đồng Nai vs Trẻ Biên Phòng | 19:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bf559e0b1d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-bf559e0b1d",
+                  "name": "TP Đồng Nai vs Trẻ Biên Phòng",
+                  "streams": [
+                    {
+                      "id": "st-bf559e0b1d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-86eb8c7bdc",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/82587dd446204dcc968b8fd64576eb59/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nam",
+            "team_a": "TP Đồng Nai",
+            "team_b": "Trẻ Biên Phòng",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/d/db/Logo_Dong_Nai.svg/250px-Logo_Dong_Nai.svg.png",
+            "logo_b": "https://upload.wikimedia.org/wikipedia/vi/archive/7/7c/20261106160501%21Logo_B%C4%90BPVN.png",
+            "time": "19:00:00",
+            "date": "21/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/35a8f1f472074358a8d1d035c149e0d9_a421441a_20261218.png?v=a421441a",
             "width": 1600,
             "height": 1200
           }
