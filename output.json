@@ -735,6 +735,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-fc2f6bc5f4",
+          "name": "Khánh Hòa vs Văn Hiến | 17:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fc2f6bc5f4",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-fc2f6bc5f4",
+                  "name": "Khánh Hòa vs Văn Hiến",
+                  "streams": [
+                    {
+                      "id": "st-fc2f6bc5f4",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e22838236f",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/98574da132b34d69ad61ca37a9afe2e1/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National First Class League",
+            "team_a": "Khánh Hòa",
+            "team_b": "Văn Hiến",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l5ergpho9d9r8k0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryohj834q1zp/image/small",
+            "time": "17:00:00",
+            "date": "19/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh9vg5vm7v_1ae444cf_20261218.png?v=1ae444cf",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
