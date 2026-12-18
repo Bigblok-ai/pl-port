@@ -908,8 +908,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-cc04320bbb",
-                          "name": "LÝ LONG",
+                          "id": "lnk-2b8390b4a5",
+                          "name": "LÝ LA LÀNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/6bf8289d3b4b4eea8374af0f606562da/index.m3u8",
@@ -939,7 +939,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small",
             "time": "00:30:00",
             "date": "20/12",
-            "blv": "LÝ LONG",
+            "blv": "LÝ LA LÀNG",
             "is_live": false,
             "cate_type": "football"
           },
