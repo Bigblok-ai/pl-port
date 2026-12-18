@@ -740,83 +740,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-d3d864e6b4",
-          "name": "Quân Khu 3 vs Hà Tĩnh | 13:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d3d864e6b4",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-d3d864e6b4",
-                  "name": "Quân Khu 3 vs Hà Tĩnh",
-                  "streams": [
-                    {
-                      "id": "st-d3d864e6b4",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-561009eed5",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4251a546602a4e93a723a205510b95f6/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nam",
-            "team_a": "Quân Khu 3",
-            "team_b": "Hà Tĩnh",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/0/0f/Bi%E1%BB%83u_tr%C6%B0ng_Qu%C3%A2n_khu_4.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_Qu%C3%A2n_khu_4.svg.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/9/96/Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg/250px-Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg.png",
-            "time": "13:00:00",
-            "date": "18/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/d406cf12c502437abd963c0d5bdadd09_b1b67f5c_20261218.png?v=b1b67f5c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-9a69c66871",
           "name": "Trẻ BC Thông Tin BD19 vs TP Hồ Chí Minh | 15:00 18/12",
