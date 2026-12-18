@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-756e0ee301",
-          "name": "Al Khaleej vs Diraiyah | 20:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-756e0ee301",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-756e0ee301",
-                  "name": "Al Khaleej vs Diraiyah",
-                  "streams": [
-                    {
-                      "id": "st-756e0ee301",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-05447b4714",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/52af3b8028e545159f416dfe7c5cfcd5/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Khaleej",
-            "team_b": "Diraiyah",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwzl8qdyj/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66ho8e1qo9j/image/small",
-            "time": "20:00:00",
-            "date": "18/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghljdlkmoe_b4087a34_20261218.png?v=b4087a34",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-ad7375d3d5",
           "name": "Al Taawoun vs Al Faisaly | 21:45 18/12",
@@ -948,6 +876,222 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghe62k1r6o_543403e2_20261218.png?v=543403e2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-5d756481c8",
+          "name": "AFC Bournemouth vs Coventry City | 22:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5d756481c8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5d756481c8",
+                  "name": "AFC Bournemouth vs Coventry City",
+                  "streams": [
+                    {
+                      "id": "st-5d756481c8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9880476520",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/6cac989f8a6846b7aeb68f05c3cfa358/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "AFC Bournemouth",
+            "team_b": "Coventry City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh30zq1zp/image/small",
+            "time": "22:00:00",
+            "date": "19/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hne50yqdy_6cdc9acf_20261218.png?v=6cdc9acf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-c53374dcc7",
+          "name": "Man City vs Hull City | 22:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c53374dcc7",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c53374dcc7",
+                  "name": "Man City vs Hull City",
+                  "streams": [
+                    {
+                      "id": "st-c53374dcc7",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2d03133f5a",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/c14cdb76104641b6acc56ff32c45b181/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Man City",
+            "team_b": "Hull City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small",
+            "time": "22:00:00",
+            "date": "19/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jox7q0j_3b1ed6e7_20261218.png?v=3b1ed6e7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-99407c0e91",
+          "name": "Leeds United vs Fulham | 22:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-99407c0e91",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-99407c0e91",
+                  "name": "Leeds United vs Fulham",
+                  "streams": [
+                    {
+                      "id": "st-99407c0e91",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f0ab18855f",
+                          "name": "LÝ LẾU LỀU",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/5a48c433d08143779430144e1e3983b7/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Leeds United",
+            "team_b": "Fulham",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small",
+            "time": "22:00:00",
+            "date": "19/12",
+            "blv": "LÝ LẾU LỀU",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghldzkzmoe_5b0814fa_20261218.png?v=5b0814fa",
             "width": 1600,
             "height": 1200
           }
