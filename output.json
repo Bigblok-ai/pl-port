@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-ff19a3a143",
-          "name": "Bình Định vs Gia Định | 18:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ff19a3a143",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ff19a3a143",
-                  "name": "Bình Định vs Gia Định",
-                  "streams": [
-                    {
-                      "id": "st-ff19a3a143",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0be2a5829b",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/98448e5f5e21406598d2b74ba4adedf4/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National First Class League",
-            "team_a": "Bình Định",
-            "team_b": "Gia Định",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1hxjnmojx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y0or5jhedgxqwzv/image/small",
-            "time": "18:00:00",
-            "date": "18/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6729nqg8_d6b970f5_20261218.png?v=d6b970f5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-39ad026391",
           "name": "Thể Công Viettel vs Hoàng Anh Gia Lai | 19:15 18/12",
