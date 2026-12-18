@@ -740,7 +740,7 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (4 LIVE)",
+      "name": "🏐 Bóng Chuyền (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -957,78 +957,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/190e3b201b764ac7993d45701568ed7f_5c49cfed_20261218.png?v=5c49cfed",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-182fee3ac8",
-          "name": "IPM Bắc Ninh vs Đắk Lăk | 17:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-182fee3ac8",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-182fee3ac8",
-                  "name": "IPM Bắc Ninh vs Đắk Lăk",
-                  "streams": [
-                    {
-                      "id": "st-182fee3ac8",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b01cfc9951",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/578bb4d2339f4247a1e5d1c9f01d2584/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nữ",
-            "team_a": "IPM Bắc Ninh",
-            "team_b": "Đắk Lăk",
-            "logo_a": "https://volleybox.net/media/upload/teams/17592421670ivSx.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/b/be/Logo_t%E1%BB%89nh_%C4%90%E1%BA%AFk_L%E1%BA%AFk_%282026%29.png/250px-Logo_t%E1%BB%89nh_%C4%90%E1%BA%AFk_L%E1%BA%AFk_%282026%29.png",
-            "time": "17:00:00",
-            "date": "18/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/e65046e660d04397abcc9929a8d22f18_92d36865_20261218.png?v=92d36865",
             "width": 1600,
             "height": 1200
           }
