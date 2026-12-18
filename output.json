@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-718c1ca89c",
-          "name": "Bayern Munich vs Werder Bremen | 02:30 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-718c1ca89c",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-718c1ca89c",
-                  "name": "Bayern Munich vs Werder Bremen",
-                  "streams": [
-                    {
-                      "id": "st-718c1ca89c",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3213569c8",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/be2081470a9c49279f45922a40d91f8a/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Bayern Munich",
-            "team_b": "Werder Bremen",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/yl5ergphjy2r8k0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9k82rekhdxorepz/image/small",
-            "time": "02:30:00",
-            "date": "19/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghe62e1r6o_34a06716_20261219.png?v=34a06716",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-19adf38d2f",
           "name": "Lecce vs Inter | 02:45 19/12",
