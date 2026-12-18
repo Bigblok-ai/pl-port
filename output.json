@@ -884,83 +884,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-89ff90ae6d",
-          "name": "Trẻ Biên Phòng vs Vĩnh Long | 19:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-89ff90ae6d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-89ff90ae6d",
-                  "name": "Trẻ Biên Phòng vs Vĩnh Long",
-                  "streams": [
-                    {
-                      "id": "st-89ff90ae6d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0182b3ec6a",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/fc05aaf583d04c42a464f24a23a6d40b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nam",
-            "team_a": "Trẻ Biên Phòng",
-            "team_b": "Vĩnh Long",
-            "logo_a": "https://thuvienadv.com/wp-content/uploads/2026/10/logo-bo-doi-bien-phong-2.webp",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/7/7d/Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg.png",
-            "time": "19:00:00",
-            "date": "18/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3233c9ee682f49edbc25d7a1f3ad33d0_c31c90f2_20261218.png?v=c31c90f2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-d93e0724b3",
           "name": "Okayama Seagulls Women vs Osaka Marvelous Women | 12:00 19/12",
