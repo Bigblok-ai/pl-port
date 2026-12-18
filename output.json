@@ -1824,6 +1824,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-ea41fed85b",
+          "name": "Trẻ Đà Nẵng vs Quân Khu 3 | 13:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ea41fed85b",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ea41fed85b",
+                  "name": "Trẻ Đà Nẵng vs Quân Khu 3",
+                  "streams": [
+                    {
+                      "id": "st-ea41fed85b",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b4583b1d1b",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/e0b8fe77a9384df19473b2f97a935a28/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nam",
+            "team_a": "Trẻ Đà Nẵng",
+            "team_b": "Quân Khu 3",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxhJT2hNJHHE6ucFp5HAXNlp0LqpwHnANZpLFuLXz1WxFZIA3JVxZU_5Sb&s=10",
+            "time": "13:00:00",
+            "date": "21/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/f41b3d3531444dd991cf58c2d700a323_61bde7c2_20261218.png?v=61bde7c2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-29ccaedaa5",
+          "name": "Vĩnh Long vs Trẻ BC THông Tin BD19 | 15:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-29ccaedaa5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-29ccaedaa5",
+                  "name": "Vĩnh Long vs Trẻ BC THông Tin BD19",
+                  "streams": [
+                    {
+                      "id": "st-29ccaedaa5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-eb6274ec7f",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/066567b39c68473bb8c5cfd064581e94/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nữ",
+            "team_a": "Vĩnh Long",
+            "team_b": "Trẻ BC THông Tin BD19",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/7/7d/Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png/250px-Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png",
+            "time": "15:00:00",
+            "date": "21/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/f4c299f596ac4638ae1dbe7378daf19e_8aa9cbe8_20261218.png?v=8aa9cbe8",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
