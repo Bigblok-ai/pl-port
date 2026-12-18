@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-ae352e50a7",
-          "name": "Al-Ain FC vs Al Sadd | 23:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ae352e50a7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ae352e50a7",
-                  "name": "Al-Ain FC vs Al Sadd",
-                  "streams": [
-                    {
-                      "id": "st-ae352e50a7",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fe9378733d",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6a2112a8426845389f812483a0e6740d/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Qatar-UAE Super Cup",
-            "team_a": "Al-Ain FC",
-            "team_b": "Al Sadd",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h850yq86p/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhdn6ryk0/image/small",
-            "time": "23:00:00",
-            "date": "18/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekh29w8vrep_57cbf761_20261219.png?v=57cbf761",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-129b2a429f",
           "name": "Frosinone vs Lazio | 00:30 19/12",
