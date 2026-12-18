@@ -1752,6 +1752,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-8f891740de",
+          "name": "Eczacibasi Women vs Nilufer Bld. Women | 22:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8f891740de",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8f891740de",
+                  "name": "Eczacibasi Women vs Nilufer Bld. Women",
+                  "streams": [
+                    {
+                      "id": "st-8f891740de",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-87dacd1ef5",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/7f6c9204ff104c0aaf6c03ef17e207f3/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sultanlar Ligi Women",
+            "team_a": "Eczacibasi Women",
+            "team_b": "Nilufer Bld. Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/rPFpfgDa-vRpcHup9.png",
+            "time": "22:00:00",
+            "date": "20/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/955e40606f57496d8763d3d304d8e2b2_85e9a13d_20261218.png?v=85e9a13d",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
