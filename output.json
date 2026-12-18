@@ -1239,6 +1239,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-b48d9004fe",
+          "name": "Barcelona vs Real Sociedad | 03:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b48d9004fe",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b48d9004fe",
+                  "name": "Barcelona vs Real Sociedad",
+                  "streams": [
+                    {
+                      "id": "st-b48d9004fe",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7cb26b6381",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/9125bb1c22a841fa9a6ce5af7e8b3b8b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Barcelona",
+            "team_b": "Real Sociedad",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small",
+            "time": "03:00:00",
+            "date": "20/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hn5o7nqdy_ce00c450_20261219.png?v=ce00c450",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-dbfcb720d1",
+          "name": "Saint-Pierre Milizac vs PSG | 03:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-dbfcb720d1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-dbfcb720d1",
+                  "name": "Saint-Pierre Milizac vs PSG",
+                  "streams": [
+                    {
+                      "id": "st-dbfcb720d1",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-edb6ae2f2b",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/8e51d81e4e9940d5be1080ddf507f6d6/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Coupe de France",
+            "team_a": "Saint-Pierre Milizac",
+            "team_b": "PSG",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh38ypmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small",
+            "time": "03:00:00",
+            "date": "20/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1hd519emoj_711ce8cb_20261219.png?v=711ce8cb",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
