@@ -807,6 +807,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-e947a99eb2",
+          "name": "Sassuolo vs Parma | 21:00 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e947a99eb2",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-e947a99eb2",
+                  "name": "Sassuolo vs Parma",
+                  "streams": [
+                    {
+                      "id": "st-e947a99eb2",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fadecfa071",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/56fc6c111f304203b8cbc9d828174265/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Sassuolo",
+            "team_b": "Parma",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh49xpr6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhkvzqwzv/image/small",
+            "time": "21:00:00",
+            "date": "19/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hnewv4qdy_6ee7396a_20261218.png?v=6ee7396a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
