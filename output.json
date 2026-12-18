@@ -807,6 +807,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-0b5862bbfb",
+          "name": "Bayer Leverkusen vs Eintracht Frankfurt | 21:30 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0b5862bbfb",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0b5862bbfb",
+                  "name": "Bayer Leverkusen vs Eintracht Frankfurt",
+                  "streams": [
+                    {
+                      "id": "st-0b5862bbfb",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bfdbd9359b",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1334c49558bc45a1ab37b1c03d5941c1/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Bayer Leverkusen",
+            "team_b": "Eintracht Frankfurt",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghewnq82w/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7henvqdyj/image/small",
+            "time": "21:30:00",
+            "date": "19/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnj0gvm0v_2fb8ea11_20261218.png?v=2fb8ea11",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-b2564e2c23",
+          "name": "Mainz 05 vs FC Köln | 21:30 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b2564e2c23",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b2564e2c23",
+                  "name": "Mainz 05 vs FC Köln",
+                  "streams": [
+                    {
+                      "id": "st-b2564e2c23",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3709b85165",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/339020f7d56b450b81978ead49bfaec8/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Mainz 05",
+            "team_b": "FC Köln",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jednm9whl2kryox/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/yl5ergphj74r8k0/image/small",
+            "time": "21:30:00",
+            "date": "19/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghe62k1r6o_543403e2_20261218.png?v=543403e2",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
