@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -168,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -188,8 +188,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-1a9d78f0ad",
-                          "name": "LÝ LẾU LỀU",
+                          "id": "lnk-05447b4714",
+                          "name": "LÝ LONG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/52af3b8028e545159f416dfe7c5cfcd5/index.m3u8",
@@ -219,8 +219,8 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66ho8e1qo9j/image/small",
             "time": "20:00:00",
             "date": "18/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": false,
+            "blv": "LÝ LONG",
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -260,8 +260,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-562e72a959",
-                          "name": "LÝ LONG",
+                          "id": "lnk-167dada037",
+                          "name": "LÝ LẦY LỘI",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/08a074ab637c4061958e0657d5641a8d/index.m3u8",
@@ -291,7 +291,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phyzpm2wd/image/small",
             "time": "21:45:00",
             "date": "18/12",
-            "blv": "LÝ LONG",
+            "blv": "LÝ LẦY LỘI",
             "is_live": false,
             "cate_type": "football"
           },
@@ -332,8 +332,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-957f2540ac",
-                          "name": "LÝ LẦY LỘI",
+                          "id": "lnk-fe9378733d",
+                          "name": "LÝ LẾU LỀU",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/6a2112a8426845389f812483a0e6740d/index.m3u8",
@@ -363,7 +363,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhdn6ryk0/image/small",
             "time": "23:00:00",
             "date": "18/12",
-            "blv": "LÝ LẦY LỘI",
+            "blv": "LÝ LẾU LỀU",
             "is_live": false,
             "cate_type": "football"
           },
