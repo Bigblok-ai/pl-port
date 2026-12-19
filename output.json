@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-66f4c7711a",
-          "name": "RB Leipzig vs Dortmund | 00:30 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-66f4c7711a",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-66f4c7711a",
-                  "name": "RB Leipzig vs Dortmund",
-                  "streams": [
-                    {
-                      "id": "st-66f4c7711a",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-02fa4c4eec",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d7890305ee9e4f028b3740fc550fa9d3/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "RB Leipzig",
-            "team_b": "Dortmund",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hdleqo9j/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghe4nq82w/image/small",
-            "time": "00:30:00",
-            "date": "20/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6jgyvqg8_d1126d75_20261220.png?v=d1126d75",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-7c6d5ea235",
-          "name": "Liverpool vs Tottenham | 00:30 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7c6d5ea235",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-7c6d5ea235",
-                  "name": "Liverpool vs Tottenham",
-                  "streams": [
-                    {
-                      "id": "st-7c6d5ea235",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2b8390b4a5",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6bf8289d3b4b4eea8374af0f606562da/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Liverpool",
-            "team_b": "Tottenham",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small",
-            "time": "00:30:00",
-            "date": "20/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkdv7orz8_0f19e093_20261220.png?v=0f19e093",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-60660d8b1e",
           "name": "AS Roma vs Juventus | 02:45 20/12",
@@ -312,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -364,7 +220,7 @@
             "time": "03:00:00",
             "date": "20/12",
             "blv": "LÝ LẦY LỘI",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
