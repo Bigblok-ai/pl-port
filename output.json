@@ -1244,83 +1244,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-fd102344ec",
-          "name": "NEC Red Rockets Women vs Astemo Rivale Ibaraki Women | 13:35 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fd102344ec",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-fd102344ec",
-                  "name": "NEC Red Rockets Women vs Astemo Rivale Ibaraki Women",
-                  "streams": [
-                    {
-                      "id": "st-fd102344ec",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9c69ffd9cb",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/524c529a95b64133b0822191cca9d488/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "SV.League Women",
-            "team_a": "NEC Red Rockets Women",
-            "team_b": "Astemo Rivale Ibaraki Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png",
-            "time": "13:35:00",
-            "date": "19/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/962281864b254d6eaf1d1db0b4c44493_4a747a68_20261219.png?v=4a747a68",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-d0c42ec35b",
           "name": "Hisamitsu Springs Women vs Ageo Women | 11:05 20/12",
