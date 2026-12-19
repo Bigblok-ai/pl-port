@@ -1172,83 +1172,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-d93e0724b3",
-          "name": "Okayama Seagulls Women vs Osaka Marvelous Women | 12:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d93e0724b3",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-d93e0724b3",
-                  "name": "Okayama Seagulls Women vs Osaka Marvelous Women",
-                  "streams": [
-                    {
-                      "id": "st-d93e0724b3",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b36ed8a52f",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/438a9eabc4c644d4b9d87c225b53153b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "SV.League Women",
-            "team_a": "Okayama Seagulls Women",
-            "team_b": "Osaka Marvelous Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
-            "time": "12:00:00",
-            "date": "19/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a4d61d271d08475cb6275c6d589705bb_e40efe34_20261219.png?v=e40efe34",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-fd102344ec",
           "name": "NEC Red Rockets Women vs Astemo Rivale Ibaraki Women | 13:35 19/12",
