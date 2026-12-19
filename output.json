@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-0b5862bbfb",
-          "name": "Bayer Leverkusen vs Eintracht Frankfurt | 21:30 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0b5862bbfb",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-0b5862bbfb",
-                  "name": "Bayer Leverkusen vs Eintracht Frankfurt",
-                  "streams": [
-                    {
-                      "id": "st-0b5862bbfb",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-90fd090035",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1334c49558bc45a1ab37b1c03d5941c1/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Bayer Leverkusen",
-            "team_b": "Eintracht Frankfurt",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghewnq82w/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7henvqdyj/image/small",
-            "time": "21:30:00",
-            "date": "19/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghnj0gvm0v_2fb8ea11_20261219.png?v=2fb8ea11",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-5d756481c8",
           "name": "AFC Bournemouth vs Coventry City | 22:00 19/12",
@@ -1455,6 +1383,167 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-afd786ec47",
+          "name": "Arsenal vs Man Utd | 23:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-afd786ec47",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-afd786ec47",
+                  "name": "Arsenal vs Man Utd",
+                  "streams": [
+                    {
+                      "id": "st-afd786ec47",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e76ccfe9ab",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/160fa3f69a384ae1b73833755d8910b5/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-e2d03964e5",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pull.digitalcdn.net/live/4ced542359b248799a16a1b307cf60a8/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Arsenal",
+            "team_b": "Man Utd",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
+            "time": "23:30:00",
+            "date": "20/12",
+            "blv": "LÝ LA LÀNG, LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/50726528334b4315ad29776ac5d29016_9e68eadd_20261219.png?v=9e68eadd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-f52012c137",
+          "name": "Union Berlin vs Hoffenheim | 23:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f52012c137",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-f52012c137",
+                  "name": "Union Berlin vs Hoffenheim",
+                  "streams": [
+                    {
+                      "id": "st-f52012c137",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5438471a04",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/449d9f61674e472290373b8ba790597e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Union Berlin",
+            "team_b": "Hoffenheim",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9vjxm8gh613r6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh3wyq1zp/image/small",
+            "time": "23:30:00",
+            "date": "20/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkvp52rz8_757ac61f_20261219.png?v=757ac61f",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -2325,6 +2414,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/c86dd13b43514481ae70fa60e4df1397_1ef0a249_20261219.png?v=1ef0a249",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-2febc4632f",
+          "name": "Eczacibasi Women vs THY Women | 19:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2febc4632f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-2febc4632f",
+                  "name": "Eczacibasi Women vs THY Women",
+                  "streams": [
+                    {
+                      "id": "st-2febc4632f",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a9af1272c6",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/826ff451d8eb4b64bc336b858b2fa722/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sultanlar Ligi Women",
+            "team_a": "Eczacibasi Women",
+            "team_b": "THY Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/Y3rwfVil-hbCWshlB.png",
+            "time": "19:00:00",
+            "date": "22/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/27e7ac7e729344a4bf415af3f7403c7f_e1fa6f76_20261219.png?v=e1fa6f76",
             "width": 1600,
             "height": 1200
           }
