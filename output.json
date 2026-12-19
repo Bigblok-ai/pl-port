@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-5d756481c8",
-          "name": "AFC Bournemouth vs Coventry City | 22:00 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5d756481c8",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-5d756481c8",
-                  "name": "AFC Bournemouth vs Coventry City",
-                  "streams": [
-                    {
-                      "id": "st-5d756481c8",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9880476520",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6cac989f8a6846b7aeb68f05c3cfa358/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "AFC Bournemouth",
-            "team_b": "Coventry City",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh30zq1zp/image/small",
-            "time": "22:00:00",
-            "date": "19/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hne50yqdy_6cdc9acf_20261219.png?v=6cdc9acf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-c53374dcc7",
           "name": "Man City vs Hull City | 22:00 19/12",
@@ -155,7 +83,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jox7q0j_3b1ed6e7_20261219.png?v=3b1ed6e7",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jox7q0j_3b1ed6e7_20261220.png?v=3b1ed6e7",
             "width": 1600,
             "height": 1200
           }
@@ -227,7 +155,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghldzkzmoe_5b0814fa_20261219.png?v=5b0814fa",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghldzkzmoe_5b0814fa_20261220.png?v=5b0814fa",
             "width": 1600,
             "height": 1200
           }
@@ -299,7 +227,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6jx8jqg8_2782d1b2_20261219.png?v=2782d1b2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6jx8jqg8_2782d1b2_20261220.png?v=2782d1b2",
             "width": 1600,
             "height": 1200
           }
@@ -371,7 +299,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1j7ngq0j_ed002dc8_20261219.png?v=ed002dc8",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1j7ngq0j_ed002dc8_20261220.png?v=ed002dc8",
             "width": 1600,
             "height": 1200
           }
@@ -443,7 +371,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6jgyvqg8_d1126d75_20261219.png?v=d1126d75",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6jgyvqg8_d1126d75_20261220.png?v=d1126d75",
             "width": 1600,
             "height": 1200
           }
@@ -515,7 +443,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkdv7orz8_0f19e093_20261219.png?v=0f19e093",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkdv7orz8_0f19e093_20261220.png?v=0f19e093",
             "width": 1600,
             "height": 1200
           }
@@ -587,7 +515,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghge7yjq82_f361aa4d_20261219.png?v=f361aa4d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghge7yjq82_f361aa4d_20261220.png?v=f361aa4d",
             "width": 1600,
             "height": 1200
           }
@@ -659,7 +587,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hn5o7nqdy_ce00c450_20261219.png?v=ce00c450",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hn5o7nqdy_ce00c450_20261220.png?v=ce00c450",
             "width": 1600,
             "height": 1200
           }
@@ -731,7 +659,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1hd519emoj_711ce8cb_20261219.png?v=711ce8cb",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1hd519emoj_711ce8cb_20261220.png?v=711ce8cb",
             "width": 1600,
             "height": 1200
           }
@@ -803,7 +731,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhk6dn8r1g_5e5c0d81_20261219.png?v=5e5c0d81",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhk6dn8r1g_5e5c0d81_20261220.png?v=5e5c0d81",
             "width": 1600,
             "height": 1200
           }
@@ -875,7 +803,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whw1xlxryo_eb8f7758_20261219.png?v=eb8f7758",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whw1xlxryo_eb8f7758_20261220.png?v=eb8f7758",
             "width": 1600,
             "height": 1200
           }
@@ -947,7 +875,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4jo9pr8k_cd5d1991_20261219.png?v=cd5d1991",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4jo9pr8k_cd5d1991_20261220.png?v=cd5d1991",
             "width": 1600,
             "height": 1200
           }
@@ -1019,7 +947,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8k1nwqwz_d7c3d4b5_20261219.png?v=d7c3d4b5",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8k1nwqwz_d7c3d4b5_20261220.png?v=d7c3d4b5",
             "width": 1600,
             "height": 1200
           }
@@ -1091,7 +1019,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgd4njrep_08ebb8a2_20261219.png?v=08ebb8a2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgd4njrep_08ebb8a2_20261220.png?v=08ebb8a2",
             "width": 1600,
             "height": 1200
           }
@@ -1163,7 +1091,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8gheo63pr6o_dc2b8801_20261219.png?v=dc2b8801",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8gheo63pr6o_dc2b8801_20261220.png?v=dc2b8801",
             "width": 1600,
             "height": 1200
           }
@@ -1235,7 +1163,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6nkd9moj_cd452931_20261219.png?v=cd452931",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6nkd9moj_cd452931_20261220.png?v=cd452931",
             "width": 1600,
             "height": 1200
           }
@@ -1307,7 +1235,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvo137md7_686fdc5c_20261219.png?v=686fdc5c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvo137md7_686fdc5c_20261220.png?v=686fdc5c",
             "width": 1600,
             "height": 1200
           }
@@ -1379,7 +1307,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh9lxl8qwz_73319ba9_20261219.png?v=73319ba9",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh9lxl8qwz_73319ba9_20261220.png?v=73319ba9",
             "width": 1600,
             "height": 1200
           }
@@ -1468,7 +1396,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/50726528334b4315ad29776ac5d29016_9e68eadd_20261219.png?v=9e68eadd",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/50726528334b4315ad29776ac5d29016_9e68eadd_20261220.png?v=9e68eadd",
             "width": 1600,
             "height": 1200
           }
@@ -1540,7 +1468,79 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkvp52rz8_757ac61f_20261219.png?v=757ac61f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkvp52rz8_757ac61f_20261220.png?v=757ac61f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-87ed379e04",
+          "name": "Genoa vs Udinese | 00:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-87ed379e04",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-87ed379e04",
+                  "name": "Genoa vs Udinese",
+                  "streams": [
+                    {
+                      "id": "st-87ed379e04",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9e23dacf6c",
+                          "name": "LÝ LẾU LỀU",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/7a17b5a42e25486c8bc6404a87a8ea00/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Genoa",
+            "team_b": "Udinese",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhkkzqwzv/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkgryk0/image/small",
+            "time": "00:00:00",
+            "date": "21/12",
+            "blv": "LÝ LẾU LỀU",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwlkj1ryo_ac96421b_20261220.png?v=ac96421b",
             "width": 1600,
             "height": 1200
           }
@@ -1621,7 +1621,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/d56edacf01cb4a0a93c15d75cfeaed4a_4e41ef77_20261219.png?v=4e41ef77",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/d56edacf01cb4a0a93c15d75cfeaed4a_4e41ef77_20261220.png?v=4e41ef77",
             "width": 1600,
             "height": 1200
           }
@@ -1693,7 +1693,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6454548219f042b39628289943565138_e40efe34_20261219.png?v=e40efe34",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6454548219f042b39628289943565138_e40efe34_20261220.png?v=e40efe34",
             "width": 1600,
             "height": 1200
           }
@@ -1765,7 +1765,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/7a039758c6ff42768af9b6035f51653b_394dc1bf_20261219.png?v=394dc1bf",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/7a039758c6ff42768af9b6035f51653b_394dc1bf_20261220.png?v=394dc1bf",
             "width": 1600,
             "height": 1200
           }
@@ -1837,7 +1837,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/36f538bf3aab41b1bcfe149fd133c34c_72586452_20261219.png?v=72586452",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/36f538bf3aab41b1bcfe149fd133c34c_72586452_20261220.png?v=72586452",
             "width": 1600,
             "height": 1200
           }
@@ -1909,7 +1909,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/e2da7256e24a423f96204794b401d8da_dfe5a41d_20261219.png?v=dfe5a41d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/e2da7256e24a423f96204794b401d8da_dfe5a41d_20261220.png?v=dfe5a41d",
             "width": 1600,
             "height": 1200
           }
@@ -1981,7 +1981,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/bbc4a3bcfd8241df89160b96921e84cd_2a9ed528_20261219.png?v=2a9ed528",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/bbc4a3bcfd8241df89160b96921e84cd_2a9ed528_20261220.png?v=2a9ed528",
             "width": 1600,
             "height": 1200
           }
@@ -2053,7 +2053,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/955e40606f57496d8763d3d304d8e2b2_85e9a13d_20261219.png?v=85e9a13d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/955e40606f57496d8763d3d304d8e2b2_85e9a13d_20261220.png?v=85e9a13d",
             "width": 1600,
             "height": 1200
           }
@@ -2125,7 +2125,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/f41b3d3531444dd991cf58c2d700a323_61bde7c2_20261219.png?v=61bde7c2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/f41b3d3531444dd991cf58c2d700a323_61bde7c2_20261220.png?v=61bde7c2",
             "width": 1600,
             "height": 1200
           }
@@ -2197,7 +2197,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/f4c299f596ac4638ae1dbe7378daf19e_8aa9cbe8_20261219.png?v=8aa9cbe8",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/f4c299f596ac4638ae1dbe7378daf19e_8aa9cbe8_20261220.png?v=8aa9cbe8",
             "width": 1600,
             "height": 1200
           }
@@ -2269,7 +2269,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/75f33beac75040a585a248eb69253310_297391e3_20261219.png?v=297391e3",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/75f33beac75040a585a248eb69253310_297391e3_20261220.png?v=297391e3",
             "width": 1600,
             "height": 1200
           }
@@ -2341,7 +2341,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/35a8f1f472074358a8d1d035c149e0d9_a421441a_20261219.png?v=a421441a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/35a8f1f472074358a8d1d035c149e0d9_a421441a_20261220.png?v=a421441a",
             "width": 1600,
             "height": 1200
           }
@@ -2413,7 +2413,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/c86dd13b43514481ae70fa60e4df1397_1ef0a249_20261219.png?v=1ef0a249",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/c86dd13b43514481ae70fa60e4df1397_1ef0a249_20261220.png?v=1ef0a249",
             "width": 1600,
             "height": 1200
           }
@@ -2485,7 +2485,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/27e7ac7e729344a4bf415af3f7403c7f_e1fa6f76_20261219.png?v=e1fa6f76",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/27e7ac7e729344a4bf415af3f7403c7f_e1fa6f76_20261220.png?v=e1fa6f76",
             "width": 1600,
             "height": 1200
           }
