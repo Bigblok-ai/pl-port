@@ -275,67 +275,12 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Arsenal",
-            "team_b": "Manchester United",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
-            "time": "23:30:00",
-            "date": "20/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/50726528334b4315ad29776ac5d29016_9e68eadd_20261220.png?v=9e68eadd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-42dfa56d67",
-          "name": "Arsenal vs Man Utd | 23:30 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-42dfa56d67",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-42dfa56d67",
-                  "name": "Arsenal vs Man Utd",
-                  "streams": [
-                    {
-                      "id": "st-42dfa56d67",
-                      "name": "PL",
-                      "stream_links": [
+                        },
                         {
                           "id": "lnk-e2d03964e5",
                           "name": "LÝ LA LÀNG",
                           "type": "hls",
-                          "default": true,
+                          "default": false,
                           "url": "https://pull.digitalcdn.net/live/4ced542359b248799a16a1b307cf60a8/index.m3u8",
                           "request_headers": [
                             {
@@ -358,12 +303,12 @@
           "org_metadata": {
             "league": "English Premier League",
             "team_a": "Arsenal",
-            "team_b": "Man Utd",
+            "team_b": "Manchester United",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
             "time": "23:30:00",
             "date": "20/12",
-            "blv": "LÝ LA LÀNG",
+            "blv": "LÝ LA LÀNG, LÝ LONG",
             "is_live": true,
             "cate_type": "football"
           },
@@ -371,7 +316,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jo97q0j_9e68eadd_20261220.png?v=9e68eadd",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/50726528334b4315ad29776ac5d29016_9e68eadd_20261220.png?v=9e68eadd",
             "width": 1600,
             "height": 1200
           }
@@ -433,7 +378,7 @@
             "team_b": "Hoffenheim",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/9vjxm8gh613r6od/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh3wyq1zp/image/small",
-            "time": "23:30:00",
+            "time": "23:30:01",
             "date": "20/12",
             "blv": "LÝ LẠNH LÙNG",
             "is_live": true,
@@ -456,10 +401,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -508,7 +453,7 @@
             "time": "00:00:00",
             "date": "21/12",
             "blv": "LÝ LẾU LỀU",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1893,6 +1838,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/27e7ac7e729344a4bf415af3f7403c7f_e1fa6f76_20261220.png?v=e1fa6f76",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-c71ce09656",
+          "name": "Công An Phú Thọ vs Quân Khu 3 | 13:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c71ce09656",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c71ce09656",
+                  "name": "Công An Phú Thọ vs Quân Khu 3",
+                  "streams": [
+                    {
+                      "id": "st-c71ce09656",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-20c1b868bc",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f9941a789eca4a5d81ff4d91f01fb65a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nam",
+            "team_a": "Công An Phú Thọ",
+            "team_b": "Quân Khu 3",
+            "logo_a": "https://inviva.vn/wp-content/uploads/2026/04/logo-cong-an-vector-03.png",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxhJT2hNJHHE6ucFp5HAXNlp0LqpwHnANZpLFuLXz1WxFZIA3JVxZU_5Sb&s=10",
+            "time": "13:00:00",
+            "date": "23/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0954028310a94454845a2c4fedc64916_8f5485b6_20261220.png?v=8f5485b6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-7ee313fb26",
+          "name": "Cảng Hải Phòng vs Trẻ BC THông Tin BD19 | 15:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7ee313fb26",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7ee313fb26",
+                  "name": "Cảng Hải Phòng vs Trẻ BC THông Tin BD19",
+                  "streams": [
+                    {
+                      "id": "st-7ee313fb26",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5977072f50",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/085b4fa8db904ae7919dbb0a145243b2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nữ",
+            "team_a": "Cảng Hải Phòng",
+            "team_b": "Trẻ BC THông Tin BD19",
+            "logo_a": "https://upload.wikimedia.org/wikipedia/vi/a/a1/Logo_C%E1%BA%A3ng_H%E1%BA%A3i_Ph%C3%B2ng.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png/250px-Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png",
+            "time": "15:00:00",
+            "date": "23/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0d3920b01cac468fa07334feb61abcd2_293ab87f_20261220.png?v=293ab87f",
             "width": 1600,
             "height": 1200
           }
