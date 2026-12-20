@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-b53f662ef8",
-          "name": "Freiburg vs Stuttgart | 21:30 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b53f662ef8",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-b53f662ef8",
-                  "name": "Freiburg vs Stuttgart",
-                  "streams": [
-                    {
-                      "id": "st-b53f662ef8",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5ab3e1c927",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/a341605fb49b4e78bde82c4095c0c76b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Freiburg",
-            "team_b": "Stuttgart",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh924r1ge/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phd7em2wd/image/small",
-            "time": "21:30:00",
-            "date": "20/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6nkd9moj_cd452931_20261220.png?v=cd452931",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-f2873c5155",
           "name": "Celta vs Atl. Madrid | 22:15 20/12",
           "type": "single",
@@ -275,12 +203,67 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
-                        },
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Arsenal",
+            "team_b": "Manchester United",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
+            "time": "23:30:00",
+            "date": "20/12",
+            "blv": "LÝ LONG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/50726528334b4315ad29776ac5d29016_9e68eadd_20261220.png?v=9e68eadd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-42dfa56d67",
+          "name": "Arsenal vs Man Utd | 23:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-42dfa56d67",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-42dfa56d67",
+                  "name": "Arsenal vs Man Utd",
+                  "streams": [
+                    {
+                      "id": "st-42dfa56d67",
+                      "name": "PL",
+                      "stream_links": [
                         {
                           "id": "lnk-e2d03964e5",
                           "name": "LÝ LA LÀNG",
                           "type": "hls",
-                          "default": false,
+                          "default": true,
                           "url": "https://pull.digitalcdn.net/live/4ced542359b248799a16a1b307cf60a8/index.m3u8",
                           "request_headers": [
                             {
@@ -303,12 +286,12 @@
           "org_metadata": {
             "league": "English Premier League",
             "team_a": "Arsenal",
-            "team_b": "Manchester United",
+            "team_b": "Man Utd",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
             "time": "23:30:00",
             "date": "20/12",
-            "blv": "LÝ LA LÀNG, LÝ LONG",
+            "blv": "LÝ LA LÀNG",
             "is_live": true,
             "cate_type": "football"
           },
@@ -316,7 +299,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/50726528334b4315ad29776ac5d29016_9e68eadd_20261220.png?v=9e68eadd",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jo97q0j_9e68eadd_20261220.png?v=9e68eadd",
             "width": 1600,
             "height": 1200
           }
@@ -378,7 +361,7 @@
             "team_b": "Hoffenheim",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/9vjxm8gh613r6od/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh3wyq1zp/image/small",
-            "time": "23:30:01",
+            "time": "23:30:00",
             "date": "20/12",
             "blv": "LÝ LẠNH LÙNG",
             "is_live": true,
@@ -1982,6 +1965,222 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0d3920b01cac468fa07334feb61abcd2_293ab87f_20261220.png?v=293ab87f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-01ad52204e",
+          "name": "Thái Nguyên vs IPM Bắc Ninh | 17:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-01ad52204e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-01ad52204e",
+                  "name": "Thái Nguyên vs IPM Bắc Ninh",
+                  "streams": [
+                    {
+                      "id": "st-01ad52204e",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c5d653e7a0",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/236066a8920c490e9cc9c71d9f26c4ae/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nữ",
+            "team_a": "Thái Nguyên",
+            "team_b": "IPM Bắc Ninh",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c7/Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg/250px-Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg.png",
+            "logo_b": "https://volleybox.net/media/upload/teams/17592421670ivSx.png",
+            "time": "17:00:00",
+            "date": "23/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8c71f6291390418784bde225047e8161_0371c64e_20261220.png?v=0371c64e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-31b757cf24",
+          "name": "BTL Cảnh Sát Cơ Động vs Trẻ Biên Phòng | 19:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-31b757cf24",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-31b757cf24",
+                  "name": "BTL Cảnh Sát Cơ Động vs Trẻ Biên Phòng",
+                  "streams": [
+                    {
+                      "id": "st-31b757cf24",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-84d14742d6",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1849f132659c41d3ab313c829ff03002/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nam",
+            "team_a": "BTL Cảnh Sát Cơ Động",
+            "team_b": "Trẻ Biên Phòng",
+            "logo_a": "https://upload.wikimedia.org/wikipedia/vi/4/4d/Viet_Nam_Mobile_Police_Force.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original",
+            "logo_b": "https://upload.wikimedia.org/wikipedia/vi/archive/7/7c/20261106160501%21Logo_B%C4%90BPVN.png",
+            "time": "19:00:00",
+            "date": "23/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/5197c71d299943288424422d241ab6f3_bf1017ff_20261220.png?v=bf1017ff",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-01be3d4f3a",
+          "name": "Sultanbeyli vs Ziraat Bankasi | 20:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-01be3d4f3a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-01be3d4f3a",
+                  "name": "Sultanbeyli vs Ziraat Bankasi",
+                  "streams": [
+                    {
+                      "id": "st-01be3d4f3a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-44c1802e87",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/5d78b2eb156146ba8fd66360f3eeb4d3/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Efeler Ligi",
+            "team_a": "Sultanbeyli",
+            "team_b": "Ziraat Bankasi",
+            "logo_a": "https://static.flashscore.com/res/image/data/CdCCXqf5-IsqM9WAh.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/nN1hHJYA-vaQC7xt4.png",
+            "time": "20:00:00",
+            "date": "23/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/5301c670c12748248352294d1856d668_1c9496e7_20261220.png?v=1c9496e7",
             "width": 1600,
             "height": 1200
           }
