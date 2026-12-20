@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-efc090b22b",
-          "name": "Getafe vs Levante | 00:30 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-efc090b22b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-efc090b22b",
-                  "name": "Getafe vs Levante",
-                  "streams": [
-                    {
-                      "id": "st-efc090b22b",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-01eba6909e",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/aacb94488f0c44eca92b7a5b72630d1a/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Spanish La Liga",
-            "team_a": "Getafe",
-            "team_b": "Levante",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz33r510/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9z9q82w/image/small",
-            "time": "00:30:00",
-            "date": "21/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghe6xlkr6o_bcc31ee3_20261221.png?v=bcc31ee3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-0a446b1d05",
           "name": "Schalke 04 vs B. Monchengladbach | 01:30 21/12",
