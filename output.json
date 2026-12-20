@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-87ed379e04",
-          "name": "Genoa vs Udinese | 00:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-87ed379e04",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-87ed379e04",
-                  "name": "Genoa vs Udinese",
-                  "streams": [
-                    {
-                      "id": "st-87ed379e04",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9e23dacf6c",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7a17b5a42e25486c8bc6404a87a8ea00/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italian Serie A",
-            "team_a": "Genoa",
-            "team_b": "Udinese",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhkkzqwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkgryk0/image/small",
-            "time": "00:00:00",
-            "date": "21/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwlkj1ryo_ac96421b_20261221.png?v=ac96421b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-efc090b22b",
           "name": "Getafe vs Levante | 00:30 21/12",
