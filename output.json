@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-f2873c5155",
-          "name": "Celta vs Atl. Madrid | 22:15 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f2873c5155",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-f2873c5155",
-                  "name": "Celta vs Atl. Madrid",
-                  "streams": [
-                    {
-                      "id": "st-f2873c5155",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cf5c0d0e99",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1d9353707ac347dc989391a951e8080a/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Spanish La Liga",
-            "team_a": "Celta",
-            "team_b": "Atl. Madrid",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zh90gql07/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghodjr6od/image/small",
-            "time": "22:15:00",
-            "date": "20/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvo137md7_686fdc5c_20261221.png?v=686fdc5c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-79b27bf6dd",
           "name": "Al Nassr vs Al Kholood | 23:00 20/12",
@@ -1333,83 +1261,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-8f891740de",
-          "name": "Eczacibasi Women vs Nilufer Bld. Women | 22:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8f891740de",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-8f891740de",
-                  "name": "Eczacibasi Women vs Nilufer Bld. Women",
-                  "streams": [
-                    {
-                      "id": "st-8f891740de",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-87dacd1ef5",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7f6c9204ff104c0aaf6c03ef17e207f3/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Sultanlar Ligi Women",
-            "team_a": "Eczacibasi Women",
-            "team_b": "Nilufer Bld. Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/rPFpfgDa-vRpcHup9.png",
-            "time": "22:00:00",
-            "date": "20/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/955e40606f57496d8763d3d304d8e2b2_85e9a13d_20261221.png?v=85e9a13d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-ea41fed85b",
           "name": "Trẻ Đà Nẵng vs Quân Khu 3 | 13:00 21/12",
