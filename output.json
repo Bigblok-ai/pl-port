@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-477baac415",
-          "name": "Bình Phước vs Sông Lam Nghệ An | 18:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-477baac415",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-477baac415",
-                  "name": "Bình Phước vs Sông Lam Nghệ An",
-                  "streams": [
-                    {
-                      "id": "st-477baac415",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-77a16f9f7c",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/240730096bc84b8caad6e58b69a4b149/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "Bình Phước",
-            "team_b": "Sông Lam Nghệ An",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4he7kjq86p/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryohkz16q1zp/image/small",
-            "time": "18:00:00",
-            "date": "20/12",
-            "blv": "LÝ LA LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whw1xlxryo_eb8f7758_20261220.png?v=eb8f7758",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-f303b6c8ba",
           "name": "Fiorentina vs Bologna | 18:30 20/12",
