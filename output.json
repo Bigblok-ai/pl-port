@@ -1483,8 +1483,8 @@
           }
         },
         {
-          "id": "pl-4a5fbaf819",
-          "name": "Thái Nguyên vs Đắk Lăk | 17:00 20/12",
+          "id": "pl-52e5eea6a8",
+          "name": "BTL Cảnh Sát Cơ Động vs Vĩnh Long | 19:00 20/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1494,78 +1494,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4a5fbaf819",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-4a5fbaf819",
-                  "name": "Thái Nguyên vs Đắk Lăk",
-                  "streams": [
-                    {
-                      "id": "st-4a5fbaf819",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3f7fbaea7",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4c21f5aec49b47469ca8a7e21c3fd765/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nữ",
-            "team_a": "Thái Nguyên",
-            "team_b": "Đắk Lăk",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c7/Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg/250px-Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg.png",
-            "logo_b": "https://upload.wikimedia.org/wikipedia/vi/b/be/Logo_t%E1%BB%89nh_%C4%90%E1%BA%AFk_L%E1%BA%AFk_%282026%29.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original",
-            "time": "17:00:00",
-            "date": "20/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/e2da7256e24a423f96204794b401d8da_dfe5a41d_20261220.png?v=dfe5a41d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-52e5eea6a8",
-          "name": "BTL Cảnh Sát Cơ Động vs Vĩnh Long | 19:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1614,7 +1542,7 @@
             "time": "19:00:00",
             "date": "20/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
