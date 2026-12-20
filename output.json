@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -101,78 +101,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/50726528334b4315ad29776ac5d29016_9e68eadd_20261221.png?v=9e68eadd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-f52012c137",
-          "name": "Union Berlin vs Hoffenheim | 23:30 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f52012c137",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-f52012c137",
-                  "name": "Union Berlin vs Hoffenheim",
-                  "streams": [
-                    {
-                      "id": "st-f52012c137",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5438471a04",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/449d9f61674e472290373b8ba790597e/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Union Berlin",
-            "team_b": "Hoffenheim",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9vjxm8gh613r6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh3wyq1zp/image/small",
-            "time": "23:30:01",
-            "date": "20/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkvp52rz8_757ac61f_20261221.png?v=757ac61f",
             "width": 1600,
             "height": 1200
           }
