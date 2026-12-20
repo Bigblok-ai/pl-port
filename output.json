@@ -17,8 +17,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-e62f5495c5",
-          "name": "Arema vs Persib Bandung | 15:30 20/12",
+          "id": "pl-477baac415",
+          "name": "Bình Phước vs Sông Lam Nghệ An | 18:00 20/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -28,78 +28,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e62f5495c5",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-e62f5495c5",
-                  "name": "Arema vs Persib Bandung",
-                  "streams": [
-                    {
-                      "id": "st-e62f5495c5",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-55656d16cd",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/8d603d749d0a47209be241550c2717e6/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indonesian Super League",
-            "team_a": "Arema",
-            "team_b": "Persib Bandung",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4z7xr6od/image/small",
-            "time": "15:30:00",
-            "date": "20/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhk6dn8r1g_5e5c0d81_20261220.png?v=5e5c0d81",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-477baac415",
-          "name": "Bình Phước vs Sông Lam Nghệ An | 18:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -148,7 +76,7 @@
             "time": "18:00:00",
             "date": "20/12",
             "blv": "LÝ LA LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
