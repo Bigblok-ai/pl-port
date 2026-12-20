@@ -1184,6 +1184,222 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-c87845236a",
+          "name": "TDTT Bắc Ninh vs Thanh Hóa | 18:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c87845236a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c87845236a",
+                  "name": "TDTT Bắc Ninh vs Thanh Hóa",
+                  "streams": [
+                    {
+                      "id": "st-c87845236a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a56403f51f",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/10d8ed7157f14970a0a4c7e7e5f2db8e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "TDTT Bắc Ninh",
+            "team_b": "Thanh Hóa",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8kw3q86p/image/small",
+            "time": "18:00:00",
+            "date": "21/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkp59or1g_abd6cd09_20261220.png?v=abd6cd09",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-5d6aa558e4",
+          "name": "XM Hải Phòng FC vs Hồ Chí Minh | 18:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5d6aa558e4",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5d6aa558e4",
+                  "name": "XM Hải Phòng FC vs Hồ Chí Minh",
+                  "streams": [
+                    {
+                      "id": "st-5d6aa558e4",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-851c12d023",
+                          "name": "LÝ LẾU LỀU",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/bdc90e45748a49d5b49a422418601b52/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "XM Hải Phòng FC",
+            "team_b": "Hồ Chí Minh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4n15moep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1gheowwmoep/image/small",
+            "time": "18:00:00",
+            "date": "21/12",
+            "blv": "LÝ LẾU LỀU",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgl6dwrep_f9b11f5c_20261220.png?v=f9b11f5c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-12503a5d87",
+          "name": "SHB Đà Nẵng vs Công An Hà Nội | 18:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-12503a5d87",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-12503a5d87",
+                  "name": "SHB Đà Nẵng vs Công An Hà Nội",
+                  "streams": [
+                    {
+                      "id": "st-12503a5d87",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0f3700a94a",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/98febdfcc3a14530a636edf6a7a7e47b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "SHB Đà Nẵng",
+            "team_b": "Công An Hà Nội",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhg9k9ryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/23xmvkho9w9qg8n/image/small",
+            "time": "18:00:00",
+            "date": "21/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h67w80moj_b284258b_20261220.png?v=b284258b",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
