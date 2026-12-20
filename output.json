@@ -1023,6 +1023,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-08fd166d4a",
+          "name": "Rio Ave vs Benfica | 01:45 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-08fd166d4a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-08fd166d4a",
+                  "name": "Rio Ave vs Benfica",
+                  "streams": [
+                    {
+                      "id": "st-08fd166d4a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6215b7e87a",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/711ab1d327574ba489f20f12ed8e4af3/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Portuguese Primeria Liga",
+            "team_a": "Rio Ave",
+            "team_b": "Benfica",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hp5dq0j6/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hjyoq0j6/image/small",
+            "time": "01:45:00",
+            "date": "22/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhng816qvy_dbafc09c_20261221.png?v=dbafc09c",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
