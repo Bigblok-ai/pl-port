@@ -1477,83 +1477,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-a95c98059f",
-          "name": "Besiktas Women vs Vakifbank Women | 17:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a95c98059f",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-a95c98059f",
-                  "name": "Besiktas Women vs Vakifbank Women",
-                  "streams": [
-                    {
-                      "id": "st-a95c98059f",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-24fe3391de",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1d3e329670a140a1a2f91683f435933b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Sultanlar Ligi Women",
-            "team_a": "Besiktas Women",
-            "team_b": "Vakifbank Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
-            "time": "17:00:00",
-            "date": "20/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/36f538bf3aab41b1bcfe149fd133c34c_72586452_20261220.png?v=72586452",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-52e5eea6a8",
           "name": "BTL Cảnh Sát Cơ Động vs Vĩnh Long | 19:00 20/12",
