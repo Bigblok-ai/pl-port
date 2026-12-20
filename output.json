@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -234,7 +234,7 @@
         },
         {
           "id": "pl-afd786ec47",
-          "name": "Arsenal vs Man Utd | 23:30 20/12",
+          "name": "Arsenal vs Manchester United | 23:30 20/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -253,7 +253,7 @@
               "contents": [
                 {
                   "id": "ct-afd786ec47",
-                  "name": "Arsenal vs Man Utd",
+                  "name": "Arsenal vs Manchester United",
                   "streams": [
                     {
                       "id": "st-afd786ec47",
@@ -275,12 +275,67 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
-                        },
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Arsenal",
+            "team_b": "Manchester United",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
+            "time": "23:30:00",
+            "date": "20/12",
+            "blv": "LÝ LONG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/50726528334b4315ad29776ac5d29016_9e68eadd_20261220.png?v=9e68eadd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-42dfa56d67",
+          "name": "Arsenal vs Man Utd | 23:30 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-42dfa56d67",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-42dfa56d67",
+                  "name": "Arsenal vs Man Utd",
+                  "streams": [
+                    {
+                      "id": "st-42dfa56d67",
+                      "name": "PL",
+                      "stream_links": [
                         {
                           "id": "lnk-e2d03964e5",
                           "name": "LÝ LA LÀNG",
                           "type": "hls",
-                          "default": false,
+                          "default": true,
                           "url": "https://pull.digitalcdn.net/live/4ced542359b248799a16a1b307cf60a8/index.m3u8",
                           "request_headers": [
                             {
@@ -308,7 +363,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
             "time": "23:30:00",
             "date": "20/12",
-            "blv": "LÝ LA LÀNG, LÝ LONG",
+            "blv": "LÝ LA LÀNG",
             "is_live": true,
             "cate_type": "football"
           },
@@ -316,7 +371,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/50726528334b4315ad29776ac5d29016_9e68eadd_20261220.png?v=9e68eadd",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jo97q0j_9e68eadd_20261220.png?v=9e68eadd",
             "width": 1600,
             "height": 1200
           }
