@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-6d9ed48d6c",
-          "name": "Al Ittifaq vs Al Khaldiya | 23:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6d9ed48d6c",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-6d9ed48d6c",
-                  "name": "Al Ittifaq vs Al Khaldiya",
-                  "streams": [
-                    {
-                      "id": "st-6d9ed48d6c",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8829e9bcba",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/dfc5d064205d4e4b9d880eced1413e6e/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bahrain King's Cup",
-            "team_a": "Al Ittifaq",
-            "team_b": "Al Khaldiya",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p3glrw7hdznqdyj/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryohg20wq1zp/image/small",
-            "time": "23:00:00",
-            "date": "21/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehj666lr51_02189866_20261222.png?v=02189866",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-8d67f09911",
           "name": "Al Ittihad(KSA) vs Al Shabab | 00:00 22/12",
