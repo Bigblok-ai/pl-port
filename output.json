@@ -951,6 +951,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-9409cbec7d",
+          "name": "Hoàng Anh Gia Lai vs HL Hà Tĩnh | 17:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9409cbec7d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9409cbec7d",
+                  "name": "Hoàng Anh Gia Lai vs HL Hà Tĩnh",
+                  "streams": [
+                    {
+                      "id": "st-9409cbec7d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3b6ed877a8",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1b417eace5fe4596a49ae221b65dad97/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "Hoàng Anh Gia Lai",
+            "team_b": "HL Hà Tĩnh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyhpy5r1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66h06dgqo9j/image/small",
+            "time": "17:00:00",
+            "date": "22/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghl67d9moe_2c9f22c1_20261221.png?v=2c9f22c1",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
