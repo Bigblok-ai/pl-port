@@ -879,6 +879,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-b476fa3f00",
+          "name": "Inter vs Lazio | 03:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b476fa3f00",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b476fa3f00",
+                  "name": "Inter vs Lazio",
+                  "streams": [
+                    {
+                      "id": "st-b476fa3f00",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cbb6d2175a",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/40ae5fa5925f42b789e3753e08d54909/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "EA SPORTS FC Supercup",
+            "team_a": "Inter",
+            "team_b": "Lazio",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghzl2moep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8y39mp1hg44mojx/image/small",
+            "time": "03:00:00",
+            "date": "23/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4hyz10dq86_5a4aed32_20261222.png?v=5a4aed32",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
