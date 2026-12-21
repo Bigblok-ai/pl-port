@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-c87845236a",
-          "name": "TDTT Bắc Ninh vs Thanh Hóa | 18:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c87845236a",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-c87845236a",
-                  "name": "TDTT Bắc Ninh vs Thanh Hóa",
-                  "streams": [
-                    {
-                      "id": "st-c87845236a",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a56403f51f",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/10d8ed7157f14970a0a4c7e7e5f2db8e/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "TDTT Bắc Ninh",
-            "team_b": "Thanh Hóa",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8kw3q86p/image/small",
-            "time": "18:00:00",
-            "date": "21/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyhkp59or1g_abd6cd09_20261221.png?v=abd6cd09",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-5d6aa558e4",
-          "name": "XM Hải Phòng FC vs Hồ Chí Minh | 18:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5d6aa558e4",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-5d6aa558e4",
-                  "name": "XM Hải Phòng FC vs Hồ Chí Minh",
-                  "streams": [
-                    {
-                      "id": "st-5d6aa558e4",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-851c12d023",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/bdc90e45748a49d5b49a422418601b52/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "XM Hải Phòng FC",
-            "team_b": "Hồ Chí Minh",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4n15moep/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1gheowwmoep/image/small",
-            "time": "18:00:00",
-            "date": "21/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgl6dwrep_f9b11f5c_20261221.png?v=f9b11f5c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-12503a5d87",
           "name": "SHB Đà Nẵng vs Công An Hà Nội | 18:00 21/12",
@@ -449,8 +305,8 @@
           }
         },
         {
-          "id": "pl-e5988ce4f4",
-          "name": "Al Mesaimeer Club vs Al-Arabi SC (Qatar) | 22:30 21/12",
+          "id": "pl-6d9ed48d6c",
+          "name": "Al Ittifaq vs Al Khaldiya | 23:00 21/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -464,23 +320,23 @@
           ],
           "sources": [
             {
-              "id": "src-e5988ce4f4",
+              "id": "src-6d9ed48d6c",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-e5988ce4f4",
-                  "name": "Al Mesaimeer Club vs Al-Arabi SC (Qatar)",
+                  "id": "ct-6d9ed48d6c",
+                  "name": "Al Ittifaq vs Al Khaldiya",
                   "streams": [
                     {
-                      "id": "st-e5988ce4f4",
+                      "id": "st-6d9ed48d6c",
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-7654a6574e",
+                          "id": "lnk-8829e9bcba",
                           "name": "LÝ LÈO",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4bd0bb30b194432d94a8eb75356e315c/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/dfc5d064205d4e4b9d880eced1413e6e/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -500,12 +356,12 @@
             }
           ],
           "org_metadata": {
-            "league": "Qatari Stars Cup",
-            "team_a": "Al Mesaimeer Club",
-            "team_b": "Al-Arabi SC (Qatar)",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8yomo4h78glq0j6/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh6e1vm7vx/image/small",
-            "time": "22:30:00",
+            "league": "Bahrain King's Cup",
+            "team_a": "Al Ittifaq",
+            "team_b": "Al Khaldiya",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p3glrw7hdznqdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryohg20wq1zp/image/small",
+            "time": "23:00:00",
             "date": "21/12",
             "blv": "LÝ LÈO",
             "is_live": false,
@@ -515,7 +371,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh9x087qwz_cb259644_20261221.png?v=cb259644",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehj666lr51_02189866_20261221.png?v=02189866",
             "width": 1600,
             "height": 1200
           }
