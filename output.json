@@ -1023,6 +1023,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-0e00758dd1",
+          "name": "Persijap Jepara vs Persija Jakarta | 19:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0e00758dd1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0e00758dd1",
+                  "name": "Persijap Jepara vs Persija Jakarta",
+                  "streams": [
+                    {
+                      "id": "st-0e00758dd1",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8eff2a5b5b",
+                          "name": "LÝ LẾU LỀU",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/33db40842eeb40a989daf834d7d71017/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Indonesian Super League",
+            "team_a": "Persijap Jepara",
+            "team_b": "Persija Jakarta",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hldwdrz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l5ergpho7p8r8k0/image/small",
+            "time": "19:00:00",
+            "date": "22/12",
+            "blv": "LÝ LẾU LỀU",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph49xn1r8k_db17b161_20261221.png?v=db17b161",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
