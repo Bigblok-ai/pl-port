@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -96,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -148,7 +148,7 @@
             "time": "21:00:00",
             "date": "21/12",
             "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -884,83 +884,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-bf559e0b1d",
-          "name": "TP Đồng Nai vs Trẻ Biên Phòng | 19:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bf559e0b1d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-bf559e0b1d",
-                  "name": "TP Đồng Nai vs Trẻ Biên Phòng",
-                  "streams": [
-                    {
-                      "id": "st-bf559e0b1d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-86eb8c7bdc",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/82587dd446204dcc968b8fd64576eb59/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nam",
-            "team_a": "TP Đồng Nai",
-            "team_b": "Trẻ Biên Phòng",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/d/db/Logo_Dong_Nai.svg/250px-Logo_Dong_Nai.svg.png",
-            "logo_b": "https://upload.wikimedia.org/wikipedia/vi/archive/7/7c/20261106160501%21Logo_B%C4%90BPVN.png",
-            "time": "19:00:00",
-            "date": "21/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/35a8f1f472074358a8d1d035c149e0d9_a421441a_20261221.png?v=a421441a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-4ce5db0175",
           "name": "Aras Kargo Women vs Fenerbahce Women | 17:00 22/12",
