@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-8d67f09911",
-          "name": "Al Ittihad(KSA) vs Al Shabab | 00:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8d67f09911",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-8d67f09911",
-                  "name": "Al Ittihad(KSA) vs Al Shabab",
-                  "streams": [
-                    {
-                      "id": "st-8d67f09911",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a542deccc0",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/bcd5f9f7a06f43a596d27ba4f825fcf3/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Ittihad(KSA)",
-            "team_b": "Al Shabab",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlv47qwzv/image/small",
-            "time": "00:00:00",
-            "date": "22/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8pdowqwz_dd75b18e_20261222.png?v=dd75b18e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-08fd166d4a",
           "name": "Rio Ave vs Benfica | 01:45 22/12",
