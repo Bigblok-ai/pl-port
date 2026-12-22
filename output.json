@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-aa824119cb",
-          "name": "Asyut Petroleum vs Enppi | 22:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-aa824119cb",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-aa824119cb",
-                  "name": "Asyut Petroleum vs Enppi",
-                  "streams": [
-                    {
-                      "id": "st-aa824119cb",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-05d2f38208",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/9c3da25d1bb846bab8e391c1767491ea/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Egyptian Premier League",
-            "team_a": "Asyut Petroleum",
-            "team_b": "Enppi",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh0e0zmd7o/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/ednm9whkojlryox/image/small",
-            "time": "22:00:00",
-            "date": "22/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhnogyvqvy_0a864a3d_20261223.png?v=0a864a3d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-677f0af5bb",
           "name": "Basaksehir FK vs Bursaspor | 22:30 22/12",
