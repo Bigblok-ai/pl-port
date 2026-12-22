@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-cd747cb93c",
-          "name": "Dewa United vs Bali United | 15:30 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-cd747cb93c",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-cd747cb93c",
-                  "name": "Dewa United vs Bali United",
-                  "streams": [
-                    {
-                      "id": "st-cd747cb93c",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-37d5c4d349",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/8bfebde2cd8147bcbb7444c424790c8e/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indonesian Super League",
-            "team_a": "Dewa United",
-            "team_b": "Bali United",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/n54qllh8z1pqvy9/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1ghe757moep/image/small",
-            "time": "15:30:00",
-            "date": "22/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhg7p3jrep_521a3400_20261222.png?v=521a3400",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-9409cbec7d",
           "name": "Hoàng Anh Gia Lai vs HL Hà Tĩnh | 17:00 22/12",
