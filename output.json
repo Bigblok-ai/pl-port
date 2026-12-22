@@ -620,8 +620,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-79ca46a20c",
-                          "name": "LÝ LẦY LỘI",
+                          "id": "lnk-b198741a0c",
+                          "name": "LÝ LÈO",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/e6c886f7c86840c2ba12b0a08526ad1a/index.m3u8",
@@ -651,7 +651,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekhvp7erepz/image/small",
             "time": "18:30:00",
             "date": "23/12",
-            "blv": "LÝ LẦY LỘI",
+            "blv": "LÝ LÈO",
             "is_live": false,
             "cate_type": "football"
           },
@@ -764,8 +764,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-63911aa1e6",
-                          "name": "LÝ LÈO",
+                          "id": "lnk-1a641206c2",
+                          "name": "LÝ LẦY LỘI",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/4ff8023c5f2f4b2481e1ddcc3e6b0ef2/index.m3u8",
@@ -795,7 +795,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghgzx3r6od/image/small",
             "time": "20:00:00",
             "date": "23/12",
-            "blv": "LÝ LÈO",
+            "blv": "LÝ LẦY LỘI",
             "is_live": false,
             "cate_type": "football"
           },
