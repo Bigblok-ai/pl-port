@@ -884,83 +884,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-4ce5db0175",
-          "name": "Aras Kargo Women vs Fenerbahce Women | 17:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4ce5db0175",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-4ce5db0175",
-                  "name": "Aras Kargo Women vs Fenerbahce Women",
-                  "streams": [
-                    {
-                      "id": "st-4ce5db0175",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2f4021d4c2",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/a9394000cbbc4bfaa38f84230deb3569/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Sultanlar Ligi Women",
-            "team_a": "Aras Kargo Women",
-            "team_b": "Fenerbahce Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/OlaTX8Xg-OWRI6OC5.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/IROBodZA-z9Ihsud3.png",
-            "time": "17:00:00",
-            "date": "22/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/c86dd13b43514481ae70fa60e4df1397_1ef0a249_20261222.png?v=1ef0a249",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-2febc4632f",
           "name": "Eczacibasi Women vs THY Women | 19:00 22/12",
