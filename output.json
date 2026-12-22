@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-9409cbec7d",
-          "name": "Hoàng Anh Gia Lai vs HL Hà Tĩnh | 17:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9409cbec7d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9409cbec7d",
-                  "name": "Hoàng Anh Gia Lai vs HL Hà Tĩnh",
-                  "streams": [
-                    {
-                      "id": "st-9409cbec7d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cdd5255f32",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1b417eace5fe4596a49ae221b65dad97/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "Hoàng Anh Gia Lai",
-            "team_b": "HL Hà Tĩnh",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyhpy5r1ge/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66h06dgqo9j/image/small",
-            "time": "17:00:00",
-            "date": "22/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghl67d9moe_2c9f22c1_20261222.png?v=2c9f22c1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-f45063beed",
           "name": "Ninh Bình vs Thể Công Viettel | 18:00 22/12",
@@ -156,78 +84,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6g21wq86_a3693158_20261222.png?v=a3693158",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-0e00758dd1",
-          "name": "Persijap Jepara vs Persija Jakarta | 19:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0e00758dd1",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-0e00758dd1",
-                  "name": "Persijap Jepara vs Persija Jakarta",
-                  "streams": [
-                    {
-                      "id": "st-0e00758dd1",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8eff2a5b5b",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/33db40842eeb40a989daf834d7d71017/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indonesian Super League",
-            "team_a": "Persijap Jepara",
-            "team_b": "Persija Jakarta",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hldwdrz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l5ergpho7p8r8k0/image/small",
-            "time": "19:00:00",
-            "date": "22/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph49xn1r8k_db17b161_20261222.png?v=db17b161",
             "width": 1600,
             "height": 1200
           }
