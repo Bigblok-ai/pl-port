@@ -908,8 +908,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-2c4d86950c",
-                          "name": "LÝ LA LÀNG",
+                          "id": "lnk-6a937df97e",
+                          "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/2ca8634bfc7c40cc842e82afdad22a47/index.m3u8",
@@ -932,14 +932,14 @@
             }
           ],
           "org_metadata": {
-            "league": "Saudi Arabia Super Cup",
+            "league": "Chung Kết - Saudi Arabia Super Cup",
             "team_a": "Al Ahli",
             "team_b": "Al Nassr",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/yl5ergphgy8r8k0/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small",
             "time": "23:00:00",
             "date": "23/12",
-            "blv": "LÝ LA LÀNG",
+            "blv": "LÃM LÀNG",
             "is_live": false,
             "cate_type": "football"
           },
