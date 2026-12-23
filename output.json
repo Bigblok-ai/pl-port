@@ -591,6 +591,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-05dfd36223",
+          "name": "Al Sharjah vs Al-Ain FC | 22:35 24/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-05dfd36223",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-05dfd36223",
+                  "name": "Al Sharjah vs Al-Ain FC",
+                  "streams": [
+                    {
+                      "id": "st-05dfd36223",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7e08c8fdad",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/5166ce7442a743a5b1aefe8736f36092/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "United Arab Emirates Adnoc Pro-League",
+            "team_a": "Al Sharjah",
+            "team_b": "Al-Ain FC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hljxnrz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h850yq86p/image/small",
+            "time": "22:35:00",
+            "date": "24/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnhny7vxm7v_3c9916c2_20261223.png?v=3c9916c2",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
