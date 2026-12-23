@@ -740,83 +740,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-01ad52204e",
-          "name": "Thái Nguyên vs IPM Bắc Ninh | 17:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-01ad52204e",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-01ad52204e",
-                  "name": "Thái Nguyên vs IPM Bắc Ninh",
-                  "streams": [
-                    {
-                      "id": "st-01ad52204e",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c5d653e7a0",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/236066a8920c490e9cc9c71d9f26c4ae/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nữ",
-            "team_a": "Thái Nguyên",
-            "team_b": "IPM Bắc Ninh",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c7/Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg/250px-Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg.png",
-            "logo_b": "https://volleybox.net/media/upload/teams/17592421670ivSx.png",
-            "time": "17:00:00",
-            "date": "23/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8c71f6291390418784bde225047e8161_0371c64e_20261223.png?v=0371c64e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-31b757cf24",
           "name": "BTL Cảnh Sát Cơ Động vs Trẻ Biên Phòng | 19:00 23/12",
