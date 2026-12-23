@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-e51d256484",
-          "name": "Karagumruk vs Caykur Rizespor | 21:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e51d256484",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-e51d256484",
-                  "name": "Karagumruk vs Caykur Rizespor",
-                  "streams": [
-                    {
-                      "id": "st-e51d256484",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-171dc0588c",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/af0cd94860934103a441ba120cb80fdd/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkish Cup",
-            "team_a": "Karagumruk",
-            "team_b": "Caykur Rizespor",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jednm9wh134ryox/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghdgkr6od/image/small",
-            "time": "21:00:00",
-            "date": "23/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnhn139km7v_c8e38045_20261223.png?v=c8e38045",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-a8713dd7de",
           "name": "Ajman vs Al-Wasl | 22:35 23/12",
