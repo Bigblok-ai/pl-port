@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-2ea8300253",
-          "name": "Al Ahli vs Al Nassr | 23:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2ea8300253",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-2ea8300253",
-                  "name": "Al Ahli vs Al Nassr",
-                  "streams": [
-                    {
-                      "id": "st-2ea8300253",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6a937df97e",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/2ca8634bfc7c40cc842e82afdad22a47/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Arabia Super Cup",
-            "team_a": "Al Ahli",
-            "team_b": "Al Nassr",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/yl5ergphgy8r8k0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small",
-            "time": "23:00:00",
-            "date": "23/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergphk3j4lr8k_28bd4b68_20261224.png?v=28bd4b68",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-823d2edeb9",
           "name": "Galatasaray vs Musspor | 00:30 24/12",
