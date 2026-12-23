@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-a8713dd7de",
-          "name": "Ajman vs Al-Wasl | 22:35 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a8713dd7de",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-a8713dd7de",
-                  "name": "Ajman vs Al-Wasl",
-                  "streams": [
-                    {
-                      "id": "st-a8713dd7de",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-340ff64cc6",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/aa8deb4422084d46a6e1745f886cfe77/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "United Arab Emirates Adnoc Pro-League",
-            "team_a": "Ajman",
-            "team_b": "Al-Wasl",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhln8nqwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwnkkqdyj/image/small",
-            "time": "22:35:00",
-            "date": "23/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzgh3yk8zq82_c6010e66_20261224.png?v=c6010e66",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-2ea8300253",
           "name": "Al Ahli vs Al Nassr | 23:00 23/12",
