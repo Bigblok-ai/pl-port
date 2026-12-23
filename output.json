@@ -591,6 +591,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-108919da09",
+          "name": "Trabzonspor vs Sebat Genclikspor | 23:00 24/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-108919da09",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-108919da09",
+                  "name": "Trabzonspor vs Sebat Genclikspor",
+                  "streams": [
+                    {
+                      "id": "st-108919da09",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-961e72f3dd",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/87200d5f5b4d4303bf43bcc38970a082/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkish Cup",
+            "team_a": "Trabzonspor",
+            "team_b": "Sebat Genclikspor",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kn54qllhy0dqvy9/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhzvpwql07/image/small",
+            "time": "23:00:00",
+            "date": "24/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehj6eo9r51_afe82d57_20261223.png?v=afe82d57",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
