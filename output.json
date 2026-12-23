@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -96,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -148,7 +148,7 @@
             "time": "17:00:00",
             "date": "23/12",
             "blv": "LÝ LONG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -746,8 +746,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-7ee313fb26",
-          "name": "Cảng Hải Phòng vs Trẻ BC THông Tin BD19 | 15:00 23/12",
+          "id": "pl-01ad52204e",
+          "name": "Thái Nguyên vs IPM Bắc Ninh | 17:00 23/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -757,78 +757,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7ee313fb26",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-7ee313fb26",
-                  "name": "Cảng Hải Phòng vs Trẻ BC THông Tin BD19",
-                  "streams": [
-                    {
-                      "id": "st-7ee313fb26",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5977072f50",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/085b4fa8db904ae7919dbb0a145243b2/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nữ",
-            "team_a": "Cảng Hải Phòng",
-            "team_b": "Trẻ BC THông Tin BD19",
-            "logo_a": "https://upload.wikimedia.org/wikipedia/vi/a/a1/Logo_C%E1%BA%A3ng_H%E1%BA%A3i_Ph%C3%B2ng.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png/250px-Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png",
-            "time": "15:00:00",
-            "date": "23/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0d3920b01cac468fa07334feb61abcd2_293ab87f_20261223.png?v=293ab87f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-01ad52204e",
-          "name": "Thái Nguyên vs IPM Bắc Ninh | 17:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -877,7 +805,7 @@
             "time": "17:00:00",
             "date": "23/12",
             "blv": "LÝ LIỀU LĨNH",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
