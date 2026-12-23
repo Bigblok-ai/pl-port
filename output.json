@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-ec64936493",
-          "name": "Terengganu FC vs Kuching City FC | 20:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ec64936493",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ec64936493",
-                  "name": "Terengganu FC vs Kuching City FC",
-                  "streams": [
-                    {
-                      "id": "st-ec64936493",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1a641206c2",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4ff8023c5f2f4b2481e1ddcc3e6b0ef2/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Malaysian Super League",
-            "team_a": "Terengganu FC",
-            "team_b": "Kuching City FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hl0gyrz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghgzx3r6od/image/small",
-            "time": "20:00:00",
-            "date": "23/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6lo7pmoj_909fcd31_20261223.png?v=909fcd31",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-e51d256484",
           "name": "Karagumruk vs Caykur Rizespor | 21:00 23/12",
           "type": "single",
@@ -168,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +148,7 @@
             "time": "22:35:00",
             "date": "23/12",
             "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
