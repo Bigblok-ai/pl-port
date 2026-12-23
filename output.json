@@ -668,83 +668,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-01be3d4f3a",
-          "name": "Sultanbeyli vs Ziraat Bankasi | 20:00 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-01be3d4f3a",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-01be3d4f3a",
-                  "name": "Sultanbeyli vs Ziraat Bankasi",
-                  "streams": [
-                    {
-                      "id": "st-01be3d4f3a",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-44c1802e87",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/5d78b2eb156146ba8fd66360f3eeb4d3/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Efeler Ligi",
-            "team_a": "Sultanbeyli",
-            "team_b": "Ziraat Bankasi",
-            "logo_a": "https://static.flashscore.com/res/image/data/CdCCXqf5-IsqM9WAh.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/nN1hHJYA-vaQC7xt4.png",
-            "time": "20:00:00",
-            "date": "23/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/5301c670c12748248352294d1856d668_1c9496e7_20261223.png?v=1c9496e7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-9ef8ea99ee",
           "name": "Hà Tĩnh vs Trẻ Đà Nẵng | 13:00 24/12",
