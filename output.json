@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-e1dcfbb238",
-          "name": "Besiktas JK vs Eskisehirspor | 00:30 25/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e1dcfbb238",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-e1dcfbb238",
-                  "name": "Besiktas JK vs Eskisehirspor",
-                  "streams": [
-                    {
-                      "id": "st-e1dcfbb238",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8c3c4071b7",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/a5c78121655e47a5bd82544205c05fd9/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkish Cup",
-            "team_a": "Besiktas JK",
-            "team_b": "Eskisehirspor",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhdpgqwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhy4wqwzv/image/small",
-            "time": "00:30:00",
-            "date": "25/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09h5np23rz8_23e29c38_20261225.png?v=23e29c38",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-8fb0efdeda",
           "name": "Ayeyawady vs Shan United | 16:00 25/12",
