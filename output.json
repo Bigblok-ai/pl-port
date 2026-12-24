@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-55baaa1ebb",
-          "name": "Al Nasr vs Khorfakkan | 19:50 24/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-55baaa1ebb",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-55baaa1ebb",
-                  "name": "Al Nasr vs Khorfakkan",
-                  "streams": [
-                    {
-                      "id": "st-55baaa1ebb",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-151f89000f",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7db007d9ac304b059c735941c22ee54d/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "United Arab Emirates Adnoc Pro-League",
-            "team_a": "Al Nasr",
-            "team_b": "Khorfakkan",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hl6x0rz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh42g3moep/image/small",
-            "time": "19:50:00",
-            "date": "24/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh9xp7xqwz_004a278e_20261224.png?v=004a278e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-bf36475d18",
           "name": "Goztepe vs Corum FK | 21:00 24/12",
