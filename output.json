@@ -663,6 +663,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-2587945ae7",
+          "name": "Al Zawraa vs Al Karma | 20:30 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2587945ae7",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-2587945ae7",
+                  "name": "Al Zawraa vs Al Karma",
+                  "streams": [
+                    {
+                      "id": "st-2587945ae7",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-88a4342eb8",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/34cf0a849ba04fa6bddc2a0248b42301/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Iraq Stars League",
+            "team_a": "Al Zawraa",
+            "team_b": "Al Karma",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/965mkyh7zngr1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhzo1nql07/image/small",
+            "time": "20:30:00",
+            "date": "25/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1w884q0j_2911faf7_20261224.png?v=2911faf7",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
