@@ -737,6 +737,159 @@
           }
         }
       ]
+    },
+    {
+      "id": "cate_bongchuyen",
+      "name": "🏐 Bóng Chuyền",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "pl-8154986026",
+          "name": "Gunma Greenwings Women vs NEC Red Rockets Women | 11:05 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8154986026",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8154986026",
+                  "name": "Gunma Greenwings Women vs NEC Red Rockets Women",
+                  "streams": [
+                    {
+                      "id": "st-8154986026",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c5cd9e9c7d",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4aa486075b3241e7a656d3aa0164c60e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Gunma Greenwings Women",
+            "team_b": "NEC Red Rockets Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
+            "time": "11:05:00",
+            "date": "26/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/89bb5e8bb1ac454fb4373614a9ea8c34_d3928b29_20261224.png?v=d3928b29",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-b1bb5d3f6c",
+          "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls NữWomen | 12:05 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b1bb5d3f6c",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b1bb5d3f6c",
+                  "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls NữWomen",
+                  "streams": [
+                    {
+                      "id": "st-b1bb5d3f6c",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a9a67aff10",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/dd6549451da4410787f96b6e3562d06b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Astemo Rivale Ibaraki Women",
+            "team_b": "Okayama Seagulls NữWomen",
+            "logo_a": "https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
+            "time": "12:05:00",
+            "date": "26/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6593bfd393934d44ba99baf22112d41e_bf318358_20261224.png?v=bf318358",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
     }
   ]
 }
