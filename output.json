@@ -519,6 +519,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-308911f318",
+          "name": "Al Shorta vs Al Quwa Al Jawiya | 18:00 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-308911f318",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-308911f318",
+                  "name": "Al Shorta vs Al Quwa Al Jawiya",
+                  "streams": [
+                    {
+                      "id": "st-308911f318",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a8ff58578a",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/fa3e1ec44df94cfb9c970f360c4d0b0d/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Iraq Stars League",
+            "team_a": "Al Shorta",
+            "team_b": "Al Quwa Al Jawiya",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1gh67kmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhgpjoryk0/image/small",
+            "time": "18:00:00",
+            "date": "25/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohlwpp5q1z_8f3b332a_20261224.png?v=8f3b332a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
