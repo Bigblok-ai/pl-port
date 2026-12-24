@@ -591,6 +591,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-b03eed7ccc",
+          "name": "Công An Hà Nội vs TDTT Bắc Ninh | 19:15 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b03eed7ccc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b03eed7ccc",
+                  "name": "Công An Hà Nội vs TDTT Bắc Ninh",
+                  "streams": [
+                    {
+                      "id": "st-b03eed7ccc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-259d435e8c",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/a5caad6595dd41c091a66f689ab99771/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "Công An Hà Nội",
+            "team_b": "TDTT Bắc Ninh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/23xmvkho9w9qg8n/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small",
+            "time": "19:15:00",
+            "date": "25/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hk89ddrz8_5046b1cd_20261224.png?v=5046b1cd",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
