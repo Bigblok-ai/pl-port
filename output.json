@@ -735,6 +735,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-029eb3d5cc",
+          "name": "Shabab Al Ahli vs Al-Wahda FC | 22:35 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-029eb3d5cc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-029eb3d5cc",
+                  "name": "Shabab Al Ahli vs Al-Wahda FC",
+                  "streams": [
+                    {
+                      "id": "st-029eb3d5cc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5f733617d0",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/a627f59ac51148c3bcf9c9d7d456848a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "United Arab Emirates Adnoc Pro-League",
+            "team_a": "Shabab Al Ahli",
+            "team_b": "Al-Wahda FC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l5ergphoevor8k0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4152m0ve/image/small",
+            "time": "22:35:00",
+            "date": "25/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkhyv57oqg8_392085bf_20261224.png?v=392085bf",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
