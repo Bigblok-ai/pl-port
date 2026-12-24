@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-62f9a4f0cb",
-          "name": "Pattani vs Chonburi FC | 18:00 24/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-62f9a4f0cb",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-62f9a4f0cb",
-                  "name": "Pattani vs Chonburi FC",
-                  "streams": [
-                    {
-                      "id": "st-62f9a4f0cb",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-01322723e4",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/82fe53ca88574dae96ba7c4cc7af4f13/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Thai League 1",
-            "team_a": "Pattani",
-            "team_b": "Chonburi FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4jwq2ghk04ym0ve/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh61z5m7vx/image/small",
-            "time": "18:00:00",
-            "date": "24/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhy496xryk_041a94f7_20261224.png?v=041a94f7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-55baaa1ebb",
           "name": "Al Nasr vs Khorfakkan | 19:50 24/12",
