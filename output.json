@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-3e1bf9185c",
-          "name": "Borneo FC vs Arema | 15:30 24/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3e1bf9185c",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-3e1bf9185c",
-                  "name": "Borneo FC vs Arema",
-                  "streams": [
-                    {
-                      "id": "st-3e1bf9185c",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-224481e78f",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/9b682e7f30c6496b878c65ac061e9a32/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indonesian Super League",
-            "team_a": "Borneo FC",
-            "team_b": "Arema",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghg2jlr6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small",
-            "time": "15:30:00",
-            "date": "24/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkoyworz8_71d3d0bc_20261224.png?v=71d3d0bc",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-62f9a4f0cb",
           "name": "Pattani vs Chonburi FC | 18:00 24/12",
