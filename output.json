@@ -530,8 +530,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-9ef8ea99ee",
-          "name": "Hà Tĩnh vs Trẻ Đà Nẵng | 13:00 24/12",
+          "id": "pl-e0fb6f3d91",
+          "name": "TP Hồ Chí Minh vs Vĩnh Long | 15:00 24/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -541,78 +541,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9ef8ea99ee",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9ef8ea99ee",
-                  "name": "Hà Tĩnh vs Trẻ Đà Nẵng",
-                  "streams": [
-                    {
-                      "id": "st-9ef8ea99ee",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-288a82af14",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4d2ff4fb953341e38549644c38f67fde/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nam",
-            "team_a": "Hà Tĩnh",
-            "team_b": "Trẻ Đà Nẵng",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/9/96/Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg/250px-Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg.png",
-            "logo_b": "https://upload.wikimedia.org/wikipedia/vi/archive/f/f6/20260527042355%21Emblem_of_Da_Nang_City.png",
-            "time": "13:00:00",
-            "date": "24/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1f4009a6f4c44ac4a60e586be528a68a_cccf23f1_20261224.png?v=cccf23f1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-e0fb6f3d91",
-          "name": "TP Hồ Chí Minh vs Vĩnh Long | 15:00 24/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -661,7 +589,7 @@
             "time": "15:00:00",
             "date": "24/12",
             "blv": "LÝ LIỀU LĨNH",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
