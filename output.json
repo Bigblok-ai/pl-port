@@ -746,8 +746,80 @@
           }
         },
         {
+          "id": "pl-9690028f35",
+          "name": "Hà Tĩnh vs Vĩnh Long | 13:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9690028f35",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9690028f35",
+                  "name": "Hà Tĩnh vs Vĩnh Long",
+                  "streams": [
+                    {
+                      "id": "st-9690028f35",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6b6f4e65d4",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1c5406064c79454888e61e9240ac2b9c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bán Kết Hạng A Quốc Gia 2026 Nam",
+            "team_a": "Hà Tĩnh",
+            "team_b": "Vĩnh Long",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/9/96/Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg/250px-Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/7/7d/Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg.png",
+            "time": "13:00:00",
+            "date": "26/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/a06f3e987f754a27b7f741b61467fe47_25f68d26_20261225.png?v=25f68d26",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-befa552168",
-          "name": "TP Hồ Chí Minh vs Thái Nguyên | 17:00 26/12",
+          "name": "TP Hồ Chí Minh vs Thái Nguyên | 15:00 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -802,7 +874,7 @@
             "team_b": "Thái Nguyên",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
             "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c7/Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg/250px-Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg.png",
-            "time": "17:00:00",
+            "time": "15:00:00",
             "date": "26/12",
             "blv": "LÃM LÀNG",
             "is_live": false,
@@ -813,6 +885,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1b86b0446aa443f0aaf2668a962072da_1f9f7f2e_20261225.png?v=1f9f7f2e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-4cdc7f700d",
+          "name": "Đồng Nai vs Trẻ Đà Nẵng | 17:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4cdc7f700d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4cdc7f700d",
+                  "name": "Đồng Nai vs Trẻ Đà Nẵng",
+                  "streams": [
+                    {
+                      "id": "st-4cdc7f700d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a541aba465",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ffadaaea820b451a8bfa59eef9b1b3ea/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nam",
+            "team_a": "Đồng Nai",
+            "team_b": "Trẻ Đà Nẵng",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/d/db/Logo_Dong_Nai.svg/250px-Logo_Dong_Nai.svg.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png",
+            "time": "17:00:00",
+            "date": "26/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/cbd1d8504448430bbd11aef4579c7dcd_e9fc8896_20261225.png?v=e9fc8896",
             "width": 1600,
             "height": 1200
           }
