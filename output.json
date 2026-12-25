@@ -663,6 +663,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-bcffbc953b",
+          "name": "Naft Missan vs Al Gharraf | 21:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bcffbc953b",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-bcffbc953b",
+                  "name": "Naft Missan vs Al Gharraf",
+                  "streams": [
+                    {
+                      "id": "st-bcffbc953b",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-295e07a9a3",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4138a6c1a6144ede87b2c4c69e383fb1/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Iraq Stars League",
+            "team_a": "Naft Missan",
+            "team_b": "Al Gharraf",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4zx1r6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryoh2ddxq1zp/image/small",
+            "time": "21:00:00",
+            "date": "26/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hnx99nqdy_71b75fcc_20261225.png?v=71b75fcc",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
