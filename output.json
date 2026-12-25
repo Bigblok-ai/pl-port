@@ -807,6 +807,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-f0ae32dac9",
+          "name": "Avellino vs Juve Stabia | 23:15 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f0ae32dac9",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-f0ae32dac9",
+                  "name": "Avellino vs Juve Stabia",
+                  "streams": [
+                    {
+                      "id": "st-f0ae32dac9",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f64a145539",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ead9432f7fe443498d70248c2eaf8a2e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie B",
+            "team_a": "Avellino",
+            "team_b": "Juve Stabia",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyhvv7r1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9dn1m1gh60kmoep/image/small",
+            "time": "23:15:00",
+            "date": "26/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghn2po3m0v_116ebbbd_20261225.png?v=116ebbbd",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
