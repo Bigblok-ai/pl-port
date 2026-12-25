@@ -591,6 +591,294 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-7b82685505",
+          "name": "Everton vs Sunderland | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7b82685505",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7b82685505",
+                  "name": "Everton vs Sunderland",
+                  "streams": [
+                    {
+                      "id": "st-7b82685505",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-14b57b43ea",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/70c1c1b191aa4eadb807064f27c30f11/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Everton",
+            "team_b": "Sunderland",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zh5d9p0ql0_dcd6762b_20261225.png?v=dcd6762b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-1a8f4fe864",
+          "name": "Tottenham vs AFC Bournemouth | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1a8f4fe864",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1a8f4fe864",
+                  "name": "Tottenham vs AFC Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-1a8f4fe864",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9355d7a7d8",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d5b924b74fb748a1bd5f352c93341df9/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Tottenham",
+            "team_b": "AFC Bournemouth",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghldz0zmoe_5bf748ac_20261225.png?v=5bf748ac",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-1bb8c38a67",
+          "name": "Fulham vs Brighton | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1bb8c38a67",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1bb8c38a67",
+                  "name": "Fulham vs Brighton",
+                  "streams": [
+                    {
+                      "id": "st-1bb8c38a67",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e78050c134",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/08218c9d3c034ecd9890044e908230c9/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Fulham",
+            "team_b": "Brighton",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz23r510/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkdv3nrz8_e04ccc80_20261225.png?v=e04ccc80",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-3e9877f60c",
+          "name": "Ipswich vs Brentford | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3e9877f60c",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3e9877f60c",
+                  "name": "Ipswich vs Brentford",
+                  "streams": [
+                    {
+                      "id": "st-3e9877f60c",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-967b268617",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/9c24ebc91a77474bb88d937cda084122/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Ipswich",
+            "team_b": "Brentford",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghge9wwq82_e21e1bfa_20261225.png?v=e21e1bfa",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
