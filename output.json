@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -96,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -148,7 +148,7 @@
             "time": "19:15:00",
             "date": "25/12",
             "blv": "LÝ LONG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1029,6 +1029,222 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/fda2230307af496180f3d05dceeb00b2_776e7c3e_20261225.png?v=776e7c3e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-b1651ffa56",
+          "name": "Gunma Greenwings Women vs NEC Red Rockets Women | 11:05 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b1651ffa56",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b1651ffa56",
+                  "name": "Gunma Greenwings Women vs NEC Red Rockets Women",
+                  "streams": [
+                    {
+                      "id": "st-b1651ffa56",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ee0e469035",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d29b8b7db69d45a8b5a2c283c499b985/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Gunma Greenwings Women",
+            "team_b": "NEC Red Rockets Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
+            "time": "11:05:00",
+            "date": "27/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/20e4f67f195e442b98384c32d603e825_d3928b29_20261225.png?v=d3928b29",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-d168859dcc",
+          "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls NữWomen | 12:05 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d168859dcc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-d168859dcc",
+                  "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls NữWomen",
+                  "streams": [
+                    {
+                      "id": "st-d168859dcc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-47d641dd99",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/0eb4c016cb1d48228036cdbed7945ba5/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Astemo Rivale Ibaraki Women",
+            "team_b": "Okayama Seagulls NữWomen",
+            "logo_a": "https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
+            "time": "12:05:00",
+            "date": "27/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/bebbe527c33648a08134ca01485ccd02_bf318358_20261225.png?v=bf318358",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-d4229c3761",
+          "name": "Firenze Women- vs Scandicci Women | 21:30 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d4229c3761",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-d4229c3761",
+                  "name": "Firenze Women- vs Scandicci Women",
+                  "streams": [
+                    {
+                      "id": "st-d4229c3761",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-269b5d70b6",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/80840e3b0091490d8ac7abb80c15f682/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Serie A",
+            "team_a": "Firenze Women-",
+            "team_b": "Scandicci Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/2kxjPlyB-Egt2Ab2k.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/0QZRMbg5-MuuCgGgG.png",
+            "time": "21:30:00",
+            "date": "27/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/16b12234cef9461998dde4f3451920b7_2d163cea_20261225.png?v=2d163cea",
             "width": 1600,
             "height": 1200
           }
