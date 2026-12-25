@@ -519,6 +519,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-950a6889db",
+          "name": "Western Sydney vs Newcastle Jets | 15:40 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-950a6889db",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-950a6889db",
+                  "name": "Western Sydney vs Newcastle Jets",
+                  "streams": [
+                    {
+                      "id": "st-950a6889db",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9f1c44a73c",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/5545354ddd064c018708588167493380/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Australia A-League",
+            "team_a": "Western Sydney",
+            "team_b": "Newcastle Jets",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlv6jrz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwzkpqdyj/image/small",
+            "time": "15:40:00",
+            "date": "26/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgkv09rep_5f8643e8_20261225.png?v=5f8643e8",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
