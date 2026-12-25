@@ -807,6 +807,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-9f147c6f64",
+          "name": "Newcastle vs Man City | 03:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9f147c6f64",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9f147c6f64",
+                  "name": "Newcastle vs Man City",
+                  "streams": [
+                    {
+                      "id": "st-9f147c6f64",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e4111bcf0d",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/8266728676364044ac9bb288b2f0a76a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Newcastle",
+            "team_b": "Man City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
+            "time": "03:00:00",
+            "date": "27/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgd4xjrep_653fcefa_20261226.png?v=653fcefa",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -819,7 +891,7 @@
       "channels": [
         {
           "id": "pl-8154986026",
-          "name": "Gunma Greenwings Women vs NEC Red Rockets Women | 11:05 26/12",
+          "name": "Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets Women | 11:05 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -838,7 +910,7 @@
               "contents": [
                 {
                   "id": "ct-8154986026",
-                  "name": "Gunma Greenwings Women vs NEC Red Rockets Women",
+                  "name": "Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets Women",
                   "streams": [
                     {
                       "id": "st-8154986026",
@@ -870,7 +942,7 @@
           ],
           "org_metadata": {
             "league": "SV.League Women",
-            "team_a": "Gunma Greenwings Women",
+            "team_a": "Gunma Green Wings (CLB của Thanh Thúy)",
             "team_b": "NEC Red Rockets Women",
             "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
             "logo_b": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
@@ -891,7 +963,7 @@
         },
         {
           "id": "pl-b1bb5d3f6c",
-          "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls NữWomen | 12:05 26/12",
+          "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls (CLB của Bích Thủy) | 12:05 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -910,7 +982,7 @@
               "contents": [
                 {
                   "id": "ct-b1bb5d3f6c",
-                  "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls NữWomen",
+                  "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls (CLB của Bích Thủy)",
                   "streams": [
                     {
                       "id": "st-b1bb5d3f6c",
@@ -943,7 +1015,7 @@
           "org_metadata": {
             "league": "SV.League Women",
             "team_a": "Astemo Rivale Ibaraki Women",
-            "team_b": "Okayama Seagulls NữWomen",
+            "team_b": "Okayama Seagulls (CLB của Bích Thủy)",
             "logo_a": "https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png",
             "logo_b": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
             "time": "12:05:00",
@@ -1085,7 +1157,7 @@
             }
           ],
           "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nữ",
+            "league": "BÁN KẾT Hạng A Quốc Gia 2026 Nữ",
             "team_a": "TP Hồ Chí Minh",
             "team_b": "Thái Nguyên",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
@@ -1157,7 +1229,7 @@
             }
           ],
           "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nam",
+            "league": "BÁN KẾT Hạng A Quốc Gia 2026 Nam",
             "team_a": "Đồng Nai",
             "team_b": "Trẻ Đà Nẵng",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/d/db/Logo_Dong_Nai.svg/250px-Logo_Dong_Nai.svg.png",
@@ -1229,7 +1301,7 @@
             }
           ],
           "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nữ",
+            "league": "BÁN KẾT Hạng A Quốc Gia 2026 Nữ",
             "team_a": "IMP Bắc Ninh",
             "team_b": "Trẻ Binh chủng Thông tin – Binh đoàn 19",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/2/2b/Bi%E1%BB%83u_tr%C6%B0ng_t%E1%BB%89nh_B%E1%BA%AFc_Ninh.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_t%E1%BB%89nh_B%E1%BA%AFc_Ninh.svg.png",
