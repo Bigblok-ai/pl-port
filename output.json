@@ -1179,7 +1179,7 @@
         },
         {
           "id": "pl-d168859dcc",
-          "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls (CLB của Bích Thủy) | 12:05 27/12",
+          "name": "Astemo Rivale Ibaraki vs Okayama Seagulls (CLB của Bích Thủy) | 12:05 27/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1198,7 +1198,7 @@
               "contents": [
                 {
                   "id": "ct-d168859dcc",
-                  "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls (CLB của Bích Thủy)",
+                  "name": "Astemo Rivale Ibaraki vs Okayama Seagulls (CLB của Bích Thủy)",
                   "streams": [
                     {
                       "id": "st-d168859dcc",
@@ -1230,7 +1230,7 @@
           ],
           "org_metadata": {
             "league": "SV.League Women",
-            "team_a": "Astemo Rivale Ibaraki Women",
+            "team_a": "Astemo Rivale Ibaraki",
             "team_b": "Okayama Seagulls (CLB của Bích Thủy)",
             "logo_a": "https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png",
             "logo_b": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
