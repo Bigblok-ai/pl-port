@@ -1034,6 +1034,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "pl-09873d6699",
+          "name": "Thái Nguyên vs Trẻ Binh chủng Thông tin – Binh đoàn 19 | 10:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-09873d6699",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-09873d6699",
+                  "name": "Thái Nguyên vs Trẻ Binh chủng Thông tin – Binh đoàn 19",
+                  "streams": [
+                    {
+                      "id": "st-09873d6699",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-913f17b3a8",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ff29cb4d970a49f087f41c51df4c82c7/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nữ 3-4",
+            "team_a": "Thái Nguyên",
+            "team_b": "Trẻ Binh chủng Thông tin – Binh đoàn 19",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c7/Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg/250px-Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png/250px-Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png",
+            "time": "10:00:00",
+            "date": "27/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ef4d913bcc414a55a6c3ae09b58368e6_387a5cfe_20261226.png?v=387a5cfe",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-b1651ffa56",
           "name": "Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets | 11:05 27/12",
           "type": "single",
@@ -1173,6 +1245,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/bebbe527c33648a08134ca01485ccd02_bf318358_20261226.png?v=bf318358",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-13284ca2d7",
+          "name": "Hà Tĩnh vs Đồng Nai | 14:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-13284ca2d7",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-13284ca2d7",
+                  "name": "Hà Tĩnh vs Đồng Nai",
+                  "streams": [
+                    {
+                      "id": "st-13284ca2d7",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-49a1101310",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/a9c9df00719948d591b735c71e0e2522/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nam ck",
+            "team_a": "Hà Tĩnh",
+            "team_b": "Đồng Nai",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/9/96/Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg/250px-Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg.png",
+            "logo_b": "https://upload.wikimedia.org/wikipedia/commons/4/4a/FILE-LOGO-THANH-PHO-DONG-NAI-01-300x300.png",
+            "time": "14:00:00",
+            "date": "27/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/42ad1cccfd7943b8a7d5d110edd052cf_003020bf_20261226.png?v=003020bf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-25b57c57e3",
+          "name": "TP HỒ CHÍ MINH vs IMP BẮC NINH | 16:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-25b57c57e3",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-25b57c57e3",
+                  "name": "TP HỒ CHÍ MINH vs IMP BẮC NINH",
+                  "streams": [
+                    {
+                      "id": "st-25b57c57e3",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-78e09e3c1b",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/5b9461dc1ca04bad8381f5a20d7a225e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nữ ck",
+            "team_a": "TP HỒ CHÍ MINH",
+            "team_b": "IMP BẮC NINH",
+            "logo_a": "https://upload.wikimedia.org/wikipedia/commons/9/90/TP_Ho_Chi_Minh_logo.png",
+            "logo_b": "https://volleybox.net/media/upload/teams/17592421670ivSx.png",
+            "time": "16:00:00",
+            "date": "27/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/12ef7f04de5d42b59a053689b9f64a28_50fa5348_20261226.png?v=50fa5348",
             "width": 1600,
             "height": 1200
           }
