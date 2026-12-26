@@ -879,6 +879,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-be45dc56ed",
+          "name": "Persib Bandung vs PSIM Yogyakarta | 19:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-be45dc56ed",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-be45dc56ed",
+                  "name": "Persib Bandung vs PSIM Yogyakarta",
+                  "streams": [
+                    {
+                      "id": "st-be45dc56ed",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2edf67ac53",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/530c1714ec4444f89940004bde0d28be/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Indonesian Super League",
+            "team_a": "Persib Bandung",
+            "team_b": "PSIM Yogyakarta",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4z7xr6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh51zzmd7o/image/small",
+            "time": "19:00:00",
+            "date": "27/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyk8v7ryk_509a12c6_20261226.png?v=509a12c6",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -1035,7 +1107,7 @@
         },
         {
           "id": "pl-b1651ffa56",
-          "name": "Gunma Greenwings Women vs NEC Red Rockets Women | 11:05 27/12",
+          "name": "Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets | 11:05 27/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1054,7 +1126,7 @@
               "contents": [
                 {
                   "id": "ct-b1651ffa56",
-                  "name": "Gunma Greenwings Women vs NEC Red Rockets Women",
+                  "name": "Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets",
                   "streams": [
                     {
                       "id": "st-b1651ffa56",
@@ -1086,8 +1158,8 @@
           ],
           "org_metadata": {
             "league": "SV.League Women",
-            "team_a": "Gunma Greenwings Women",
-            "team_b": "NEC Red Rockets Women",
+            "team_a": "Gunma Green Wings (CLB của Thanh Thúy)",
+            "team_b": "NEC Red Rockets",
             "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
             "logo_b": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
             "time": "11:05:00",
@@ -1107,7 +1179,7 @@
         },
         {
           "id": "pl-d168859dcc",
-          "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls NữWomen | 12:05 27/12",
+          "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls (CLB của Bích Thủy) | 12:05 27/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1126,7 +1198,7 @@
               "contents": [
                 {
                   "id": "ct-d168859dcc",
-                  "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls NữWomen",
+                  "name": "Astemo Rivale Ibaraki Women vs Okayama Seagulls (CLB của Bích Thủy)",
                   "streams": [
                     {
                       "id": "st-d168859dcc",
@@ -1159,7 +1231,7 @@
           "org_metadata": {
             "league": "SV.League Women",
             "team_a": "Astemo Rivale Ibaraki Women",
-            "team_b": "Okayama Seagulls NữWomen",
+            "team_b": "Okayama Seagulls (CLB của Bích Thủy)",
             "logo_a": "https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png",
             "logo_b": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
             "time": "12:05:00",
