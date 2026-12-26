@@ -951,6 +951,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-a9dd3cb91f",
+          "name": "Al Nassr vs Al-Wasl | 23:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a9dd3cb91f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-a9dd3cb91f",
+                  "name": "Al Nassr vs Al-Wasl",
+                  "streams": [
+                    {
+                      "id": "st-a9dd3cb91f",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-16af295110",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/a184f751e9ac41a8967ff82891feb526/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Champions League Elite",
+            "team_a": "Al Nassr",
+            "team_b": "Al-Wasl",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwnkkqdyj/image/small",
+            "time": "23:00:00",
+            "date": "27/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghen22kr6o_f8b73ddc_20261226.png?v=f8b73ddc",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
