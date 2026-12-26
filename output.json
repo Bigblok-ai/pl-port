@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-169101b9c2",
-          "name": "Buriram United vs Bangkok United | 18:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-169101b9c2",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-169101b9c2",
-                  "name": "Buriram United vs Bangkok United",
-                  "streams": [
-                    {
-                      "id": "st-169101b9c2",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cba22b02d1",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6fbcbd1d71ad487bb475d74ca71ac791/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Thai League 1",
-            "team_a": "Buriram United",
-            "team_b": "Bangkok United",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwjvyqdyj/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h7vpkq0j6/image/small",
-            "time": "18:00:00",
-            "date": "26/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8pev5qwz_891a5903_20261226.png?v=891a5903",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-d6047e34f3",
           "name": "Hồ Chí Minh vs Bình Phước | 19:15 26/12",
