@@ -896,6 +896,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-f43859ebcb",
+          "name": "Crystal Palace vs Arsenal | 02:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f43859ebcb",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-f43859ebcb",
+                  "name": "Crystal Palace vs Arsenal",
+                  "streams": [
+                    {
+                      "id": "st-f43859ebcb",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c1fb685223",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4161ee6af21f4511a49ff9ce40af534e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Crystal Palace",
+            "team_b": "Arsenal",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
+            "time": "02:00:00",
+            "date": "28/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkdv9orz8_48f317c5_20261227.png?v=48f317c5",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
