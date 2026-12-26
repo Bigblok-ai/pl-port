@@ -879,6 +879,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-249a3c3897",
+          "name": "Catanzaro vs Empoli | 21:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-249a3c3897",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-249a3c3897",
+                  "name": "Catanzaro vs Empoli",
+                  "streams": [
+                    {
+                      "id": "st-249a3c3897",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9998c17de4",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2bcc08682a1a4769bcf8d1c87a096208/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie B",
+            "team_a": "Catanzaro",
+            "team_b": "Empoli",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehwlor510/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhoddm7vx/image/small",
+            "time": "21:00:00",
+            "date": "27/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwnx8jryo_467374b8_20261226.png?v=467374b8",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
