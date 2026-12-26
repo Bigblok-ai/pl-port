@@ -879,6 +879,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-a2881ebad4",
+          "name": "Adelaide United vs Central Coast Mariners | 16:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a2881ebad4",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-a2881ebad4",
+                  "name": "Adelaide United vs Central Coast Mariners",
+                  "streams": [
+                    {
+                      "id": "st-a2881ebad4",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-53a888ed9a",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/af63250e680f4d04af7c2aeeb2e70c23/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Australia A-League",
+            "team_a": "Adelaide United",
+            "team_b": "Central Coast Mariners",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh4nvdmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h7vvzq0j6/image/small",
+            "time": "16:00:00",
+            "date": "27/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8pl8vqwz_e2a919f5_20261226.png?v=e2a919f5",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
