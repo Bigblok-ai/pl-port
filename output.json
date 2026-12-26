@@ -879,6 +879,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-9a57799a98",
+          "name": "Chonburi FC vs Sukhothai | 18:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9a57799a98",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9a57799a98",
+                  "name": "Chonburi FC vs Sukhothai",
+                  "streams": [
+                    {
+                      "id": "st-9a57799a98",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b7a4e673ec",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/41728b6eae2742cd88efea47b9aff663/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Thai League 1",
+            "team_a": "Chonburi FC",
+            "team_b": "Sukhothai",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh61z5m7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7h108nqdyj/image/small",
+            "time": "18:00:00",
+            "date": "27/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh65dezqg8_ab87abd2_20261226.png?v=ab87abd2",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
