@@ -956,83 +956,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-9a0359f1b1",
-          "name": "IMP Bắc Ninh vs Trẻ Binh chủng Thông tin – Binh đoàn 19 | 19:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9a0359f1b1",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9a0359f1b1",
-                  "name": "IMP Bắc Ninh vs Trẻ Binh chủng Thông tin – Binh đoàn 19",
-                  "streams": [
-                    {
-                      "id": "st-9a0359f1b1",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cf07304703",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7c2f3f37b7cf44da83a27641588db353/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "BÁN KẾT Hạng A Quốc Gia 2026 Nữ",
-            "team_a": "IMP Bắc Ninh",
-            "team_b": "Trẻ Binh chủng Thông tin – Binh đoàn 19",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/2/2b/Bi%E1%BB%83u_tr%C6%B0ng_t%E1%BB%89nh_B%E1%BA%AFc_Ninh.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_t%E1%BB%89nh_B%E1%BA%AFc_Ninh.svg.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png/250px-Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png",
-            "time": "19:00:00",
-            "date": "26/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/fda2230307af496180f3d05dceeb00b2_776e7c3e_20261226.png?v=776e7c3e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-b1651ffa56",
           "name": "Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets | 11:05 27/12",
