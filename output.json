@@ -824,6 +824,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-9f505b23c9",
+          "name": "KAA Gent vs Royal Antwerp | 00:30 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9f505b23c9",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9f505b23c9",
+                  "name": "KAA Gent vs Royal Antwerp",
+                  "streams": [
+                    {
+                      "id": "st-9f505b23c9",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-203be56290",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1b83f302155742fbbb7de0fc5d7d584f/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Belgian Pro League",
+            "team_a": "KAA Gent",
+            "team_b": "Royal Antwerp",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh99yr1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l5ergphoe4lr8k0/image/small",
+            "time": "00:30:00",
+            "date": "28/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl43vryo_4934803a_20261227.png?v=4934803a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
