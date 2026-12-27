@@ -1193,6 +1193,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-c82df00f58",
+          "name": "Warin Chamrap vs Romklao United | 18:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c82df00f58",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c82df00f58",
+                  "name": "Warin Chamrap vs Romklao United",
+                  "streams": [
+                    {
+                      "id": "st-c82df00f58",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6073d7df94",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/38f0d537559d4bcb9d845bf7896a099b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Thai FA CUP",
+            "team_a": "Warin Chamrap",
+            "team_b": "Romklao United",
+            "logo_a": "https://sta.vnres.co/file/common/20261225/39c598ddd21b3a9acd07bfd82d0e006d.png",
+            "logo_b": "https://sta.vnres.co/file/common/20261225/82f12d14ff2ae20260ec11091893b55f.png",
+            "time": "18:00:00",
+            "date": "28/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/93c812528d944b77913d20740aae049e_3e69fe84_20261227.png?v=3e69fe84",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
