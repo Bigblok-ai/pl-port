@@ -1023,6 +1023,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-65d07c698f",
+          "name": "Al-Arabi SC (Qatar) vs Lusail SC | 20:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-65d07c698f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-65d07c698f",
+                  "name": "Al-Arabi SC (Qatar) vs Lusail SC",
+                  "streams": [
+                    {
+                      "id": "st-65d07c698f",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9a30770430",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f74b862f82424b46b7265c478fb96d21/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Qatari Stars Cup",
+            "team_a": "Al-Arabi SC (Qatar)",
+            "team_b": "Lusail SC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh6e1vm7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y39mp1hyw1zmojx/image/small",
+            "time": "20:00:00",
+            "date": "28/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekh2z82grep_d7b2fd8d_20261227.png?v=d7b2fd8d",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
