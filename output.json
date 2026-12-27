@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -131,67 +131,12 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Manchester United",
-            "team_b": "Nottingham Forest",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small",
-            "time": "23:30:00",
-            "date": "27/12",
-            "blv": "LÝ LONG (Anti fan MU)",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0657e3bef3274d54b3b0dcf32b9ea0f1_985e07d5_20261227.png?v=985e07d5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-ed6e5d619b",
-          "name": "Man Utd vs Nott'm Forest | 23:30 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ed6e5d619b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ed6e5d619b",
-                  "name": "Man Utd vs Nott'm Forest",
-                  "streams": [
-                    {
-                      "id": "st-ed6e5d619b",
-                      "name": "PL",
-                      "stream_links": [
+                        },
                         {
                           "id": "lnk-69c5309018",
                           "name": "LÝ LA LÀNG (fan MU)",
                           "type": "hls",
-                          "default": true,
+                          "default": false,
                           "url": "https://pull.digitalcdn.net/live/de811b967b094c419042c825114b397e/index.m3u8",
                           "request_headers": [
                             {
@@ -213,13 +158,13 @@
           ],
           "org_metadata": {
             "league": "English Premier League",
-            "team_a": "Man Utd",
-            "team_b": "Nott'm Forest",
+            "team_a": "Manchester United",
+            "team_b": "Nottingham Forest",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small",
             "time": "23:30:00",
             "date": "27/12",
-            "blv": "LÝ LA LÀNG (fan MU)",
+            "blv": "LÝ LA LÀNG (fan MU), LÝ LONG (Anti fan MU)",
             "is_live": true,
             "cate_type": "football"
           },
@@ -227,7 +172,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl40wryo_985e07d5_20261227.png?v=985e07d5",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0657e3bef3274d54b3b0dcf32b9ea0f1_985e07d5_20261227.png?v=985e07d5",
             "width": 1600,
             "height": 1200
           }
