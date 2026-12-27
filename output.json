@@ -829,155 +829,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-b1651ffa56",
-          "name": "Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets | 11:05 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b1651ffa56",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-b1651ffa56",
-                  "name": "Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets",
-                  "streams": [
-                    {
-                      "id": "st-b1651ffa56",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ee0e469035",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d29b8b7db69d45a8b5a2c283c499b985/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "SV.League Women",
-            "team_a": "Gunma Green Wings (CLB của Thanh Thúy)",
-            "team_b": "NEC Red Rockets",
-            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/0WBCGUh5-6FZ2yXJ6.png",
-            "time": "11:05:00",
-            "date": "27/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/20e4f67f195e442b98384c32d603e825_d3928b29_20261227.png?v=d3928b29",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-d168859dcc",
-          "name": "Astemo Rivale Ibaraki vs Okayama Seagulls (CLB của Bích Thủy) | 12:05 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d168859dcc",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-d168859dcc",
-                  "name": "Astemo Rivale Ibaraki vs Okayama Seagulls (CLB của Bích Thủy)",
-                  "streams": [
-                    {
-                      "id": "st-d168859dcc",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-47d641dd99",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/0eb4c016cb1d48228036cdbed7945ba5/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "SV.League Women",
-            "team_a": "Astemo Rivale Ibaraki",
-            "team_b": "Okayama Seagulls (CLB của Bích Thủy)",
-            "logo_a": "https://static.flashscore.com/res/image/data/0rpuWOAr-6FZ2yXJ6.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
-            "time": "12:05:00",
-            "date": "27/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/bebbe527c33648a08134ca01485ccd02_bf318358_20261227.png?v=bf318358",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-13284ca2d7",
           "name": "TP.Đồng Nai vs Hà Tĩnh | 15:00 27/12",
@@ -986,10 +842,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1038,7 +894,7 @@
             "time": "15:00:00",
             "date": "27/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
