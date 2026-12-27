@@ -951,6 +951,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-60d0e696bd",
+          "name": "Al Jandal vs Al Ula FC | 19:30 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-60d0e696bd",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-60d0e696bd",
+                  "name": "Al Jandal vs Al Ula FC",
+                  "streams": [
+                    {
+                      "id": "st-60d0e696bd",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f8014f5684",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/484a32da209e4093a1336c84c11e331c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Arabia Division 1",
+            "team_a": "Al Jandal",
+            "team_b": "Al Ula FC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh638em7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhvjo0ryk0/image/small",
+            "time": "19:30:00",
+            "date": "28/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghljwzkmoe_72565f2e_20261227.png?v=72565f2e",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
