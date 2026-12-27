@@ -973,7 +973,7 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1046,6 +1046,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/42ad1cccfd7943b8a7d5d110edd052cf_003020bf_20261227.png?v=003020bf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-cafdd8224a",
+          "name": "Vĩnh Long vs Trẻ Đà Nẵng | 17:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cafdd8224a",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-cafdd8224a",
+                  "name": "Vĩnh Long vs Trẻ Đà Nẵng",
+                  "streams": [
+                    {
+                      "id": "st-cafdd8224a",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d0d93a6f6f",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/10001ff14932446281807a786b9cd461/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Tranh hạng 3 Hạng A nam",
+            "team_a": "Vĩnh Long",
+            "team_b": "Trẻ Đà Nẵng",
+            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/68/Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long_%282026%29.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/f/f6/Emblem_of_Da_Nang_City.png/250px-Emblem_of_Da_Nang_City.png",
+            "time": "17:00:00",
+            "date": "27/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/9b5582b28fd844089060745773cf6de2_bbcbf6b4_20261227.png?v=bbcbf6b4",
             "width": 1600,
             "height": 1200
           }
