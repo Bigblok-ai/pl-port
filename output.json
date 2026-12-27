@@ -17,150 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-3defc080c6",
-          "name": "Coventry City vs Chelsea | 21:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3defc080c6",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-3defc080c6",
-                  "name": "Coventry City vs Chelsea",
-                  "streams": [
-                    {
-                      "id": "st-3defc080c6",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-96fca0e6ea",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/8c26cb27b5cd4fb4850f8b45242ac8d4/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Coventry City",
-            "team_b": "Chelsea",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh30zq1zp/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small",
-            "time": "21:00:00",
-            "date": "27/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hxdp2dqo9_1fcc5b4e_20261227.png?v=1fcc5b4e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-249a3c3897",
-          "name": "Catanzaro vs Empoli | 21:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-249a3c3897",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-249a3c3897",
-                  "name": "Catanzaro vs Empoli",
-                  "streams": [
-                    {
-                      "id": "st-249a3c3897",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9998c17de4",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/2bcc08682a1a4769bcf8d1c87a096208/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italian Serie B",
-            "team_a": "Catanzaro",
-            "team_b": "Empoli",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehwlor510/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhoddm7vx/image/small",
-            "time": "21:00:00",
-            "date": "27/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwnx8jryo_467374b8_20261227.png?v=467374b8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-a9dd3cb91f",
           "name": "Al Nassr vs Al-Wasl | 23:00 27/12",
           "type": "single",
@@ -240,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,7 +148,7 @@
             "time": "23:30:00",
             "date": "27/12",
             "blv": "LÝ LONG (Anti fan MU)",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -312,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -364,7 +220,7 @@
             "time": "23:30:00",
             "date": "27/12",
             "blv": "LÝ LA LÀNG (fan MU)",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
