@@ -1028,83 +1028,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-13284ca2d7",
-          "name": "TP.Đồng Nai vs Hà Tĩnh | 15:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-13284ca2d7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-13284ca2d7",
-                  "name": "TP.Đồng Nai vs Hà Tĩnh",
-                  "streams": [
-                    {
-                      "id": "st-13284ca2d7",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c7fe143ab8",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/a9c9df00719948d591b735c71e0e2522/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "CHUNG KẾT Hạng A Quốc Gia 2026 Nam",
-            "team_a": "TP.Đồng Nai",
-            "team_b": "Hà Tĩnh",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/9/96/Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg/250px-Logo_t%E1%BB%89nh_H%C3%A0_T%C4%A9nh.svg.png",
-            "logo_b": "https://upload.wikimedia.org/wikipedia/commons/4/4a/FILE-LOGO-THANH-PHO-DONG-NAI-01-300x300.png",
-            "time": "15:00:00",
-            "date": "27/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/42ad1cccfd7943b8a7d5d110edd052cf_003020bf_20261227.png?v=003020bf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-cafdd8224a",
           "name": "Vĩnh Long vs Trẻ Đà Nẵng | 17:00 27/12",
@@ -1349,8 +1277,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-fca5ce6edc",
-                          "name": "LÝ LIỀU LĨNH",
+                          "id": "lnk-5189bf778f",
+                          "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/33c854f99aad48518ad84d1f905a5d35/index.m3u8",
@@ -1380,7 +1308,7 @@
             "logo_b": "https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png",
             "time": "17:00:00",
             "date": "29/12",
-            "blv": "LÝ LIỀU LĨNH",
+            "blv": "LÃM LÀNG",
             "is_live": false,
             "cate_type": "bongchuyen"
           },
