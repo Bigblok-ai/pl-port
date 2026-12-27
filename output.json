@@ -233,7 +233,7 @@
           }
         },
         {
-          "id": "pl-ed6e5d619b",
+          "id": "pl-6f2df6d49f",
           "name": "Man Utd vs Nott'm Forest | 23:30 27/12",
           "type": "single",
           "display": "thumbnail-only",
@@ -248,15 +248,15 @@
           ],
           "sources": [
             {
-              "id": "src-ed6e5d619b",
+              "id": "src-6f2df6d49f",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-ed6e5d619b",
+                  "id": "ct-6f2df6d49f",
                   "name": "Man Utd vs Nott'm Forest",
                   "streams": [
                     {
-                      "id": "st-ed6e5d619b",
+                      "id": "st-6f2df6d49f",
                       "name": "PL",
                       "stream_links": [
                         {
@@ -291,7 +291,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small",
             "time": "23:30:00",
             "date": "27/12",
-            "blv": "LÝ LA LÀNG",
+            "blv": "LÝ LA LÀNG, LÝ LONG",
             "is_live": false,
             "cate_type": "football"
           },
@@ -299,7 +299,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl40wryo_985e07d5_20261227.png?v=985e07d5",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0657e3bef3274d54b3b0dcf32b9ea0f1_985e07d5_20261227.png?v=985e07d5",
             "width": 1600,
             "height": 1200
           }
@@ -372,78 +372,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl43vryo_4934803a_20261227.png?v=4934803a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-176164d98f",
-          "name": "Sampdoria vs Verona | 01:30 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-176164d98f",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-176164d98f",
-                  "name": "Sampdoria vs Verona",
-                  "streams": [
-                    {
-                      "id": "st-176164d98f",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bde3fcc260",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7c3f23e98fbf4401b84ecf7c84355d65/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italian Serie B",
-            "team_a": "Sampdoria",
-            "team_b": "Verona",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhdj6md7o/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4zp5rzghkgdq82w/image/small",
-            "time": "01:30:00",
-            "date": "28/12",
-            "blv": "LÝ LONG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h63284q86_28ecf327_20261227.png?v=28ecf327",
             "width": 1600,
             "height": 1200
           }
