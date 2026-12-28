@@ -663,6 +663,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-9554d5faf5",
+          "name": "Nữ Trung Quốc U20 vs Vietnam U23(w) | 16:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9554d5faf5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9554d5faf5",
+                  "name": "Nữ Trung Quốc U20 vs Vietnam U23(w)",
+                  "streams": [
+                    {
+                      "id": "st-9554d5faf5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-971cda46d2",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/6d725923ef3749a08547698a208e229e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "International Friendly",
+            "team_a": "Nữ Trung Quốc U20",
+            "team_b": "Vietnam U23(w)",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4095m0ve/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlzpwqwzv/image/small",
+            "time": "16:00:00",
+            "date": "29/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66h80en3qo9_20d15449_20261228.png?v=20d15449",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
