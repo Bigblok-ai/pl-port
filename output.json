@@ -951,6 +951,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-d923e5e870",
+          "name": "Watford vs Wolverhampton | 02:45 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d923e5e870",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-d923e5e870",
+                  "name": "Watford vs Wolverhampton",
+                  "streams": [
+                    {
+                      "id": "st-d923e5e870",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3ffc6e09d6",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/0a95178a19ea4b3baed93ffc88294091/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Football League Championship",
+            "team_a": "Watford",
+            "team_b": "Wolverhampton",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhdekmd7o/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he51qdyj/image/small",
+            "time": "02:45:00",
+            "date": "30/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hn5jz2qdy_ad64b120_20261229.png?v=ad64b120",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
