@@ -519,6 +519,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-b95588842c",
+          "name": "Al Bukayriyah vs Al Najma(KSA) | 19:25 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b95588842c",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b95588842c",
+                  "name": "Al Bukayriyah vs Al Najma(KSA)",
+                  "streams": [
+                    {
+                      "id": "st-b95588842c",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8817b2f4bb",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/bdbe378e2cf24f0e9e7d726c48f0a401/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Arabia Division 1",
+            "team_a": "Al Bukayriyah",
+            "team_b": "Al Najma(KSA)",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhenvxqwzv/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h7ypnq0j6/image/small",
+            "time": "19:25:00",
+            "date": "29/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09hkzov6rz8_e66c9294_20261228.png?v=e66c9294",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
