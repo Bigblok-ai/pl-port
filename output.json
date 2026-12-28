@@ -1095,6 +1095,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-2818d4ceb1",
+          "name": "Benfica vs SCP | 03:45 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2818d4ceb1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-2818d4ceb1",
+                  "name": "Benfica vs SCP",
+                  "streams": [
+                    {
+                      "id": "st-2818d4ceb1",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e166afa352",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4efa886603fa47bc997b9a028cbe3222/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Portuguese Primeria Liga",
+            "team_a": "Benfica",
+            "team_b": "SCP",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hjyoq0j6/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kn54qllhyydqvy9/image/small",
+            "time": "03:45:00",
+            "date": "30/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh9ox5wm7v_2ff2e894_20261229.png?v=2ff2e894",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
