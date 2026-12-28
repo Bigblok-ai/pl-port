@@ -663,6 +663,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-3d033e383b",
+          "name": "Talaea El Gaish vs Ceramica Cleopatra | 22:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3d033e383b",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3d033e383b",
+                  "name": "Talaea El Gaish vs Ceramica Cleopatra",
+                  "streams": [
+                    {
+                      "id": "st-3d033e383b",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6374b6b99f",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/6ad99dd4ef42483cb12fab1044b41111/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Egyptian Premier League",
+            "team_a": "Talaea El Gaish",
+            "team_b": "Ceramica Cleopatra",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4830r6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/pxwrxlh99veryk0/image/small",
+            "time": "22:00:00",
+            "date": "29/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvjyodmd7_a10004c9_20261228.png?v=a10004c9",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
