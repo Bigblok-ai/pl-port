@@ -951,6 +951,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-5298423e68",
+          "name": "Everton vs Man City | 03:15 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5298423e68",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5298423e68",
+                  "name": "Everton vs Man City",
+                  "streams": [
+                    {
+                      "id": "st-5298423e68",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0565d2c9ea",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d679f1eb0839424a8344367806bd0d43/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Everton",
+            "team_b": "Man City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
+            "time": "03:15:00",
+            "date": "30/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hne536qdy_aa746022_20261229.png?v=aa746022",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-04cdf64dd3",
+          "name": "Southampton vs West Ham | 03:15 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-04cdf64dd3",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-04cdf64dd3",
+                  "name": "Southampton vs West Ham",
+                  "streams": [
+                    {
+                      "id": "st-04cdf64dd3",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e364418bc4",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/9ed445dc9e4a4b63a98afd71dc2680a8/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Football League Championship",
+            "team_a": "Southampton",
+            "team_b": "West Ham",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jednm9whlperyox/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhdwxqwzv/image/small",
+            "time": "03:15:00",
+            "date": "30/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyo9zoryk_347e8f63_20261229.png?v=347e8f63",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
