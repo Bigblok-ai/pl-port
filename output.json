@@ -591,6 +591,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-2a49a3e524",
+          "name": "Melbourne Victory vs Wellington Phoenix | 15:45 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2a49a3e524",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-2a49a3e524",
+                  "name": "Melbourne Victory vs Wellington Phoenix",
+                  "streams": [
+                    {
+                      "id": "st-2a49a3e524",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8f2bbd9a2b",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/3410e62638af4a43a3bf97a18c1788ce/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Australia A-League",
+            "team_a": "Melbourne Victory",
+            "team_b": "Wellington Phoenix",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/n54qllh25jvqvy9/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/zp5rzghjj3eq82w/image/small",
+            "time": "15:45:00",
+            "date": "29/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhy4g5yryk_d4af614a_20261228.png?v=d4af614a",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
