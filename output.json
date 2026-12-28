@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-1148689a9e",
-          "name": "El Gounah vs Ghazl El Mahallah | 22:00 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1148689a9e",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-1148689a9e",
-                  "name": "El Gounah vs Ghazl El Mahallah",
-                  "streams": [
-                    {
-                      "id": "st-1148689a9e",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fe5d54c35b",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/14972a42d8004dc8b9c4b9ffc3c74e0c/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Egyptian Premier League",
-            "team_a": "El Gounah",
-            "team_b": "Ghazl El Mahallah",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhl59lqwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehvw5r510/image/small",
-            "time": "22:00:00",
-            "date": "28/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hx5ypnqo9_2d9660b9_20261229.png?v=2d9660b9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-44c580c614",
           "name": "Maritimo vs Sporting Braga | 01:00 29/12",
