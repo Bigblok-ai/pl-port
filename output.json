@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-c53d505b2b",
-          "name": "Al-Anwar Club vs Al Raed | 21:50 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c53d505b2b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-c53d505b2b",
-                  "name": "Al-Anwar Club vs Al Raed",
-                  "streams": [
-                    {
-                      "id": "st-c53d505b2b",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bdfe08d64b",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/ca0430cd306046c0ae0653794eb8fffe/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Arabia Division 1",
-            "team_a": "Al-Anwar Club",
-            "team_b": "Al Raed",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/23xmvkhde3eqg8n/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh47epr6od/image/small",
-            "time": "21:50:00",
-            "date": "28/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph41968r8k_d418c679_20261228.png?v=d418c679",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-1148689a9e",
           "name": "El Gounah vs Ghazl El Mahallah | 22:00 28/12",
