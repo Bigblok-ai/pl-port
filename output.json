@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-44c580c614",
-          "name": "Maritimo vs Sporting Braga | 01:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-44c580c614",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-44c580c614",
-                  "name": "Maritimo vs Sporting Braga",
-                  "streams": [
-                    {
-                      "id": "st-44c580c614",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a159e2216b",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/f9df48243e9548bc852fe1691e82bdde/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Portuguese Primeria Liga",
-            "team_a": "Maritimo",
-            "team_b": "Sporting Braga",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhy23md7o/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghoojr6od/image/small",
-            "time": "01:00:00",
-            "date": "29/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgpox9rep_de80083c_20261229.png?v=de80083c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-2a49a3e524",
           "name": "Melbourne Victory vs Wellington Phoenix | 15:45 29/12",
