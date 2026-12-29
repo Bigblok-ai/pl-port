@@ -1383,6 +1383,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-8cdd2b1a06",
+          "name": "Al-Adalah vs Al Zulfi | 21:40 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8cdd2b1a06",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8cdd2b1a06",
+                  "name": "Al-Adalah vs Al Zulfi",
+                  "streams": [
+                    {
+                      "id": "st-8cdd2b1a06",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-19c009afd7",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/acda7a0c9d1545d593b4b97a7b5319a9/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Arabia Division 1",
+            "team_a": "Al-Adalah",
+            "team_b": "Al Zulfi",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/k82rekhv2k2repz/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l5ergphp3l7r8k0/image/small",
+            "time": "21:40:00",
+            "date": "30/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhv9jopmd7_4e369050_20261229.png?v=4e369050",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
