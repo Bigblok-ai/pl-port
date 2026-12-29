@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-d3530a0a88",
-          "name": "Al Arabi vs Al Hussein | 20:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d3530a0a88",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-d3530a0a88",
-                  "name": "Al Arabi vs Al Hussein",
-                  "streams": [
-                    {
-                      "id": "st-d3530a0a88",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0b87acebed",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/5eb04532f30a477782ace455df89e4f5/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Jordan Premier League",
-            "team_a": "Al Arabi",
-            "team_b": "Al Hussein",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhl608qwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l5ergpho3v6r8k0/image/small",
-            "time": "20:00:00",
-            "date": "29/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zhvjjkgql0_a7be186b_20261229.png?v=a7be186b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-3d033e383b",
           "name": "Talaea El Gaish vs Ceramica Cleopatra | 22:00 29/12",
           "type": "single",
@@ -168,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +148,7 @@
             "time": "22:25:00",
             "date": "29/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
