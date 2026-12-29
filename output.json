@@ -1167,6 +1167,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-834d0130d9",
+          "name": "Buriram United vs BG Pathum United | 18:00 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-834d0130d9",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-834d0130d9",
+                  "name": "Buriram United vs BG Pathum United",
+                  "streams": [
+                    {
+                      "id": "st-834d0130d9",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fdbe49f0f7",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/11f078bf08194bde89da303129c73b4e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Thai League 1",
+            "team_a": "Buriram United",
+            "team_b": "BG Pathum United",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwjvyqdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekhvp7erepz/image/small",
+            "time": "18:00:00",
+            "date": "30/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6ljl7moj_631057e9_20261229.png?v=631057e9",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
