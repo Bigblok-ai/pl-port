@@ -1311,6 +1311,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-98513b90ce",
+          "name": "Al Jazira vs Baniyas Club | 22:45 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-98513b90ce",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-98513b90ce",
+                  "name": "Al Jazira vs Baniyas Club",
+                  "streams": [
+                    {
+                      "id": "st-98513b90ce",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9a355be5ae",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1541668358b4429cb7132c5e01279245/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "United Arab Emirates Adnoc Pro-League",
+            "team_a": "Al Jazira",
+            "team_b": "Baniyas Club",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhgzperyk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh00jkmd7o/image/small",
+            "time": "22:45:00",
+            "date": "30/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7h4k8vgqdy_ed0340a5_20261229.png?v=ed0340a5",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
