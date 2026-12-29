@@ -260,11 +260,11 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-0565d2c9ea",
-                          "name": "LÝ LONG",
+                          "id": "lnk-a3e84ead07",
+                          "name": "LÝ LIỀU LĨNH",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d679f1eb0839424a8344367806bd0d43/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/4706b995efd24e9f8a22bd884d453457/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -291,7 +291,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
             "time": "03:15:00",
             "date": "30/12",
-            "blv": "LÝ LONG",
+            "blv": "LÝ LIỀU LĨNH",
             "is_live": true,
             "cate_type": "football"
           },
@@ -404,8 +404,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-e166afa352",
-                          "name": "LÝ LIỀU LĨNH",
+                          "id": "lnk-e054c656d9",
+                          "name": "Nhà Đài",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/4efa886603fa47bc997b9a028cbe3222/index.m3u8",
@@ -435,7 +435,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/kn54qllhyydqvy9/image/small",
             "time": "03:45:00",
             "date": "30/12",
-            "blv": "LÝ LIỀU LĨNH",
+            "blv": "Nhà Đài",
             "is_live": true,
             "cate_type": "football"
           },
