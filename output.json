@@ -188,8 +188,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-8817b2f4bb",
-                          "name": "LÝ LẦY LỘI",
+                          "id": "lnk-c7fef61553",
+                          "name": "LÝ LẠNH LÙNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/bdbe378e2cf24f0e9e7d726c48f0a401/index.m3u8",
@@ -219,7 +219,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4h7ypnq0j6/image/small",
             "time": "19:25:00",
             "date": "29/12",
-            "blv": "LÝ LẦY LỘI",
+            "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
           },
@@ -1052,8 +1052,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-e364418bc4",
-                          "name": "LÝ LẦY LỘI",
+                          "id": "lnk-364c7cd607",
+                          "name": "LÝ LẠNH LÙNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/9ed445dc9e4a4b63a98afd71dc2680a8/index.m3u8",
@@ -1083,7 +1083,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhdwxqwzv/image/small",
             "time": "03:15:00",
             "date": "30/12",
-            "blv": "LÝ LẦY LỘI",
+            "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
           },
