@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-d923e5e870",
-          "name": "Watford vs Wolverhampton | 02:45 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d923e5e870",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-d923e5e870",
-                  "name": "Watford vs Wolverhampton",
-                  "streams": [
-                    {
-                      "id": "st-d923e5e870",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3ffc6e09d6",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/0a95178a19ea4b3baed93ffc88294091/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Football League Championship",
-            "team_a": "Watford",
-            "team_b": "Wolverhampton",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhdekmd7o/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he51qdyj/image/small",
-            "time": "02:45:00",
-            "date": "30/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hn5jz2qdy_ad64b120_20261230.png?v=ad64b120",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-5298423e68",
           "name": "Everton vs Man City | 03:15 30/12",
@@ -228,78 +156,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhyo9zoryk_347e8f63_20261230.png?v=347e8f63",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-2818d4ceb1",
-          "name": "Benfica vs SCP | 03:45 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2818d4ceb1",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-2818d4ceb1",
-                  "name": "Benfica vs SCP",
-                  "streams": [
-                    {
-                      "id": "st-2818d4ceb1",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e054c656d9",
-                          "name": "Nhà Đài",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4efa886603fa47bc997b9a028cbe3222/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Portuguese Primeria Liga",
-            "team_a": "Benfica",
-            "team_b": "SCP",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hjyoq0j6/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kn54qllhyydqvy9/image/small",
-            "time": "03:45:00",
-            "date": "30/12",
-            "blv": "Nhà Đài",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh9ox5wm7v_2ff2e894_20261230.png?v=2ff2e894",
             "width": 1600,
             "height": 1200
           }
@@ -948,6 +804,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhg5ejvrep_a7421b36_20261230.png?v=a7421b36",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-84d213bebb",
+          "name": "SL Benfica B vs Sporting CP B | 01:00 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-84d213bebb",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-84d213bebb",
+                  "name": "SL Benfica B vs Sporting CP B",
+                  "streams": [
+                    {
+                      "id": "st-84d213bebb",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fa1360ed9c",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/992187a6797849a193c0c23635aba4cc/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga Portugal 2",
+            "team_a": "SL Benfica B",
+            "team_b": "Sporting CP B",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phow89m2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8w1nq86p/image/small",
+            "time": "01:00:00",
+            "date": "31/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh61dnkqg8_f1b8a19f_20261230.png?v=f1b8a19f",
             "width": 1600,
             "height": 1200
           }
