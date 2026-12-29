@@ -1244,83 +1244,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-68fb342ecd",
-          "name": "GS Caltex Women vs Hungkuk Women | 17:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-68fb342ecd",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-68fb342ecd",
-                  "name": "GS Caltex Women vs Hungkuk Women",
-                  "streams": [
-                    {
-                      "id": "st-68fb342ecd",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5189bf778f",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/33c854f99aad48518ad84d1f905a5d35/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Volleyball League Women",
-            "team_a": "GS Caltex Women",
-            "team_b": "Hungkuk Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png",
-            "time": "17:00:00",
-            "date": "29/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/98544defcba74adf9ec88f98e2a2baf1_de7692ca_20261229.png?v=de7692ca",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-faa3da69b2",
           "name": "IBK Women vs Daejeon JKJ Women | 17:00 30/12",
