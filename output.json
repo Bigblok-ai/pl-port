@@ -1527,6 +1527,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-11d15b7088",
+          "name": "Ipswich vs Chelsea | 03:15 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-11d15b7088",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-11d15b7088",
+                  "name": "Ipswich vs Chelsea",
+                  "streams": [
+                    {
+                      "id": "st-11d15b7088",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f92c1fe5ac",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/693ac077eb4b40369891770e13bfebec/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Ipswich",
+            "team_b": "Chelsea",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small",
+            "time": "03:15:00",
+            "date": "31/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghndjzdm0v_dab8b84f_20261230.png?v=dab8b84f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-befadf0f27",
+          "name": "Aston Villa vs Liverpool | 03:15 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-befadf0f27",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-befadf0f27",
+                  "name": "Aston Villa vs Liverpool",
+                  "streams": [
+                    {
+                      "id": "st-befadf0f27",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-596baf7b42",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/c6dad25a0ece4a059d042fa4a38b1b73/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Aston Villa",
+            "team_b": "Liverpool",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
+            "time": "03:15:00",
+            "date": "31/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jog7q0j_977caa99_20261230.png?v=977caa99",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
