@@ -1095,6 +1095,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-4512bfb230",
+          "name": "Dogra FC vs Al-Ramtha SC | 19:00 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4512bfb230",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4512bfb230",
+                  "name": "Dogra FC vs Al-Ramtha SC",
+                  "streams": [
+                    {
+                      "id": "st-4512bfb230",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ecf824d34a",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/be0d7b2266504503ae102833f5777fa8/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Jordan Premier League",
+            "team_a": "Dogra FC",
+            "team_b": "Al-Ramtha SC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhg86nqwzv/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/zp5rzghjl61q82w/image/small",
+            "time": "19:00:00",
+            "date": "31/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryoh7yyzyq1z_617cd157_20261230.png?v=617cd157",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
