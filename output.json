@@ -1023,6 +1023,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-df11fa2748",
+          "name": "Naft Missan vs Karbalaa | 23:00 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-df11fa2748",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-df11fa2748",
+                  "name": "Naft Missan vs Karbalaa",
+                  "streams": [
+                    {
+                      "id": "st-df11fa2748",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-530718063b",
+                          "name": "LÝ LÚC LẮC",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d598840683c74e409fbd41e985d9e0c4/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Iraq Stars League",
+            "team_a": "Naft Missan",
+            "team_b": "Karbalaa",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4zx1r6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/x7lm7phk0nvm2wd/image/small",
+            "time": "23:00:00",
+            "date": "31/12",
+            "blv": "LÝ LÚC LẮC",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6xoevmoj_b284713b_20261230.png?v=b284713b",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
