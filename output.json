@@ -449,8 +449,8 @@
           }
         },
         {
-          "id": "pl-b560e2af37",
-          "name": "Newroz SC(IRQ) vs Erbil | 23:00 30/12",
+          "id": "pl-6baa9ed4ab",
+          "name": "Al-Faisaly Amman vs Al-Salt | 23:00 30/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -464,23 +464,23 @@
           ],
           "sources": [
             {
-              "id": "src-b560e2af37",
+              "id": "src-6baa9ed4ab",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-b560e2af37",
-                  "name": "Newroz SC(IRQ) vs Erbil",
+                  "id": "ct-6baa9ed4ab",
+                  "name": "Al-Faisaly Amman vs Al-Salt",
                   "streams": [
                     {
-                      "id": "st-b560e2af37",
+                      "id": "st-6baa9ed4ab",
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-9c8ec4c74b",
+                          "id": "lnk-990ce7e553",
                           "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/0558160c147b415f9462253d6369e4e0/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/348938c0fa8f4effa7d81e59408c3372/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -500,11 +500,11 @@
             }
           ],
           "org_metadata": {
-            "league": "Iraq Stars League",
-            "team_a": "Newroz SC(IRQ)",
-            "team_b": "Erbil",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/23xmvkhk6o5qg8n/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlejwqwzv/image/small",
+            "league": "Jordan Premier League",
+            "team_a": "Al-Faisaly Amman",
+            "team_b": "Al-Salt",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hl4lprz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8yomo4hkxn6q0j6/image/small",
             "time": "23:00:00",
             "date": "30/12",
             "blv": "LÃM LÀNG",
@@ -515,7 +515,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhg5ejvrep_a7421b36_20261230.png?v=a7421b36",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehj665nr51_9f5d93a1_20261230.png?v=9f5d93a1",
             "width": 1600,
             "height": 1200
           }
