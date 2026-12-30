@@ -1097,8 +1097,8 @@
           }
         },
         {
-          "id": "pl-0f5462ce50",
-          "name": "Damascus Al-Ahli vs Hutteen FC | 20:00 31/12",
+          "id": "pl-daccd2318a",
+          "name": "Al-Ettifaq vs Al Fayha | 20:10 31/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1112,23 +1112,23 @@
           ],
           "sources": [
             {
-              "id": "src-0f5462ce50",
+              "id": "src-daccd2318a",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-0f5462ce50",
-                  "name": "Damascus Al-Ahli vs Hutteen FC",
+                  "id": "ct-daccd2318a",
+                  "name": "Al-Ettifaq vs Al Fayha",
                   "streams": [
                     {
-                      "id": "st-0f5462ce50",
+                      "id": "st-daccd2318a",
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-f6f52a2761",
+                          "id": "lnk-a1803d54a4",
                           "name": "LÝ LA LÀNG",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/ece7a3dbf9434549876fe7916366a5d2/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/d9300617e31f4e9eb46ddcef97f249af/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1148,12 +1148,12 @@
             }
           ],
           "org_metadata": {
-            "league": "Syrian Premier League",
-            "team_a": "Damascus Al-Ahli",
-            "team_b": "Hutteen FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hnp7q0j6/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh01lymd7o/image/small",
-            "time": "20:00:00",
+            "league": "Saudi Professional League",
+            "team_a": "Al-Ettifaq",
+            "team_b": "Al Fayha",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kn54qllhlkwqvy9/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryohk4dnq1zp/image/small",
+            "time": "20:10:00",
             "date": "31/12",
             "blv": "LÝ LA LÀNG",
             "is_live": false,
@@ -1163,7 +1163,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxo33ym2w_d892e5f6_20261230.png?v=d892e5f6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zh5od5vql0_1998a9ea_20261230.png?v=1998a9ea",
             "width": 1600,
             "height": 1200
           }
