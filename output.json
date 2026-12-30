@@ -233,78 +233,6 @@
           }
         },
         {
-          "id": "pl-98513b90ce",
-          "name": "Al Jazira vs Baniyas Club | 22:45 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-98513b90ce",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-98513b90ce",
-                  "name": "Al Jazira vs Baniyas Club",
-                  "streams": [
-                    {
-                      "id": "st-98513b90ce",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9a355be5ae",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1541668358b4429cb7132c5e01279245/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "United Arab Emirates Adnoc Pro-League",
-            "team_a": "Al Jazira",
-            "team_b": "Baniyas Club",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhgzperyk0/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nh00jkmd7o/image/small",
-            "time": "22:45:00",
-            "date": "30/12",
-            "blv": "LÝ LÈO",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7h4k8vgqdy_ed0340a5_20261230.png?v=ed0340a5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-6baa9ed4ab",
           "name": "Al-Faisaly Amman vs Al-Salt | 23:00 30/12",
           "type": "single",
@@ -444,78 +372,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh61dnkqg8_f1b8a19f_20261230.png?v=f1b8a19f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-c9ebd1250f",
-          "name": "Newcastle vs Nott'm Forest | 02:30 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c9ebd1250f",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-c9ebd1250f",
-                  "name": "Newcastle vs Nott'm Forest",
-                  "streams": [
-                    {
-                      "id": "st-c9ebd1250f",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-27fdf62f16",
-                          "name": "LÝ LÚC LẮC",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/33ff19466b5a4fba8a6e87c9f3bbff04/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Newcastle",
-            "team_b": "Nott'm Forest",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small",
-            "time": "02:30:00",
-            "date": "31/12",
-            "blv": "LÝ LÚC LẮC",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgd407rep_8e92f3b7_20261230.png?v=8e92f3b7",
             "width": 1600,
             "height": 1200
           }
@@ -764,8 +620,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-688039a312",
-                          "name": "LÝ LÈO",
+                          "id": "lnk-ae37e1b8e0",
+                          "name": "LÝ LÚC LẮC",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/693ac077eb4b40369891770e13bfebec/index.m3u8",
@@ -795,7 +651,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small",
             "time": "03:15:00",
             "date": "31/12",
-            "blv": "LÝ LÈO",
+            "blv": "LÝ LÚC LẮC",
             "is_live": false,
             "cate_type": "football"
           },
