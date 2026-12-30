@@ -951,6 +951,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-78c78b65c5",
+          "name": "Al Kholood vs Al Hazem | 22:10 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-78c78b65c5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-78c78b65c5",
+                  "name": "Al Kholood vs Al Hazem",
+                  "streams": [
+                    {
+                      "id": "st-78c78b65c5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-161cbcec9c",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/772a78e4fb3f4fafbd4b506b97d25b24/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Professional League",
+            "team_a": "Al Kholood",
+            "team_b": "Al Hazem",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y39mp1hjj8kmojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlx8orz84/image/small",
+            "time": "22:10:00",
+            "date": "31/12",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/pxwrxlhy4wywryk_262f135c_20261230.png?v=262f135c",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
