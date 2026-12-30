@@ -162,7 +162,7 @@
         },
         {
           "id": "pl-5b4801b277",
-          "name": "Man Utd vs Sunderland | 02:30 31/12",
+          "name": "Manchester United vs Sunderland | 02:30 31/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -181,7 +181,7 @@
               "contents": [
                 {
                   "id": "ct-5b4801b277",
-                  "name": "Man Utd vs Sunderland",
+                  "name": "Manchester United vs Sunderland",
                   "streams": [
                     {
                       "id": "st-5b4801b277",
@@ -213,7 +213,7 @@
           ],
           "org_metadata": {
             "league": "English Premier League",
-            "team_a": "Man Utd",
+            "team_a": "Manchester United",
             "team_b": "Sunderland",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small",
