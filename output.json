@@ -116,8 +116,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-861c615e1f",
-                          "name": "LÝ LONG",
+                          "id": "lnk-82ff5cc536",
+                          "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/e925c8b1592f48cda5f913b52886b2ec/index.m3u8",
@@ -147,7 +147,7 @@
             "logo_b": "https://static.flashscore.com/res/image/data/SjfvgTDa-EiT1Wpdd.png",
             "time": "17:00:00",
             "date": "30/12",
-            "blv": "LÝ LONG",
+            "blv": "LÃM LÀNG",
             "is_live": false,
             "cate_type": "football"
           },
@@ -377,78 +377,6 @@
           }
         },
         {
-          "id": "pl-bfcb932fb9",
-          "name": "Al-Minaa SC vs Al Shorta | 20:30 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bfcb932fb9",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-bfcb932fb9",
-                  "name": "Al-Minaa SC vs Al Shorta",
-                  "streams": [
-                    {
-                      "id": "st-bfcb932fb9",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-74642726ca",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/032e6baddf4e478584a8e85b809486d7/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Iraq Stars League",
-            "team_a": "Al-Minaa SC",
-            "team_b": "Al Shorta",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/k82rekhv8z3repz/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9dn1m1gh67kmoep/image/small",
-            "time": "20:30:00",
-            "date": "30/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh6e22jqg8_677e9fa9_20261230.png?v=677e9fa9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-8cdd2b1a06",
           "name": "Al-Adalah vs Al Zulfi | 21:40 30/12",
           "type": "single",
@@ -476,8 +404,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-19c009afd7",
-                          "name": "LÝ LONG",
+                          "id": "lnk-9b0329ff70",
+                          "name": "LÝ LẠNH LÙNG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/acda7a0c9d1545d593b4b97a7b5319a9/index.m3u8",
@@ -507,7 +435,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/l5ergphp3l7r8k0/image/small",
             "time": "21:40:00",
             "date": "30/12",
-            "blv": "LÝ LONG",
+            "blv": "LÝ LẠNH LÙNG",
             "is_live": false,
             "cate_type": "football"
           },
@@ -809,78 +737,6 @@
           }
         },
         {
-          "id": "pl-0b88be0d8f",
-          "name": "Coventry City vs Brentford | 02:30 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0b88be0d8f",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-0b88be0d8f",
-                  "name": "Coventry City vs Brentford",
-                  "streams": [
-                    {
-                      "id": "st-0b88be0d8f",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d30a701b2b",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/25a1e56380ee4dbf9370f0b5d484d158/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Coventry City",
-            "team_b": "Brentford",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh30zq1zp/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small",
-            "time": "02:30:00",
-            "date": "31/12",
-            "blv": "LÝ LÈO",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgzkx4r51_8be0d3ec_20261230.png?v=8be0d3ec",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-7acd7f4d14",
           "name": "Fulham vs Arsenal | 02:30 31/12",
           "type": "single",
@@ -1124,8 +980,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-f92c1fe5ac",
-                          "name": "LÝ LONG",
+                          "id": "lnk-688039a312",
+                          "name": "LÝ LÈO",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/693ac077eb4b40369891770e13bfebec/index.m3u8",
@@ -1155,7 +1011,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small",
             "time": "03:15:00",
             "date": "31/12",
-            "blv": "LÝ LONG",
+            "blv": "LÝ LÈO",
             "is_live": false,
             "cate_type": "football"
           },
