@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-84d213bebb",
-          "name": "SL Benfica B vs Sporting CP B | 01:00 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-84d213bebb",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-84d213bebb",
-                  "name": "SL Benfica B vs Sporting CP B",
-                  "streams": [
-                    {
-                      "id": "st-84d213bebb",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fa1360ed9c",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/992187a6797849a193c0c23635aba4cc/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Liga Portugal 2",
-            "team_a": "SL Benfica B",
-            "team_b": "Sporting CP B",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phow89m2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8w1nq86p/image/small",
-            "time": "01:00:00",
-            "date": "31/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/23xmvkh61dnkqg8_f1b8a19f_20261231.png?v=f1b8a19f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-7acd7f4d14",
           "name": "Fulham vs Arsenal | 02:30 31/12",
