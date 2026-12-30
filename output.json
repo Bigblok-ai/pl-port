@@ -1167,6 +1167,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-8d92fb148b",
+          "name": "Al Gharraf vs Al Karma | 20:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8d92fb148b",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8d92fb148b",
+                  "name": "Al Gharraf vs Al Karma",
+                  "streams": [
+                    {
+                      "id": "st-8d92fb148b",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1bc9dfb769",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/0d6c86a23ce946bebb8867835a1a00b0/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Iraq Stars League",
+            "team_a": "Al Gharraf",
+            "team_b": "Al Karma",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryoh2ddxq1zp/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhzo1nql07/image/small",
+            "time": "20:30:00",
+            "date": "31/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y0or5jh8v55wqwz_208e21f4_20261230.png?v=208e21f4",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
