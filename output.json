@@ -591,6 +591,222 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-442cc263f8",
+          "name": "Southampton vs Cardiff City | 22:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-442cc263f8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-442cc263f8",
+                  "name": "Southampton vs Cardiff City",
+                  "streams": [
+                    {
+                      "id": "st-442cc263f8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-60c9131944",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d94061a15f194c2e87a099375dd01ac0/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Football League Championship",
+            "team_a": "Southampton",
+            "team_b": "Cardiff City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jednm9whlperyox/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwenryk0/image/small",
+            "time": "22:00:00",
+            "date": "01/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghlzn17moe_2cf3dee6_20261231.png?v=2cf3dee6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-7493ad6f61",
+          "name": "Wycombe Wanderers vs Leicester | 22:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7493ad6f61",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7493ad6f61",
+                  "name": "Wycombe Wanderers vs Leicester",
+                  "streams": [
+                    {
+                      "id": "st-7493ad6f61",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d15c5b7699",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/8388900e84574215bd7bb1eb6aaf1836/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Football League One",
+            "team_a": "Wycombe Wanderers",
+            "team_b": "Leicester",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kn54qllhgkxqvy9/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hjonq0j6/image/small",
+            "time": "22:00:00",
+            "date": "01/01",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhn62dpqvy_5464eaec_20261231.png?v=5464eaec",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-685d10b21d",
+          "name": "Bristol City vs West Ham | 22:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-685d10b21d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-685d10b21d",
+                  "name": "Bristol City vs West Ham",
+                  "streams": [
+                    {
+                      "id": "st-685d10b21d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bdd547397a",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1a85cf729615435890a8a40ee8219c7a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Football League Championship",
+            "team_a": "Bristol City",
+            "team_b": "West Ham",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/d23xmvkhzyoqg8n/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhdwxqwzv/image/small",
+            "time": "22:00:00",
+            "date": "01/01",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghg9z1jq82_0be0709c_20261231.png?v=0be0709c",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
