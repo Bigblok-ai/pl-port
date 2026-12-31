@@ -1320,6 +1320,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-4bf7fd5944",
+          "name": "Hyundai E&C Hillstate W vs Daejeon JKJ W | 14:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4bf7fd5944",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4bf7fd5944",
+                  "name": "Hyundai E&C Hillstate W vs Daejeon JKJ W",
+                  "streams": [
+                    {
+                      "id": "st-4bf7fd5944",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4c3ca2dbef",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/30112912de3b4cb4b91c913c7eab336a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Volleyball League Women",
+            "team_a": "Hyundai E&C Hillstate W",
+            "team_b": "Daejeon JKJ W",
+            "logo_a": "https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/C6oehGYg-YPeUstG1.png",
+            "time": "14:00:00",
+            "date": "03/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/abddd96480fd4b858fea39fe1ff069d4_7dbd330b_20261231.png?v=7dbd330b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-780086b569",
+          "name": "Nilufer Bld. W vs Galatasaray W | 20:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-780086b569",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-780086b569",
+                  "name": "Nilufer Bld. W vs Galatasaray W",
+                  "streams": [
+                    {
+                      "id": "st-780086b569",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fbb0accef6",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/40c5e134530a474ca89a1ee287025f8d/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sultanlar Ligi Women",
+            "team_a": "Nilufer Bld. W",
+            "team_b": "Galatasaray W",
+            "logo_a": "https://static.flashscore.com/res/image/data/rPFpfgDa-vRpcHup9.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/x417hkDa-GdosgdYA.png",
+            "time": "20:00:00",
+            "date": "03/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/800c822dd7954c30ba1cde967e7532f3_b89b5d25_20261231.png?v=b89b5d25",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
