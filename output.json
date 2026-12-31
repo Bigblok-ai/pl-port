@@ -305,6 +305,78 @@
           }
         },
         {
+          "id": "pl-ee86c24577",
+          "name": "CHÚC MỪNG NĂM MỚI 2027 vs CHÚC MỪNG NĂM MỚI 2027 | 23:50 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ee86c24577",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ee86c24577",
+                  "name": "CHÚC MỪNG NĂM MỚI 2027 vs CHÚC MỪNG NĂM MỚI 2027",
+                  "streams": [
+                    {
+                      "id": "st-ee86c24577",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-50eb858943",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/fadf1d67d2ca4111934cad188bc84658/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chúc mừng năm mới 2027",
+            "team_a": "CHÚC MỪNG NĂM MỚI 2027",
+            "team_b": "CHÚC MỪNG NĂM MỚI 2027",
+            "logo_a": "https://sv2.phalang.net/logo.png",
+            "logo_b": "https://sv2.phalang.net/logo.png",
+            "time": "23:50:00",
+            "date": "31/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/92401c93f4f74b60a67560bdfd564d3f_f49b4581_20261231.png?v=f49b4581",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-67cfe63c8c",
           "name": "Al Ittihad(KSA) vs Al Taawoun | 00:00 01/01",
           "type": "single",
