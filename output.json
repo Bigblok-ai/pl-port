@@ -1032,6 +1032,294 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-8ab5d79cc8",
+          "name": "Vakifbank W vs Goztepe W | 18:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8ab5d79cc8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-8ab5d79cc8",
+                  "name": "Vakifbank W vs Goztepe W",
+                  "streams": [
+                    {
+                      "id": "st-8ab5d79cc8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e66d66dc17",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ade65ae43ce34dbbae1e29ad7706c7dd/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sultanlar Ligi Women",
+            "team_a": "Vakifbank W",
+            "team_b": "Goztepe W",
+            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/CS0WQUh5-27rUgAz8.png",
+            "time": "18:00:00",
+            "date": "02/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/d4097306c5f1423486ebd33bc2b3e88f_a24ab60f_20261231.png?v=a24ab60f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-802c6c3042",
+          "name": "Fenerbahce W vs Besiktas W | 23:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-802c6c3042",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-802c6c3042",
+                  "name": "Fenerbahce W vs Besiktas W",
+                  "streams": [
+                    {
+                      "id": "st-802c6c3042",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-dc37f71ef7",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/c767bb97810842d79b63692300374839/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sultanlar Ligi Women",
+            "team_a": "Fenerbahce W",
+            "team_b": "Besiktas W",
+            "logo_a": "https://static.flashscore.com/res/image/data/IROBodZA-z9Ihsud3.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png",
+            "time": "23:00:00",
+            "date": "02/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/424101832d60404a871778e8359dfc0e_42209731_20261231.png?v=42209731",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-880545d816",
+          "name": "Osaka Marvelous W vs Himeji Victorina W | 10:05 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-880545d816",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-880545d816",
+                  "name": "Osaka Marvelous W vs Himeji Victorina W",
+                  "streams": [
+                    {
+                      "id": "st-880545d816",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a000cd218a",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/c16e79afc7e64ec3ba9ec01e6c7d7f7a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Osaka Marvelous W",
+            "team_b": "Himeji Victorina W",
+            "logo_a": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
+            "time": "10:05:00",
+            "date": "03/01",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/e2374da2e52f4371a8e4b67ef807bc27_370d35e0_20261231.png?v=370d35e0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-6cf5184d94",
+          "name": "Denso Airybees W vs Gunma Greenwings W | 11:05 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6cf5184d94",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-6cf5184d94",
+                  "name": "Denso Airybees W vs Gunma Greenwings W",
+                  "streams": [
+                    {
+                      "id": "st-6cf5184d94",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2b399b4e1e",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/af806c94c18249fb9eaece9cc388cff1/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Denso Airybees W",
+            "team_b": "Gunma Greenwings W",
+            "logo_a": "https://static.flashscore.com/res/image/data/ENwp1zyS-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "time": "11:05:00",
+            "date": "03/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/d45bdf3199a14172bc20873a62fa56aa_176e8f09_20261231.png?v=176e8f09",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
