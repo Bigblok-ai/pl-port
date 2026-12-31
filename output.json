@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-4512bfb230",
-          "name": "Dogra FC vs Al-Ramtha SC | 19:00 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4512bfb230",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-4512bfb230",
-                  "name": "Dogra FC vs Al-Ramtha SC",
-                  "streams": [
-                    {
-                      "id": "st-4512bfb230",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ecf824d34a",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/be0d7b2266504503ae102833f5777fa8/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Jordan Premier League",
-            "team_a": "Dogra FC",
-            "team_b": "Al-Ramtha SC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhg86nqwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/zp5rzghjl61q82w/image/small",
-            "time": "19:00:00",
-            "date": "31/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryoh7yyzyq1z_617cd157_20261231.png?v=617cd157",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-daccd2318a",
           "name": "Al-Ettifaq vs Al Fayha | 20:10 31/12",
@@ -588,6 +516,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgpzgor51_68f1f2d7_20261231.png?v=68f1f2d7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-c403acbba1",
+          "name": "Neom SC vs Al Ahli | 21:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c403acbba1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c403acbba1",
+                  "name": "Neom SC vs Al Ahli",
+                  "streams": [
+                    {
+                      "id": "st-c403acbba1",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e5899ce2a9",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/11cb684a352644cca9b99cae6654cab6/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Professional League",
+            "team_a": "Neom SC",
+            "team_b": "Al Ahli",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jh1ld0qwzv/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/yl5ergphgy8r8k0/image/small",
+            "time": "21:00:00",
+            "date": "01/01",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phj6dj6m2w_d2fc3f84_20261231.png?v=d2fc3f84",
             "width": 1600,
             "height": 1200
           }
