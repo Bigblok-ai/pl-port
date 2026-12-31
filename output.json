@@ -1464,6 +1464,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-ad31de9f3d",
+          "name": "Aras Kargo W vs Eczacibasi W | 23:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ad31de9f3d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ad31de9f3d",
+                  "name": "Aras Kargo W vs Eczacibasi W",
+                  "streams": [
+                    {
+                      "id": "st-ad31de9f3d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6aa9cf3314",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/87f350a5d57e49af94d6e70ef3e4dda3/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sultanlar Ligi Women",
+            "team_a": "Aras Kargo W",
+            "team_b": "Eczacibasi W",
+            "logo_a": "https://static.flashscore.com/res/image/data/OlaTX8Xg-OWRI6OC5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
+            "time": "23:00:00",
+            "date": "03/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/b5a4890bf68441fab55a5fa9b6cbdc7e_c44b3582_20261231.png?v=c44b3582",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
