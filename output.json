@@ -816,6 +816,222 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-778e5b9622",
+          "name": "Osaka Marvelous W vs Himeji Victorina W | 10:05 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-778e5b9622",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-778e5b9622",
+                  "name": "Osaka Marvelous W vs Himeji Victorina W",
+                  "streams": [
+                    {
+                      "id": "st-778e5b9622",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-05f59335d5",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/623ac85b7312479b8581b44bae72e41a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Osaka Marvelous W",
+            "team_b": "Himeji Victorina W",
+            "logo_a": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
+            "time": "10:05:00",
+            "date": "02/01",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/5f463a30e2a54814872b90176b2123f3_370d35e0_20261231.png?v=370d35e0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-4dcfaae03d",
+          "name": "Denso Airybees W vs Gunma Greenwings W | 11:05 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4dcfaae03d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4dcfaae03d",
+                  "name": "Denso Airybees W vs Gunma Greenwings W",
+                  "streams": [
+                    {
+                      "id": "st-4dcfaae03d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-89a5ae02c1",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/043b1e472c6d4c28b7a9964e86b98c3c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Denso Airybees W",
+            "team_b": "Gunma Greenwings W",
+            "logo_a": "https://static.flashscore.com/res/image/data/ENwp1zyS-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "time": "11:05:00",
+            "date": "02/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0dcab0b044fe470c88578eb1475f4289_176e8f09_20261231.png?v=176e8f09",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-6871175d09",
+          "name": "IBK W vs Hungkuk W | 14:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6871175d09",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-6871175d09",
+                  "name": "IBK W vs Hungkuk W",
+                  "streams": [
+                    {
+                      "id": "st-6871175d09",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-41e69f72fd",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/041886ac985a4f9b94651cc5be48fe91/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Volleyball League Women",
+            "team_a": "IBK W",
+            "team_b": "Hungkuk W",
+            "logo_a": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png",
+            "time": "14:00:00",
+            "date": "02/01",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/c404b3dc334b4d448ae2df5d31143bc3_a4c9bfff_20261231.png?v=a4c9bfff",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
