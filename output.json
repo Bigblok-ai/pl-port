@@ -17,8 +17,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-9530516c66",
-          "name": "Central Coast Mariners vs Melbourne City | 15:00 31/12",
+          "id": "pl-fe16a6fea7",
+          "name": "FC Felgueiras vs Estrela Amadora | 18:00 31/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -28,78 +28,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9530516c66",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9530516c66",
-                  "name": "Central Coast Mariners vs Melbourne City",
-                  "streams": [
-                    {
-                      "id": "st-9530516c66",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fc292eab33",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/bbcd9bbc18a34117bda884cf362faeab/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Australia A-League",
-            "team_a": "Central Coast Mariners",
-            "team_b": "Melbourne City",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8yomo4h7vvzq0j6/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7hw29eqdyj/image/small",
-            "time": "15:00:00",
-            "date": "31/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgpn8dr51_7c911c39_20261231.png?v=7c911c39",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-fe16a6fea7",
-          "name": "FC Felgueiras vs Estrela Amadora | 18:00 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -148,7 +76,7 @@
             "time": "18:00:00",
             "date": "31/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
