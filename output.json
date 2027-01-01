@@ -8,5 +8,87 @@
     "type": "cover",
     "url": "https://phalang.live/favicon.png"
   },
-  "groups": []
+  "groups": [
+    {
+      "id": "cate_football",
+      "name": "⚽ Bóng Đá",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "pl-685d10b21d",
+          "name": "Bristol City vs West Ham | 22:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-685d10b21d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-685d10b21d",
+                  "name": "Bristol City vs West Ham",
+                  "streams": [
+                    {
+                      "id": "st-685d10b21d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-94bcc5ebe5",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ae43e85b6701438e8e2221aa3f1c8298/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Football League Championship",
+            "team_a": "Bristol City",
+            "team_b": "West Ham",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/d23xmvkhzyoqg8n/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhdwxqwzv/image/small",
+            "time": "22:00:00",
+            "date": "01/01",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghg9z1jq82_0be0709c_20270101.png?v=0be0709c",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    }
+  ]
 }
