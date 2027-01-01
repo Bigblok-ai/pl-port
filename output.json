@@ -663,6 +663,599 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-292f3ce03b",
+          "name": "Brighton vs Man Utd | 19:30 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-292f3ce03b",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-292f3ce03b",
+                  "name": "Brighton vs Man Utd",
+                  "streams": [
+                    {
+                      "id": "st-292f3ce03b",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4c75911f84",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f3785c61b1394a05a269263d561fd294/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-09177315e9",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pull.digitalcdn.net/live/e8b1a08b57ce448bbb31780cdd30158b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Brighton",
+            "team_b": "Man Utd",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9k82rekhd6orepz/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
+            "time": "19:30:00",
+            "date": "02/01",
+            "blv": "LÃM LÀNG, LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/350d400d52b14339b6904db161536095_c2664c3b_20270101.png?v=c2664c3b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-70e51929b2",
+          "name": "Vallecano vs Atl. Madrid | 20:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-70e51929b2",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-70e51929b2",
+                  "name": "Vallecano vs Atl. Madrid",
+                  "streams": [
+                    {
+                      "id": "st-70e51929b2",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2173ce361e",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/694f910cb0524bc0b2b696b86f7332a9/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Vallecano",
+            "team_b": "Atl. Madrid",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhp88qwzv/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghodjr6od/image/small",
+            "time": "20:00:00",
+            "date": "02/01",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhg41gvrep_611bc236_20270101.png?v=611bc236",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-1dfd8801f1",
+          "name": "Fiorentina vs Lazio | 21:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1dfd8801f1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1dfd8801f1",
+                  "name": "Fiorentina vs Lazio",
+                  "streams": [
+                    {
+                      "id": "st-1dfd8801f1",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d0511c5d34",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/dee72f867a03477093cdb04e66a8b0f4/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Fiorentina",
+            "team_b": "Lazio",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h80jmojx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8y39mp1hg44mojx/image/small",
+            "time": "21:00:00",
+            "date": "02/01",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghgejlkq82_9e1e821d_20270101.png?v=9e1e821d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-9c30ca82b0",
+          "name": "Brentford vs Crystal Palace | 22:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9c30ca82b0",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9c30ca82b0",
+                  "name": "Brentford vs Crystal Palace",
+                  "streams": [
+                    {
+                      "id": "st-9c30ca82b0",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-73243bee35",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/3ce3bcd2a8c2436983d0aabd49d8e86a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Brentford",
+            "team_b": "Crystal Palace",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hdk5rz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small",
+            "time": "22:00:00",
+            "date": "02/01",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zh5d96zql0_4d46e60c_20270101.png?v=4d46e60c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-42ea29ef37",
+          "name": "Arsenal vs Ipswich | 22:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-42ea29ef37",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-42ea29ef37",
+                  "name": "Arsenal vs Ipswich",
+                  "streams": [
+                    {
+                      "id": "st-42ea29ef37",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ef92a4d58c",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/b6dac506d94f480dbe5671ea82115eee/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Arsenal",
+            "team_b": "Ipswich",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpo5m7vx/image/small",
+            "time": "22:00:00",
+            "date": "02/01",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgzko4r51_1573f8e4_20270101.png?v=1573f8e4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-3e53276ed8",
+          "name": "Liverpool vs Coventry City | 22:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3e53276ed8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3e53276ed8",
+                  "name": "Liverpool vs Coventry City",
+                  "streams": [
+                    {
+                      "id": "st-3e53276ed8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d051758646",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/a61270209c1c4f5ab1f8941ebd360033/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Liverpool",
+            "team_b": "Coventry City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh30zq1zp/image/small",
+            "time": "22:00:00",
+            "date": "02/01",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhny67nqvy_8cb5d1ab_20270101.png?v=8cb5d1ab",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-3662c34588",
+          "name": "Sunderland vs Hull City | 22:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3662c34588",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3662c34588",
+                  "name": "Sunderland vs Hull City",
+                  "streams": [
+                    {
+                      "id": "st-3662c34588",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f5fdb879b8",
+                          "name": "LÝ LO LẮNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2755845e843d4518afbd7f8413861bf3/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Sunderland",
+            "team_b": "Hull City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he6gqdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small",
+            "time": "22:00:00",
+            "date": "02/01",
+            "blv": "LÝ LO LẮNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h68nzlmoj_f02a2b47_20270101.png?v=f02a2b47",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-c4464b70e4",
+          "name": "Levante vs Valencia | 22:15 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c4464b70e4",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c4464b70e4",
+                  "name": "Levante vs Valencia",
+                  "streams": [
+                    {
+                      "id": "st-c4464b70e4",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e0033e7625",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f2694ef15ec542a5a5bad2bafe6e2479/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Levante",
+            "team_b": "Valencia",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9z9q82w/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/56ypq3nhd2lmd7o/image/small",
+            "time": "22:15:00",
+            "date": "02/01",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whw4e7jryo_79ff1642_20270101.png?v=79ff1642",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
