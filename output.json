@@ -11,83 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-9f9e2035e4",
-          "name": "Burnley vs Sheffield United | 00:30 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9f9e2035e4",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9f9e2035e4",
-                  "name": "Burnley vs Sheffield United",
-                  "streams": [
-                    {
-                      "id": "st-9f9e2035e4",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-110de6ec7b",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1e28521a2cbe45b196b8414c108f2be9/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Football League Championship",
-            "team_a": "Burnley",
-            "team_b": "Sheffield United",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh954r1ge/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hjx1q0j6/image/small",
-            "time": "00:30:00",
-            "date": "02/01",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/1l4rjnh90ze1m7v_2eb8a2cd_20270102.png?v=2eb8a2cd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-910267fdc5",
           "name": "Leeds United vs Everton | 03:00 02/01",
