@@ -1256,6 +1256,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-a0965863e5",
+          "name": "Brest vs Marseille | 23:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a0965863e5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-a0965863e5",
+                  "name": "Brest vs Marseille",
+                  "streams": [
+                    {
+                      "id": "st-a0965863e5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-086a13cc3f",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ff4ebb9899d1431fae06ddb2fc3a8e16/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "French Ligue 1",
+            "team_a": "Brest",
+            "team_b": "Marseille",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghdn7m0ve/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hyl1rz84/image/small",
+            "time": "23:00:00",
+            "date": "02/01",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4jwq2ghndxl5m0v_7716cbf9_20270101.png?v=7716cbf9",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
