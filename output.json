@@ -44,11 +44,11 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-77efe68ca1",
+                          "id": "lnk-f5beb189b0",
                           "name": "LÝ LIỀU LĨNH",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/820a3508c2074fa98808fb9268935dea/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/820a3508c2074fa98808fb9268935dea/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -116,11 +116,11 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-7ee66da2aa",
+                          "id": "lnk-94bcc5ebe5",
                           "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/ae43e85b6701438e8e2221aa3f1c8298/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/ae43e85b6701438e8e2221aa3f1c8298/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -188,11 +188,11 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-7f6cf78b12",
+                          "id": "lnk-052d37ab48",
                           "name": "LÝ LONG",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/83c6d7337dfe4de58214094135cef666/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/83c6d7337dfe4de58214094135cef666/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
