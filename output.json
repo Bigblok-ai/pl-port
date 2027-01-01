@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -24,10 +24,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -44,11 +44,11 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-f5beb189b0",
+                          "id": "lnk-77efe68ca1",
                           "name": "LÝ LIỀU LĨNH",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/820a3508c2074fa98808fb9268935dea/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/820a3508c2074fa98808fb9268935dea/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -76,7 +76,7 @@
             "time": "22:00:00",
             "date": "01/01",
             "blv": "LÝ LIỀU LĨNH",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -89,78 +89,6 @@
           }
         },
         {
-          "id": "pl-7493ad6f61",
-          "name": "Wycombe Wanderers vs Leicester | 22:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7493ad6f61",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-7493ad6f61",
-                  "name": "Wycombe Wanderers vs Leicester",
-                  "streams": [
-                    {
-                      "id": "st-7493ad6f61",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-883ca5bb0d",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4458b3d72474417285eae1d3285d5b48/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Football League One",
-            "team_a": "Wycombe Wanderers",
-            "team_b": "Leicester",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/kn54qllhgkxqvy9/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hjonq0j6/image/small",
-            "time": "22:00:00",
-            "date": "01/01",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhn62dpqvy_5464eaec_20270101.png?v=5464eaec",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-685d10b21d",
           "name": "Bristol City vs West Ham | 22:00 01/01",
           "type": "single",
@@ -168,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -188,11 +116,11 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-94bcc5ebe5",
+                          "id": "lnk-7ee66da2aa",
                           "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/ae43e85b6701438e8e2221aa3f1c8298/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/ae43e85b6701438e8e2221aa3f1c8298/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -220,7 +148,7 @@
             "time": "22:00:00",
             "date": "01/01",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -228,6 +156,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghg9z1jq82_0be0709c_20270101.png?v=0be0709c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-9314e579e2",
+          "name": "Al Nassr vs Al Hilal | 23:30 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9314e579e2",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9314e579e2",
+                  "name": "Al Nassr vs Al Hilal",
+                  "streams": [
+                    {
+                      "id": "st-9314e579e2",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-984ac9ec09",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1661896eaafd4796a887080008541aae/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Professional League",
+            "team_a": "Al Nassr",
+            "team_b": "Al Hilal",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryohw6wq1zp/image/small",
+            "time": "23:30:00",
+            "date": "01/01",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hn8en5qdy_52ff4791_20270101.png?v=52ff4791",
             "width": 1600,
             "height": 1200
           }
