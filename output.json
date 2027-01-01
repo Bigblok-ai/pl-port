@@ -233,6 +233,87 @@
           }
         }
       ]
+    },
+    {
+      "id": "cate_bongchuyen",
+      "name": "🏐 Bóng Chuyền",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "pl-4c85ca552c",
+          "name": "Osaka Marvelous W vs Himeji Victorina W | 10:05 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4c85ca552c",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4c85ca552c",
+                  "name": "Osaka Marvelous W vs Himeji Victorina W",
+                  "streams": [
+                    {
+                      "id": "st-4c85ca552c",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5c4323a84d",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ca639e900e1c4644bae4a427b1ffda8b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Osaka Marvelous W",
+            "team_b": "Himeji Victorina W",
+            "logo_a": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
+            "time": "10:05:00",
+            "date": "02/01",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/634260097e8244fe9385eb763cec733d_370d35e0_20270101.png?v=370d35e0",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
     }
   ]
 }
