@@ -312,6 +312,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-37cf86aa6f",
+          "name": "Denso Airybees vs Gunma Green Wings (CLB của Thanh Thúy) | 12:05 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-37cf86aa6f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-37cf86aa6f",
+                  "name": "Denso Airybees vs Gunma Green Wings (CLB của Thanh Thúy)",
+                  "streams": [
+                    {
+                      "id": "st-37cf86aa6f",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3353d81c37",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/21be0b6ad3b54163b03bf94b08834c24/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Denso Airybees",
+            "team_b": "Gunma Green Wings (CLB của Thanh Thúy)",
+            "logo_a": "https://static.flashscore.com/res/image/data/ENwp1zyS-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "time": "12:05:00",
+            "date": "02/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/5f31e9ca93e342f5921f1608670c88a0_176e8f09_20270101.png?v=176e8f09",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-eb55092146",
+          "name": "IBK W vs Hungkuk W | 14:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-eb55092146",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-eb55092146",
+                  "name": "IBK W vs Hungkuk W",
+                  "streams": [
+                    {
+                      "id": "st-eb55092146",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b7868fc117",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/eb29ceafc04e4307a68f9e34a1b81691/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Volleyball League Women",
+            "team_a": "IBK W",
+            "team_b": "Hungkuk W",
+            "logo_a": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png",
+            "time": "14:00:00",
+            "date": "02/01",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/fc3fe940eb0a4fa88259b09dcdd55527_a4c9bfff_20270101.png?v=a4c9bfff",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
