@@ -1256,6 +1256,150 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-6b9a6fdd7f",
+          "name": "AFC Bournemouth vs Aston Villa | 00:30 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6b9a6fdd7f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-6b9a6fdd7f",
+                  "name": "AFC Bournemouth vs Aston Villa",
+                  "streams": [
+                    {
+                      "id": "st-6b9a6fdd7f",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cbb536d84d",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/90fa15a37f21492bad56f2226d1a4bad/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "AFC Bournemouth",
+            "team_b": "Aston Villa",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghdlpmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small",
+            "time": "00:30:00",
+            "date": "03/01",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohl301gq1z_59a2d19c_20270102.png?v=59a2d19c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-9b327b28d5",
+          "name": "Real Sociedad vs Osasuna | 00:30 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9b327b28d5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9b327b28d5",
+                  "name": "Real Sociedad vs Osasuna",
+                  "streams": [
+                    {
+                      "id": "st-9b327b28d5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3fba2c660c",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/e69205c635564afdb404331b047f0dad/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Real Sociedad",
+            "team_b": "Osasuna",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehkx5r510/image/small",
+            "time": "00:30:00",
+            "date": "03/01",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghlz1lnmoe_e0e95014_20270102.png?v=e0e95014",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
