@@ -1625,6 +1625,294 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-b283301189",
+          "name": "Osaka Marvelous W vs Himeji Victorina W | 10:05 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b283301189",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b283301189",
+                  "name": "Osaka Marvelous W vs Himeji Victorina W",
+                  "streams": [
+                    {
+                      "id": "st-b283301189",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-75391f7914",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ecf0fbf4828343e1b5bbbd6069895a5b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Osaka Marvelous W",
+            "team_b": "Himeji Victorina W",
+            "logo_a": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
+            "time": "10:05:00",
+            "date": "03/01",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4a5b806a337c4dcfa91055d44c627f0a_370d35e0_20270101.png?v=370d35e0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-72317e1551",
+          "name": "Denso Airybees W vs Gunma Greenwings W | 11:05 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-72317e1551",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-72317e1551",
+                  "name": "Denso Airybees W vs Gunma Greenwings W",
+                  "streams": [
+                    {
+                      "id": "st-72317e1551",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d84703fe6d",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1ea0e16ab30d4145bb8375ad34921199/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "SV.League Women",
+            "team_a": "Denso Airybees W",
+            "team_b": "Gunma Greenwings W",
+            "logo_a": "https://static.flashscore.com/res/image/data/ENwp1zyS-6FZ2yXJ6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "time": "11:05:00",
+            "date": "03/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/18aee3108b2c41bd9fdc4ef0c05898c9_176e8f09_20270101.png?v=176e8f09",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-c98c106369",
+          "name": "Hyundai E&C Hillstate W vs Daejeon JKJ W | 14:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c98c106369",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c98c106369",
+                  "name": "Hyundai E&C Hillstate W vs Daejeon JKJ W",
+                  "streams": [
+                    {
+                      "id": "st-c98c106369",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3557d0d515",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/bce4091d872448449a21e113f0e81d1c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Volleyball League Women",
+            "team_a": "Hyundai E&C Hillstate W",
+            "team_b": "Daejeon JKJ W",
+            "logo_a": "https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/C6oehGYg-YPeUstG1.png",
+            "time": "14:00:00",
+            "date": "03/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/e021128d695d4a4fb35a9aea89243b59_7dbd330b_20270101.png?v=7dbd330b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-87a02b328d",
+          "name": "Nilufer Bld. W vs Galatasaray W | 20:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-87a02b328d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-87a02b328d",
+                  "name": "Nilufer Bld. W vs Galatasaray W",
+                  "streams": [
+                    {
+                      "id": "st-87a02b328d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-137fde043d",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/fe5b5a315b29400f80de0fbf9d1e8d08/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sultanlar Ligi Women",
+            "team_a": "Nilufer Bld. W",
+            "team_b": "Galatasaray W",
+            "logo_a": "https://static.flashscore.com/res/image/data/rPFpfgDa-vRpcHup9.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/x417hkDa-GdosgdYA.png",
+            "time": "20:00:00",
+            "date": "03/01",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/65fe478735d24f10bf711ae673f20a2d_b89b5d25_20270101.png?v=b89b5d25",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
