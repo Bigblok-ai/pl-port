@@ -1256,6 +1256,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-0a8060bc65",
+          "name": "Monza vs Milan | 02:45 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0a8060bc65",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0a8060bc65",
+                  "name": "Monza vs Milan",
+                  "streams": [
+                    {
+                      "id": "st-0a8060bc65",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-da6ff8e614",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/5282e40b1a1449e89c19a2906aeaa39a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Monza",
+            "team_b": "Milan",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l7oqdehn42er510/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/yl5ergph63er8k0/image/small",
+            "time": "02:45:00",
+            "date": "03/01",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgdv59rep_7c298842_20270102.png?v=7c298842",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
