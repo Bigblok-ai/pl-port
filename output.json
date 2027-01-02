@@ -1405,83 +1405,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-eb55092146",
-          "name": "IBK W vs Hungkuk W | 14:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-eb55092146",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-eb55092146",
-                  "name": "IBK W vs Hungkuk W",
-                  "streams": [
-                    {
-                      "id": "st-eb55092146",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b7868fc117",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/eb29ceafc04e4307a68f9e34a1b81691/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Volleyball League Women",
-            "team_a": "IBK W",
-            "team_b": "Hungkuk W",
-            "logo_a": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png",
-            "time": "14:00:00",
-            "date": "02/01",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/fc3fe940eb0a4fa88259b09dcdd55527_a4c9bfff_20270102.png?v=a4c9bfff",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-2d2e520d84",
           "name": "Osaka Bluteon vs Hokkaido Yellow Stars | 15:05 02/01",
