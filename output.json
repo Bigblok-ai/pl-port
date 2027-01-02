@@ -1405,83 +1405,11 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-2d2e520d84",
-          "name": "Osaka Bluteon vs Hokkaido Yellow Stars | 15:05 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2d2e520d84",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-2d2e520d84",
-                  "name": "Osaka Bluteon vs Hokkaido Yellow Stars",
-                  "streams": [
-                    {
-                      "id": "st-2d2e520d84",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-24f3cfc597",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/3bf006da52f142d2949c2998ee7a7ac9/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "SV.League",
-            "team_a": "Osaka Bluteon",
-            "team_b": "Hokkaido Yellow Stars",
-            "logo_a": "https://static.flashscore.com/res/image/data/4Iy0qY9r-00cxMtCc.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/QZ0nJ9Wg-nsJ3u9RD.png",
-            "time": "15:05:00",
-            "date": "02/01",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/110dc648007e4100883f8f8452c1baad_dacc1579_20270102.png?v=dacc1579",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-8511d1e2ad",
           "name": "Vakifbank W vs Goztepe W | 18:00 02/01",
