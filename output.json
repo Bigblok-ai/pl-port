@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-9aa3d5545c",
-          "name": "U19 Sông Lam Nghệ An vs U19 Công An Hà Nội | 17:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9aa3d5545c",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9aa3d5545c",
-                  "name": "U19 Sông Lam Nghệ An vs U19 Công An Hà Nội",
-                  "streams": [
-                    {
-                      "id": "st-9aa3d5545c",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cf16340deb",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/b6de3ae13f544b96bde25f7cd1d7c60b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "U19 Quốc Gia 2026",
-            "team_a": "U19 Sông Lam Nghệ An",
-            "team_b": "U19 Công An Hà Nội",
-            "logo_a": "https://static.flashscore.com/res/image/data/SjfvgTDa-EiT1Wpdd.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/CU93T5Fa-KnmSRxvE.png",
-            "time": "17:00:00",
-            "date": "02/01",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ee94edaf55474c41b581c8255fb92126_1afb7f08_20270102.png?v=1afb7f08",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-418ce78adb",
           "name": "Sông Lam Nghệ An vs PVF-CAND FC | 18:00 02/01",
           "type": "single",
@@ -312,10 +240,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -381,7 +309,7 @@
             "time": "19:30:00",
             "date": "02/01",
             "blv": "LÃM LÀNG, LÝ LA LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
