@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-418ce78adb",
-          "name": "Sông Lam Nghệ An vs PVF-CAND FC | 18:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-418ce78adb",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-418ce78adb",
-                  "name": "Sông Lam Nghệ An vs PVF-CAND FC",
-                  "streams": [
-                    {
-                      "id": "st-418ce78adb",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a419cfbf5b",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/5d8063c2c51d445fbc649f4e595fdbb0/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Cup",
-            "team_a": "Sông Lam Nghệ An",
-            "team_b": "PVF-CAND FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohkz16q1zp/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nhz48vmd7o/image/small",
-            "time": "18:00:00",
-            "date": "02/01",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4hyzn22q86_4c49b0e6_20270102.png?v=4c49b0e6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-c980dd295f",
-          "name": "Nam Định vs Gia Định | 18:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c980dd295f",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-c980dd295f",
-                  "name": "Nam Định vs Gia Định",
-                  "streams": [
-                    {
-                      "id": "st-c980dd295f",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4d2cebab8d",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/f902913839e344ec8977ad01d1c4bbba/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Cup",
-            "team_a": "Nam Định",
-            "team_b": "Gia Định",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h826oq86p/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y0or5jhedgxqwzv/image/small",
-            "time": "18:00:00",
-            "date": "02/01",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09h54v96rz8_9d68b092_20270102.png?v=9d68b092",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-251e8ecd4c",
           "name": "Cagliari vs Genoa | 18:30 02/01",
@@ -329,10 +185,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -381,7 +237,7 @@
             "time": "20:00:00",
             "date": "02/01",
             "blv": "LÝ LÈO",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
