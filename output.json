@@ -1400,6 +1400,294 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-cd2d74a6e4",
+          "name": "Ninh Bình vs Hung Yen | 18:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-cd2d74a6e4",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-cd2d74a6e4",
+                  "name": "Ninh Bình vs Hung Yen",
+                  "streams": [
+                    {
+                      "id": "st-cd2d74a6e4",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a142a9fc40",
+                          "name": "LÝ LO LẮNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/2c9fb4c309984da4ad55fa7ca1b0a839/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Cup",
+            "team_a": "Ninh Bình",
+            "team_b": "Hung Yen",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hny0vrz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h9k60q86p/image/small",
+            "time": "18:00:00",
+            "date": "03/01",
+            "blv": "LÝ LO LẮNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryoh7v04lq1z_0b6562e2_20270102.png?v=0b6562e2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-349c074418",
+          "name": "Inter vs Sassuolo | 18:30 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-349c074418",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-349c074418",
+                  "name": "Inter vs Sassuolo",
+                  "streams": [
+                    {
+                      "id": "st-349c074418",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-58a2b8ea15",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/46f9e31cad1f4386a22551732550380e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Serie A",
+            "team_a": "Inter",
+            "team_b": "Sassuolo",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghzl2moep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh49xpr6od/image/small",
+            "time": "18:30:00",
+            "date": "03/01",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8gheo4n0r6o_8d869c95_20270102.png?v=8d869c95",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-0e1631c08b",
+          "name": "Hồ Chí Minh vs Becamex Hồ Chí Minh | 19:15 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0e1631c08b",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0e1631c08b",
+                  "name": "Hồ Chí Minh vs Becamex Hồ Chí Minh",
+                  "streams": [
+                    {
+                      "id": "st-0e1631c08b",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ff7ee4be76",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/9e93b7304e7e45e480e8d7fe719f9439/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Cup",
+            "team_a": "Hồ Chí Minh",
+            "team_b": "Becamex Hồ Chí Minh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dn1m1gheowwmoep/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8d9gq86p/image/small",
+            "time": "19:15:00",
+            "date": "03/01",
+            "blv": "LÝ LONG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/2y8m4zhv09xvql0_edb8b60b_20270102.png?v=edb8b60b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-75121e95cc",
+          "name": "Thể Công Viettel vs Bà Rịa Vũng Tàu | 19:15 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-75121e95cc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-75121e95cc",
+                  "name": "Thể Công Viettel vs Bà Rịa Vũng Tàu",
+                  "streams": [
+                    {
+                      "id": "st-75121e95cc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6b5721f9fd",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/dd392cd505764303af610e3a1d4483af/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Cup",
+            "team_a": "Thể Công Viettel",
+            "team_b": "Bà Rịa Vũng Tàu",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/dj2ryohy553q1zp/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y39mp1hjk42mojx/image/small",
+            "time": "19:15:00",
+            "date": "03/01",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4hyeox8q0j_b20456fe_20270102.png?v=b20456fe",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -1766,6 +2054,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/65fe478735d24f10bf711ae673f20a2d_b89b5d25_20270102.png?v=b89b5d25",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-d3c0424632",
+          "name": "Chelsea vs Newcastle | 21:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d3c0424632",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-d3c0424632",
+                  "name": "Chelsea vs Newcastle",
+                  "streams": [
+                    {
+                      "id": "st-d3c0424632",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b230f2481a",
+                          "name": "LÝ LO LẮNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d2f8ebfa426d4c6fac1f9ae5fe7fd792/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Chelsea",
+            "team_b": "Newcastle",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhpdxm7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small",
+            "time": "21:00:00",
+            "date": "03/01",
+            "blv": "LÝ LO LẮNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/9a46dd54c8814accadf225e0eeea3d70_fb0451a1_20270102.png?v=fb0451a1",
             "width": 1600,
             "height": 1200
           }
