@@ -1699,80 +1699,8 @@
           }
         },
         {
-          "id": "pl-b283301189",
-          "name": "Osaka Marvelous W vs Himeji Victorina W | 10:05 03/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b283301189",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-b283301189",
-                  "name": "Osaka Marvelous W vs Himeji Victorina W",
-                  "streams": [
-                    {
-                      "id": "st-b283301189",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-75391f7914",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/ecf0fbf4828343e1b5bbbd6069895a5b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "SV.League Women",
-            "team_a": "Osaka Marvelous W",
-            "team_b": "Himeji Victorina W",
-            "logo_a": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
-            "time": "10:05:00",
-            "date": "03/01",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4a5b806a337c4dcfa91055d44c627f0a_370d35e0_20270102.png?v=370d35e0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-72317e1551",
-          "name": "Denso Airybees W vs Gunma Greenwings W | 11:05 03/01",
+          "name": "Denso Airybees W vs Gunma Greenwings (CLB của Thanh Thúy) | 11:05 03/01",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1791,7 +1719,7 @@
               "contents": [
                 {
                   "id": "ct-72317e1551",
-                  "name": "Denso Airybees W vs Gunma Greenwings W",
+                  "name": "Denso Airybees W vs Gunma Greenwings (CLB của Thanh Thúy)",
                   "streams": [
                     {
                       "id": "st-72317e1551",
@@ -1824,7 +1752,7 @@
           "org_metadata": {
             "league": "SV.League Women",
             "team_a": "Denso Airybees W",
-            "team_b": "Gunma Greenwings W",
+            "team_b": "Gunma Greenwings (CLB của Thanh Thúy)",
             "logo_a": "https://static.flashscore.com/res/image/data/ENwp1zyS-6FZ2yXJ6.png",
             "logo_b": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
             "time": "11:05:00",
