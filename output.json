@@ -17,78 +17,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-70e51929b2",
-          "name": "Vallecano vs Atl. Madrid | 20:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-70e51929b2",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-70e51929b2",
-                  "name": "Vallecano vs Atl. Madrid",
-                  "streams": [
-                    {
-                      "id": "st-70e51929b2",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2173ce361e",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/694f910cb0524bc0b2b696b86f7332a9/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Spanish La Liga",
-            "team_a": "Vallecano",
-            "team_b": "Atl. Madrid",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gy0or5jhp88qwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghodjr6od/image/small",
-            "time": "20:00:00",
-            "date": "02/01",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhg41gvrep_611bc236_20270102.png?v=611bc236",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "pl-1dfd8801f1",
           "name": "Fiorentina vs Lazio | 21:00 02/01",
           "type": "single",
@@ -456,10 +384,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -508,7 +436,7 @@
             "time": "22:15:00",
             "date": "02/01",
             "blv": "LÝ LÈO",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
