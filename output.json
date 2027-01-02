@@ -1544,6 +1544,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "pl-6371da0ab8",
+          "name": "Real Madrid vs Getafe | 22:15 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6371da0ab8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-6371da0ab8",
+                  "name": "Real Madrid vs Getafe",
+                  "streams": [
+                    {
+                      "id": "st-6371da0ab8",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5d2534927f",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1ecf7c2d67e2407faf465db978b277b7/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Spanish La Liga",
+            "team_a": "Real Madrid",
+            "team_b": "Getafe",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4h111q86p/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vl7oqdehz33r510/image/small",
+            "time": "22:15:00",
+            "date": "03/01",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66hxpkx0qo9_85cbe0f8_20270102.png?v=85cbe0f8",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
