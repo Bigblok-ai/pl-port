@@ -116,8 +116,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-4665a49613",
-                          "name": "LÝ LÈO",
+                          "id": "lnk-a419cfbf5b",
+                          "name": "LÝ LONG",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/5d8063c2c51d445fbc649f4e595fdbb0/index.m3u8",
@@ -147,7 +147,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/6ypq3nhz48vmd7o/image/small",
             "time": "18:00:00",
             "date": "02/01",
-            "blv": "LÝ LÈO",
+            "blv": "LÝ LONG",
             "is_live": true,
             "cate_type": "football"
           },
@@ -188,8 +188,8 @@
                       "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-7a83a93319",
-                          "name": "LÝ LONG",
+                          "id": "lnk-4d2cebab8d",
+                          "name": "LÝ LÈO",
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/f902913839e344ec8977ad01d1c4bbba/index.m3u8",
@@ -219,7 +219,7 @@
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/y0or5jhedgxqwzv/image/small",
             "time": "18:00:00",
             "date": "02/01",
-            "blv": "LÝ LONG",
+            "blv": "LÝ LÈO",
             "is_live": true,
             "cate_type": "football"
           },
