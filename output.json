@@ -17,6 +17,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "pl-e554a64a40",
+          "name": "Sydney FC vs Brisbane Roar | 15:40 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e554a64a40",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-e554a64a40",
+                  "name": "Sydney FC vs Brisbane Roar",
+                  "streams": [
+                    {
+                      "id": "st-e554a64a40",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7969c6ae4f",
+                          "name": "LÝ LO LẮNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/64d0e04410ff464d8d218c1755f2c389/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Australia A-League",
+            "team_a": "Sydney FC",
+            "team_b": "Brisbane Roar",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlh650ryk0/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/23xmvkh3vxvqg8n/image/small",
+            "time": "15:40:00",
+            "date": "02/01",
+            "blv": "LÝ LO LẮNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwnkwvryo_1816b2c5_20270102.png?v=1816b2c5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-9aa3d5545c",
           "name": "U19 Sông Lam Nghệ An vs U19 Công An Hà Nội | 17:00 02/01",
           "type": "single",
